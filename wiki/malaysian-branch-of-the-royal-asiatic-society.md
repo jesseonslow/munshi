@@ -105,9 +105,6 @@ See [Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-
 ## Bibliography
 - (1898) [Index to the Journal of the Straits Branch of the Royal Asiatic Society, Vols I to XXXI](./index-to-the-journal-of-the-straits-branch-of-the-royal-asia.md). *JSBRAS* 31: 153–190
 - (1909) [An index to Journals nos. 1 to 50 of the Straits Branch of the Royal Asiatic Society and to Notes and Queries I to IV](./an-index-to-journals-nos-1-to-50-of-the-straits-branch-of-th.md). *JSBRAS* 51: 1–93
-- (1915) [Index](./index.md). *JSBRAS* 70: 209–212
-- (1916) [Index](./index.md). *JSBRAS* 74: 322–327
-- (1917) [Index](./index.md). *JSBRAS* 77: 271–276
 - (1922) [Index for 1922](./index-for-1922.md). *JSBRAS* 86: 396–400
 - (1930) [Delegation to Java: presentation of Sir Stamford Raffles’ bust to the Royal Batavian Society of Arts and Sciences](./delegation-to-java-presentation-of-sir-stamford-raffles-bust.md). *JMBRAS* 8(2): 289–306
 - (1932) Journal. *JMBRAS* 9(3)

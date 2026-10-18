@@ -20,10 +20,4 @@ published: false
 publication_type: index
 ---
 
-# Index for 1922
-
-## Summary
-<!-- Summarizer: Insert publication smmary here -->
-
-## References
-<!-- Grounded occurrences and citations -->
+A 5-page index to the [Journal of the Straits Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) was published in the back matter of the journal's final addition. No specfic author was credited with the work.

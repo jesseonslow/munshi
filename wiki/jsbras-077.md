@@ -18,8 +18,6 @@ contributors:
   name: H.N. Ridley
 - id: ih-burkill
   name: I.H. Burkill
-- id: malaysian-branch-of-the-royal-asiatic-society
-  name: Malaysian Branch of the Royal Asiatic Society
 - id: ro-winstedt
   name: R.O. Winstedt
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
@@ -111,13 +109,6 @@ articles:
   - I.H. Burkill
   pages: 265–269
   is_review: false
-- id: jsbras-77-1-p271
-  slug: index
-  title: Index
-  authors:
-  - Malaysian Branch of the Royal Asiatic Society
-  pages: 271–276
-  is_review: false
 ---
 
 # JSBRAS No. 77 (December 1917)
@@ -138,14 +129,12 @@ articles:
 * [Rules in Malay chess](./rules-in-malay-chess.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 261)
 * [A note upon the way in which bees settle on flowers of Derris thyrsi-flora and the injury resulting from their search for honey](./a-note-upon-the-way-in-which-bees-settle-on-flowers-of-derri.md) — [I.H. Burkill](./ih-burkill.md) (pp. 263–264)
 * [Plethiandra sahebii, a new Melastomacea from Sarawak, described](./plethiandra-sahebii-a-new-melastomacea-from-sarawak-describe.md) — [I.H. Burkill](./ih-burkill.md) (pp. 265–269)
-* [Index](./index.md) — [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (pp. 271–276)
 
 ## Contributors
 * [C.O. Blagden](./co-blagden.md)
 * [E.D. Merrill](./ed-merrill.md)
 * [H.N. Ridley](./henry-nicholas-ridley.md)
 * [I.H. Burkill](./ih-burkill.md)
-* [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 
 ## References
