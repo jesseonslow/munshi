@@ -22,13 +22,14 @@ source_doc: jmalayanras-115-winstedt-ahistoryjohore-1932-4ffcb38421f1
 source_corrupt: true
 sku: R06
 ---
+
 # A history of Johore (1365–1895 A.D.)
 
 **SKU:** R06 | **Year:** 1979 | **Pages:** 240
 
 ## Contents
 
-- Preface by [Dr. Khasnor Johan](./khasnor-johan.md)
+- Preface by Dr. Khasnor Johan
 - Author's Preface Introduction
 - Part I
   1. Ancient Johor

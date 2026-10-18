@@ -57,7 +57,7 @@ Together, these two contributions illustrate the shifting priorities in the Soci
 ## MBRAS Sources
 
 - [E.O. Van Reijn](./eo-van-reijn.md) (1974). [Some remarks on the dialects of north Kerintji: a link with the Mon-Khmer languages](./some-remarks-on-the-dialects-of-north-kerintji-a-link-with-t.md). *JMBRAS* 47(2): 130–138
-- [C.W. Watson](./cw-watson.md) (1982). [Rawa and Rinchi: a further note](./rawa-and-rinchi-a-further-note.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 55: 82–86
+- [C.W. Watson](./cw-watson.md) (1982). [Rawa and Rinchi: a further note](./rawa-and-rinchi-a-further-note.md). *JMBRAS* 55: 82–86
 
 ## References
 

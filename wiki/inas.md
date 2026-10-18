@@ -49,7 +49,7 @@ The historiography of Inas spans from Newbold's *Political and Statistical Accou
 
 ## MBRAS Sources
 
-- [D. Lewis](./diane-lewis.md) (1960). [Inas: a study of local history](./inas-a-study-of-local-history.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 33: 65–94
+- [D. Lewis](./diane-lewis.md) (1960). [Inas: a study of local history](./inas-a-study-of-local-history.md). *JMBRAS* 33: 65–94
 
 ## References
 

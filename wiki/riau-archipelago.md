@@ -73,7 +73,7 @@ The most recent contribution, V. Wee's 2018 article, represents a further method
 - [Mulaika Hijjas](./mulaika-hijjas.md) (2011). [Victorious Wives: The Disguised Heroine in 19th-Century Malay Syair](./victorious-wives-the-disguised-heroine-in-19th-century-malay-syair.md). ** : 332 and MB
 - Noorduyn, N. Bugis genealogy of the Raja Muda family of Riau-Johor. MB 61(2)
 - [V. Wee](./v-wee.md) (2018). [Jemberang and Alam Melayu: crossing the Straits of Melaka, Singapore and Riau](./jemberang-and-alam-melayu-crossing-the-straits-of-melaka-sin.md). *JMBRAS* 91(2): 124–133
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1933). [Outline of a Malay history of Riau](./outline-of-a-malay-history-of-riau.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 11(2): 157–160
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1933). [Outline of a Malay history of Riau](./outline-of-a-malay-history-of-riau.md). *JMBRAS* 11(2): 157–160
 
 ## References
 

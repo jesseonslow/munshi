@@ -22,7 +22,7 @@ published: false
 
 ## About
 
-The meteoric ascent of [Kuala Lumpur](./kuala-lumpur.md) from a mere inland mining centre to the administrative capital of the [Federated Malay States](./federated-[malay](./malay.md)-states.md) receives masterly treatment at the hands of John [Gullick](./john-michael-gullick.md), the indefatigable chronicler of Malayan modern [history](./history.md). [Gullick](./john-michael-gullick.md)'s account of the historical development of Kuala Lumpur is a natural companion to his History of [Selangor](./selangor.md) 1766 – 1939, published in 2004, and as far as possible should be read together, for the latter provides an illuminating foil without which one's understanding of the organic development of Kuala Lumpur would be incomplete, as [Kuala Lumpur](./kuala-lumpur.md) had originally been part of [Selangor](./selangor.md) and had, in fact, become its state capital from 1880 onwards.
+The meteoric ascent of [Kuala Lumpur](./kuala-lumpur.md) from a mere inland mining centre to the administrative capital of the [Federated Malay States](./federated-malay-states.md) receives masterly treatment at the hands of John [Gullick](./john-michael-gullick.md), the indefatigable chronicler of Malayan modern [history](./history.md). [Gullick](./john-michael-gullick.md)'s account of the historical development of Kuala Lumpur is a natural companion to his History of [Selangor](./selangor.md) 1766 – 1939, published in 2004, and as far as possible should be read together, for the latter provides an illuminating foil without which one's understanding of the organic development of Kuala Lumpur would be incomplete, as [Kuala Lumpur](./kuala-lumpur.md) had originally been part of [Selangor](./selangor.md) and had, in fact, become its state capital from 1880 onwards.
 
 Opting for a characteristically placid narrative style - carefully avoiding the lumber of historical jargon and complicated theories - Gullick proceeds to examine [various](./various.md) aspects of Kuala Lumpur history through a number of broad themes chronologically ordered. The reader is taken from the first opening lines on a fascinating odyssey of the capital's rise from humble and turbulent beginnings in the middle of the 19th century to its pre-eminent position as the socioeconomic and political hub of [Malaya](./malaya.md) on the eve of the Second World War.
 
@@ -46,14 +46,14 @@ John Michael Gullick was born in February 1916 into an affluent Bristol [family]
 - Preface
 - Acknowledgements
 - **Part 1 Early Days 1800 – 1879**
-  1. The [Klang](./klang.md) Valley
+  1. The Klang Valley
   1. A Mining Centre under Attack
   1. Struggle and Recovery
 - **Part 2 State Capital 1880 – 1895**
   1. The New Regime
   1. Rebuilding and Communications
   1. The Business Community
-  1. Health and [Environment](./environment.md)
+  1. Health and Environment
   1. Land and Open Space
   1. An Urban Community
   1. Worship and Recreation

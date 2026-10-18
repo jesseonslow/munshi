@@ -115,7 +115,7 @@ The key debates that emerge from the record concern the mechanisms of floristic 
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1901). [The flora of Mount Ophir](./the-flora-of-mount-ophir.md). *JSBRAS* 35: 1–28
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1912). [A botanical excursion to Pulau Adang](./a-botanical-excursion-to-pulau-adang.md). *JSBRAS* 61: 45–65
 - [C.F. Symington](./cf-symington.md) (1936). [The flora of Gunong Tapis in Pahang: with notes on the altitudinal zonation of the forests of the Malay Peninsula](./the-flora-of-gunong-tapis-in-pahang-with-notes-on-the-altitu.md). *JMBRAS* 14(3): 333–365
-- [L. Wray](./l-wray.md) (1890). [Journal of a collecting expedition to the mountain of Batang Padang, Perak](./journal-of-a-collecting-expedition-to-the-mountain-of-batang.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 21: 123–165
+- [L. Wray](./l-wray.md) (1890). [Journal of a collecting expedition to the mountain of Batang Padang, Perak](./journal-of-a-collecting-expedition-to-the-mountain-of-batang.md). *JSBRAS* 21: 123–165
 
 ### Singapore
 
@@ -131,7 +131,7 @@ The key debates that emerge from the record concern the mechanisms of floristic 
 
 ### Southeast Asia (excluding Malaya and Singapore)
 
-- [Bastin, J.S.](./john-bastin.md) [James Motley](./james-motley.md) and the natural history of [Labuan](./labuan.md). MB 60(2)
+- [Bastin, J.S.](./john-bastin.md) James Motley and the natural history of Labuan. MB 60(2)
 - [E.D. Merrill](./ed-merrill.md) (1917). [Contributions to our knowledge of the flora of Borneo](./contributions-to-our-knowledge-of-the-flora-of-borneo.md). *JSBRAS* 76: 75–117
 - [E.D. Merrill](./ed-merrill.md) (1917). [Alabastra borneensia](./alabastra-borneensia.md). *JSBRAS* 77: 189–247
 - [E.D. Merrill](./ed-merrill.md) (1923). [New or noteworthy Bornean plants](./new-or-noteworthy-bornean-plants.md). *JMBRAS* 1: 22–45

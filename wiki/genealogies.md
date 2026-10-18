@@ -70,7 +70,7 @@ The Society's Reprint 18, *[Papers Relating to Brunei](./papers-relating-to-brun
 - [R.O. Winstedt](./richard-olaf-winstedt.md) and [R.J. Wilkinson](./richard-james-wilkinson.md) (1974). [A History of Perak](./a-history-of-perak.md). ** : 226
 - [Noorduyn. J](./noorduyn-j.md) (1988). [The Bugis genealogy of the Raja Muda family of Riau-Johor](./the-bugis-genealogy-of-the-raja-muda-family-of-riau-johor.md). *JMBRAS* 61(2): 63–92
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1918). [Some Perak pedigrees](./some-perak-pedigrees.md). *JSBRAS* 79: 55–62
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1920). [The genealogy of Malacca’s kings from a copy of the Bustanu‘s-Salatin](./the-genealogy-of-malaccas-kings-from-a-copy-of-the-bustanus-.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 81: 39–47
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1920). [The genealogy of Malacca’s kings from a copy of the Bustanu‘s-Salatin](./the-genealogy-of-malaccas-kings-from-a-copy-of-the-bustanus-.md). *JSBRAS* 81: 39–47
 
 ## References
 

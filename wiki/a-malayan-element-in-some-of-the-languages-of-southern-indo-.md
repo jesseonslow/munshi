@@ -32,7 +32,7 @@ jstor: https://www.jstor.org/stable/41560540
 
 # A Malayan element in some of the languages of southern Indo-China
 
-This is a corrigendum issued by [C. O. Blagden](./charles-otto-blagden.md) in 1903, listing typographical and substantive corrections to his 1902 paper "A Malayan Element in some of the [Languages](./languages.md) of Southern [Indo-China](./indo-[china](./china.md).md)" ([JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) Vol. 38, pp. 1–17).
+This is a corrigendum issued by [C. O. Blagden](./charles-otto-blagden.md) in 1903, listing typographical and substantive corrections to his 1902 paper "A Malayan Element in some of the [Languages](./languages.md) of Southern [Indo-China](./indo-china.md)" ([JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) Vol. 38, pp. 1–17).
 
 ## Summary
 

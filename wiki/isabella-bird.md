@@ -38,7 +38,7 @@ The Society's [literature](./literature.md) on Isabella Bird is represented prin
 
 ## MBRAS Sources
 
-- [J.M. Gullick](./john-michael-gullick.md) (1979). [Isabella Bird’s visit to Malaya: a centenary tribute](./isabella-birds-visit-to-malaya-a-centenary-tribute.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 52(2): 113–119
+- [J.M. Gullick](./john-michael-gullick.md) (1979). [Isabella Bird’s visit to Malaya: a centenary tribute](./isabella-birds-visit-to-malaya-a-centenary-tribute.md). *JMBRAS* 52(2): 113–119
 
 ## References
 

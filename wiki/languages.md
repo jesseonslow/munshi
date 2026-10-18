@@ -146,33 +146,33 @@ The interwar and post-war periods introduced new methodological concerns. Hamilt
 
 - [C.N. Maxwell](./cn-maxwell.md) and [R.J. Wilkinson](./richard-james-wilkinson.md) (1936). [Light in the Malay language: with a foreword by R.J. Wilkinson](./light-in-the-malay-language-with-a-foreword-by-rj-wilkinson.md). *JMBRAS* 14(3): 89–154
 - [C.N. Maxwell](./cn-maxwell.md) (1938). [Language affinities](./language-affinities.md). *JMBRAS* 16: 1–99
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. ‘Malays’ meaning the Malay language](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. ‘Malays’ meaning the Malay language. *Reprint* 15
 - [Muhammad Ghazali](./muhammad-ghazali.md) (1933). [Court language and etiquette of the Malays](./court-language-and-etiquette-of-the-malays.md). *JMBRAS* 11(2): 273–287
 - Pijnapple, J. On the roots of the Malay language. SB 16
 - [R. Rost](./r-rost.md) (1885). [Malay language and literature](./malay-language-and-literature.md). *JSBRAS* 15: 93–101
-- [R.J. Wilkinson](./richard-james-wilkinson.md) (1936). [Onomatopoeia in Malay](./onomatopoeia-in-malay.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 14(3): 72–88
+- [R.J. Wilkinson](./richard-james-wilkinson.md) (1936). [Onomatopoeia in Malay](./onomatopoeia-in-malay.md). *JMBRAS* 14(3): 72–88
 
 #### Notes on individual Malay Words
 
 - [J.A. Baker](./ja-baker.md) (1939). [Notes on the meanings of some Malay words. Part III (Kedah words](./notes-on-the-meanings-of-some-malay-words.md). *JMBRAS* 17: 107–120
 - [C.O. Blagden](./co-blagden.md) (1928). [Notes on some Malay words](./notes-on-some-malay-words.md). *JMBRAS* 6(4): 36–40
-- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). [Currency, Negri Sembilan](./currency-negri-sembilan.md). *JSBRAS* 18: 356–357
+- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). Currency, Negri Sembilan. *JSBRAS* 18: 356–357
 - [W. Cameron](./w-cameron.md) and [H.N. Ridley](./henry-nicholas-ridley.md) (1899). [Bekin](./bekin.md). *JSBRAS* 32: 217
-- Anon. [Clifford, H.C. Manuk](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Clifford, H.C. Manuk. *Reprint* 15
 - [J.M. Gullick](./john-michael-gullick.md) (1953). [Style and translation in the Malay press](./style-and-translation-in-the-malay-press.md). *JMBRAS* 26: 14–23
 - [Hamilton A.W](./hamilton-aw.md) (1933). [Some Malay words](./some-malay-words.md). *JMBRAS* 11(2): 137
 - Haughton, W.T. Boriah. SB 30
 - [Luering, H.L.E](./hle-luering.md). Formation of words in Malay. SB39
 - [M.J. Manning](./mj-manning.md) (1956). [Comment on the Malay word count, 1952](./comment-on-the-malay-word-count-1952.md). *JMBRAS* 29: 37–48
 - [C.N. Maxwell](./cn-maxwell.md) (1934). [Some Malay words and derivations](./some-malay-words-and-derivations.md). *JMBRAS* 12(2): 182–183
-- Anon. [Maxwell, W.E. Serawa langut](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. ‘Malays’ meaning the Malay language](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Pagar](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Temikei; Mendikei: Kemendikei](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Jalibut/j olly-boat](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Cockup/kakap](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Galgal/gala-gala](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Jam](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Serawa langut. *Reprint* 15
+- Anon. Maxwell, W.E. ‘Malays’ meaning the Malay language. *Reprint* 15
+- Anon. Maxwell, W.E. Pagar. *Reprint* 15
+- Anon. Maxwell, W.E. Temikei; Mendikei: Kemendikei. *Reprint* 15
+- Anon. Maxwell, W.E. Jalibut/j olly-boat. *Reprint* 15
+- Anon. Maxwell, W.E. Cockup/kakap. *Reprint* 15
+- Anon. Maxwell, W.E. Galgal/gala-gala. *Reprint* 15
+- Anon. Maxwell, W.E. Jam. *Reprint* 15
 - [W.G. Maxwell](./sir-william-george-maxwell.md) (1906). [Kun and payah kun](./kun-and-payah-kun.md). *JSBRAS* 46: 25–26
 - [W.G. Maxwell](./sir-william-george-maxwell.md) (1908). [Spada](./spada.md). *JSBRAS* 50: 97–98
 - [W.G. Maxwell](./sir-william-george-maxwell.md) (1911). [Miscellaneous notes](./miscellaneous-notes.md). *JSBRAS* 57: 195–196
@@ -197,7 +197,7 @@ The interwar and post-war periods introduced new methodological concerns. Hamilt
 - [H.J. Kelsall](./hj-kelsall.md) et al. (1894). [The camphor tree and the camphor language of Johore](./the-camphor-tree-and-the-camphor-language-of-johore.md). *JSBRAS* 26: 35–37
 - [W.G. Maxwell](./sir-william-george-maxwell.md) (1911). [Miscellaneous notes](./miscellaneous-notes.md). *JSBRAS* 57: 195–196
 - McKerron, P.A.B. [A Trengganu vocabulary](./a-trengganu-vocabulary.md). MB 9(1)
-- Michluho-Mackay, N. von. Dialects of Melanesian tribes of [Malaya](./malaya.md). SB 1
+- Michluho-Mackay, N. von. Dialects of Melanesian tribes of Malaya. SB 1
 - [Noriah Mohamed](./noriah-mohamed.md) (2009). [The Malay Chetty creole language of Malacca: a historical and linguistic perspective](./the-malay-chetty-creole-language-of-malacca-a-historical-and.md). *JMBRAS* 82: 55–70
 - [W.E. Pepys](./we-pepys.md) (1916). [A Kelantan glossary](./a-kelantan-glossary.md). *JSBRAS* 74: 303–321
 - [W.G. Shellabear](./william-girdlestone-shellabear.md) (1913). [Baba Malay: an introduction to the language of the Straits-born Chinese](./baba-malay-an-introduction-to-the-language-of-the-straits-bo.md). *JSBRAS* 65: 40–63
@@ -240,7 +240,7 @@ The interwar and post-war periods introduced new methodological concerns. Hamilt
 #### Natural science terms
 
 - [E.J.H. Berwick](./ejh-berwick.md) (1953). [Some Kelantan bird names](./some-kelantan-bird-names.md). *JMBRAS* 26: 140–144
-- [Burdon, T.W](./tw-burdon.md). Malay names of salt-water [fish](./fish.md). MB 27(2)
+- [Burdon, T.W](./tw-burdon.md). Malay names of salt-water fish. MB 27(2)
 - [Hamilton A.W](./hamilton-aw.md) (1933). [Some Malay words](./some-malay-words.md). *JMBRAS* 11(2): 137
 - [Hamilton A.W](./hamilton-aw.md) and [T. Kitching](./t-kitching.md) (1930). [Malayan plants: a collection made by A.W. Hamilton of some of the commoner plants and littoral trees found on Singapore Island. Identifications and descriptions. R.E. Holttum](./malayan-plants-a-collection-made-by-aw-hamilton-of-some-of-t.md). *JMBRAS* 8(2): 318–329
 - [Hamilton A.W](./hamilton-aw.md) (1933). [A Malay garden. With botanical determinations. R.E. Holttum](./a-malay-garden-with-botanical-determinations-re-holttum.md). *JMBRAS* 11(2): 139–143
@@ -274,10 +274,10 @@ The interwar and post-war periods introduced new methodological concerns. Hamilt
 - [A.M. Ferguson](./am-ferguson.md) (1883). [Notes illustrating the changes which consonants undergo in passing from one Malayan dialect to another](./notes-illustrating-the-changes-which-consonants-undergo-in-p.md). *JSBRAS* 12: 233–244
 - [Hamilton A.W](./hamilton-aw.md) (1919). [Hindustani, Tamil, Sanskrit and other loan words in Malay](./hindustani-tamil-sanskrit-and-other-loan-words-in-malay.md). *JSBRAS* 80: 29–38
 - Hamilton, A.W. [Chinese loan-words in Malay](./chinese-loan-words-in-malay.md). MB 2(1)
-- Anon. [Marre, M.A. Malay words of Portuguese origin](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Marre, M.A. Malay words of Portuguese origin. *Reprint* 15
 - [G.E. Marrison](./ge-marrison.md) (1975). [The early Cham language, and its relationship to Malay](./the-early-cham-language-and-its-relationship-to-malay.md). *JMBRAS* 48(2): 52–59
 - [C.N. Maxwell](./cn-maxwell.md) (1938). [Language affinities](./language-affinities.md). *JMBRAS* 16: 1–99
-- Anon. [Maxwell, W.E. Malay words of Portuguese origin](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Malay words of Portuguese origin. *Reprint* 15
 - [J. Minattur](./j-minattur.md) (1966). [Gaja Mada’s palapa](./gaja-madas-palapa.md). *JMBRAS* 39: 185–187
 - [A.W. O'Sullivan](./aw-osullivan.md) (1901). [The relations between Southern India and the Straits Settlements](./the-relations-between-southern-india-and-the-straits-settlem.md). *JSBRAS* 36: 67–74
 - Texeira, M. Portuguese influence on Malay. MB 35(1)

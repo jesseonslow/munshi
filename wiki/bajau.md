@@ -19,7 +19,7 @@ generated: true
 
 ## Geographic Distribution & Settlement Patterns
 
-The Bajau are a Muslim people who constitute a well-established element of the [population](./population.md) of [British North Borneo](./british-north-[borneo](./borneo.md).md), with their principal settlements concentrated along the west coast in the Tempasuk (Kota Belud) and Tuaran Districts, extending southward to Papar and, more sparsely, northward to Marudu Bay [[1, p. 48]](#ref-1). The term *Bajau* itself is not a self-designation but the name applied to them by the [Brunei](./brunei.md) Malays; the people call themselves *Samah*, a term also used by their neighbours, the Dusun [[1, p. 48]](#ref-1). The Suluk apply the cognate form *Samal* to all the sea-roving groups and, it is reported, to the settled Bajau of North [Borneo](./borneo.md) as well [[1, p. 55]](#ref-1).
+The Bajau are a Muslim people who constitute a well-established element of the [population](./population.md) of [British North Borneo](./british-north-borneo.md), with their principal settlements concentrated along the west coast in the Tempasuk (Kota Belud) and Tuaran Districts, extending southward to Papar and, more sparsely, northward to Marudu Bay [[1, p. 48]](#ref-1). The term *Bajau* itself is not a self-designation but the name applied to them by the [Brunei](./brunei.md) Malays; the people call themselves *Samah*, a term also used by their neighbours, the Dusun [[1, p. 48]](#ref-1). The Suluk apply the cognate form *Samal* to all the sea-roving groups and, it is reported, to the settled Bajau of North [Borneo](./borneo.md) as well [[1, p. 55]](#ref-1).
 
 The settled Bajau are round-headed of Malayan but much-mixed type, and are described as lax Muslims, though a fair number now make the pilgrimage to Mecca [[1, p. 48]](#ref-1). They are evidently settlers from elsewhere, probably from the southern [Philippines](./philippines.md), who pushed back the older long-headed and pagan Dusun inhabitants from the coastal belt [[1, p. 48]](#ref-1). Evans, who first encountered the Bajau in 1910 and had always supposed them to have been in the country for at least two centuries, was astonished to learn from two informants that only seven generations, including the informants themselves, separated the present [population](./population.md) from the legendary arrival in Borneo [[1, p. 49]](#ref-1).
 
@@ -65,9 +65,9 @@ Evans's 1952 note remains the most detailed single ethnographic account of the s
 
 ## MBRAS Sources
 
-- [I.H.N. Evans](./ivor-hugh-norman-evans.md) (1952). [Notes on the Bajaus and other coastal tribes of North Borneo](./notes-on-the-bajaus-and-other-coastal-tribes-of-north-borneo.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 25: 48–55
+- [I.H.N. Evans](./ivor-hugh-norman-evans.md) (1952). [Notes on the Bajaus and other coastal tribes of North Borneo](./notes-on-the-bajaus-and-other-coastal-tribes-of-north-borneo.md). *JMBRAS* 25: 48–55
 - [Tom Harrisson](./tom-harrisson.md) (1976). [Ngaju-Bajau: significant early term usages in Southeast Asia (especially Malaysia](./ngaju-bajau-significant-early-term-usages-in-southeast-asia-.md). *JMBRAS* 49: 1–14
-- [D. Headly](./d-headly.md) (1951). [Some Illanun and Bajau marriage customs in the Kota Belud district, North Borneo](./some-illanun-and-bajau-marriage-customs-in-the-kota-belud-di.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 24(3): 159–160
+- [D. Headly](./d-headly.md) (1951). [Some Illanun and Bajau marriage customs in the Kota Belud district, North Borneo](./some-illanun-and-bajau-marriage-customs-in-the-kota-belud-di.md). *JMBRAS* 24(3): 159–160
 - Schneeburger, W.F. Bangi/Bajau vocabulary. MB 15(3)
 
 ## References

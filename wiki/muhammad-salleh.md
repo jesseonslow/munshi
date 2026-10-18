@@ -37,7 +37,7 @@ Tregonning's 1956 article remains the standard narrative account of the conflict
 
 ## MBRAS Sources
 
-- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1956). [The Mat Salleh revolt (1894–1905](./the-mat-salleh-revolt-18941905.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 29: 20–36
+- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1956). [The Mat Salleh revolt (1894–1905](./the-mat-salleh-revolt-18941905.md). *JMBRAS* 29: 20–36
 
 ## References
 

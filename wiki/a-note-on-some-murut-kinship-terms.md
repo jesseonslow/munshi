@@ -25,7 +25,7 @@ publication_type: note
 
 # A note on some Murut kinship terms
 
-A short note by Rodney Needham presenting kinship terms recorded among the Lun Daya (upper Sesayap, [British North Borneo](./british-north-[borneo](./borneo.md).md)) to supplement his earlier 1953 note on Murut kinship terminologies.
+A short note by Rodney Needham presenting kinship terms recorded among the Lun Daya (upper Sesayap, [British North Borneo](./british-north-borneo.md)) to supplement his earlier 1953 note on Murut kinship terminologies.
 
 ## Summary
 

@@ -25,7 +25,7 @@ publication_type: note
 
 # A Malay nautch
 
-[F.A. Swettenham](./sir-frank-[swettenham](./swettenham.md).md)'s 1878 account, read before the [JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) on 5 August 1878, provides one of the earliest [European](./european.md) ethnographic descriptions of a [Malay](./malay.md) nautch—a classical court dance performance witnessed in early 1875 at the Bandahara of [Pahang](./pahang.md)'s residence. The article's central contribution is its detailed observation of a performance form that [Swettenham](./swettenham.md) considered rare, seldom witnessed by Europeans, and hitherto undescribed in the [Malay](./malay.md) Peninsula (p. 163).
+[F.A. Swettenham](./sir-frank-swettenham.md)'s 1878 account, read before the [JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) on 5 August 1878, provides one of the earliest [European](./european.md) ethnographic descriptions of a [Malay](./malay.md) nautch—a classical court dance performance witnessed in early 1875 at the Bandahara of [Pahang](./pahang.md)'s residence. The article's central contribution is its detailed observation of a performance form that [Swettenham](./swettenham.md) considered rare, seldom witnessed by Europeans, and hitherto undescribed in the [Malay](./malay.md) Peninsula (p. 163).
 
 ## Summary
 

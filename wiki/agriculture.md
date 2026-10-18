@@ -86,13 +86,13 @@ A persistent debate in the [literature](./literature.md) concerns the relative i
 
 ## MBRAS Sources
 
-- [I.H. Burkill](./ih-[burkill](./burkill.md).md) (1958). [The relics & offerings from a bronze bust of Taong-Kha-Pa, founder of the Lamaist sect of the Yellow Hats](./the-relics-offerings-from-a-bronze-bust-of-taong-kha-pa-foun.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 31: 175–176
+- [I.H. Burkill](./ih-burkill.md) (1958). [The relics & offerings from a bronze bust of Taong-Kha-Pa, founder of the Lamaist sect of the Yellow Hats](./the-relics-offerings-from-a-bronze-bust-of-taong-kha-pa-foun.md). *JMBRAS* 31: 175–176
 - [Nathaniel Cantley](./nathaniel-cantley.md) (1886). [Notes on economic plants, Straits Settlements](./notes-on-economic-plants-straits-settlements.md). *JSBRAS* 18: 295-334
 - [J.C. Jackson](./jc-jackson.md) (1965). [Chinese agricultural pioneering in Singapore and Johore, 1800–1917](./chinese-agricultural-pioneering-in-singapore-and-johore-1800.md). *JMBRAS* 38: 77–105
 - [K.T. Joseph](./kt-joseph.md) (2008). [Agricultural history of Peninsular Malaysia: contributions from Indonesia](./agricultural-history-of-peninsular-malaysia-contributions-fr.md). *JMBRAS* 81
 - [Khoo Kay Kim](./khoo-kay-kim.md) (1999). [Developments relevant to Malayan agriculture in the post-rubber crisis era (1920–1921](./developments-relevant-to-malayan-agriculture-in-the-post-rub.md). *JMBRAS* 72(2): 17–47
 - [D.J.M. Tate](./djm-tate.md) (1996). [Planting in nineteenth century Sabah and Sarawak](./planting-in-nineteenth-century-sabah-and-sarawak.md). *JMBRAS* 69: 37–63
-- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1966). [The early land administration and agricultural development of Penang](./the-early-land-administration-and-agricultural-development-o.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 39(2): 274–289
+- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1966). [The early land administration and agricultural development of Penang](./the-early-land-administration-and-agricultural-development-o.md). *JMBRAS* 39(2): 274–289
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 
 ## References

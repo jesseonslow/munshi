@@ -44,7 +44,7 @@ The article is notable for its frank assessment of the relationship between colo
 
 ### Conclusion
 
-Hornaday's definitive takeaway is that [Selangor](./selangor.md), though recently opened to [European](./european.md) administration, remains a rich and largely unexplored field for [natural history](./natural-[history](./history.md).md), particularly for large mammals. He frames the territory's fauna as both a scientific resource and a practical problem for colonial governance, recommending active management of elephant populations and the continued development of infrastructure as the twin pillars of effective administration.
+Hornaday's definitive takeaway is that [Selangor](./selangor.md), though recently opened to [European](./european.md) administration, remains a rich and largely unexplored field for [natural history](./natural-history.md), particularly for large mammals. He frames the territory's fauna as both a scientific resource and a practical problem for colonial governance, recommending active management of elephant populations and the continued development of infrastructure as the twin pillars of effective administration.
 
 ## Context
 

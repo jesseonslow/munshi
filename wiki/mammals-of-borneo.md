@@ -47,7 +47,7 @@ published: false
     4. Pongidae
   5. PHOLIDOTA
     1. Manidae
-  6. [RODENTIA](./rodentia.md) (KEY)
+  6. RODENTIA (KEY)
     1. Sciuridae
     2. Muridae
     3. Hystricidae

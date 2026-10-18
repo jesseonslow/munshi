@@ -61,7 +61,7 @@ The most recent contribution, Yaakob's (2006) analysis of the 2000 census, repre
 - [Marriott, H](./h-marriott.md). Population of SS and Malaya in 19th century. SB 62
 - [V. Purcell](./victor-purcell.md) (1947). [Chinese settlement in Malacca](./chinese-settlement-in-malacca.md). *JMBRAS* 20: 115–125
 - [Usman Haji Yaakob](./usman-haji-yaakob.md) (2006). [The Malaysian census 2000: characteristics and critical issues](./the-malaysian-census-2000-characteristics-and-critical-issue.md). *JMBRAS* 79: 27–42
-- [Zaharah binti Hj. Mahmud](./zaharah-binti-hj-mahmud.md) (1970). [The period and the nature of “traditional” settlement in the Malay Peninsula](./the-period-and-the-nature-of-traditional-settlement-in-the-m.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 43(2): 81–112
+- [Zaharah binti Hj. Mahmud](./zaharah-binti-hj-mahmud.md) (1970). [The period and the nature of “traditional” settlement in the Malay Peninsula](./the-period-and-the-nature-of-traditional-settlement-in-the-m.md). *JMBRAS* 43(2): 81–112
 
 ## References
 

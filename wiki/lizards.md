@@ -58,7 +58,7 @@ The records also reveal the practical constraints of the period: the loss of dia
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1905). [Nesting of Draco fimbriatus](./nesting-of-draco-fimbriatus.md). *JSBRAS* 44: 227
 - [H.C. Robinson](./herbert-christopher-robinson.md) (1905). [Note on the occurrence in Selangor of three vertebrates new to the Malay Peninsula](./note-on-the-occurrence-in-selangor-of-three-vertebrates-new-.md). *JSBRAS* 44: 223–225
 - [M.A. Smith](./ma-smith.md) (1925). [A new ground-gecko (Gymnodactylus) from the Malay Peninsula. Records of the Raffles Museum, No. 7](./a-new-ground-gecko-gymnodactylus-from-the-malay-peninsula-re.md). *JMBRAS* 3: 87
-- [G.H. Sworder](./gh-sworder.md) (1929). [Notes on the Aphaniotis fusca (Peters](./notes-on-the-aphaniotis-fusca-peters.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 7(2): 327–335
+- [G.H. Sworder](./gh-sworder.md) (1929). [Notes on the Aphaniotis fusca (Peters](./notes-on-the-aphaniotis-fusca-peters.md). *JMBRAS* 7(2): 327–335
 
 ## References
 

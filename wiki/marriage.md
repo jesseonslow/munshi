@@ -82,17 +82,17 @@ The chronological spread of these contributions—from Winstedt's 1929 note on P
 
 ### Law and customs
 
-- [Abu Talib Ahmad](./abu-talib-ahmad.md). Marriage and divorce among [Johor](./johor.md) Malays during Japanese
-- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). [Currency, Negri Sembilan](./currency-negri-sembilan.md). *JSBRAS* 18: 356–357
+- [Abu Talib Ahmad](./abu-talib-ahmad.md). Marriage and divorce among Johor Malays during Japanese
+- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). Currency, Negri Sembilan. *JSBRAS* 18: 356–357
 - [R. Braddell](./r-braddell.md) (1921). [Chinese marriages, as regarded by the Supreme Court of the Straits Settlements](./chinese-marriages-as-regarded-by-the-supreme-court-of-the-st.md). *JSBRAS* 83: 153–165
 - [D. Headly](./d-headly.md) (1951). [Some Illanun and Bajau marriage customs in the Kota Belud district, North Borneo](./some-illanun-and-bajau-marriage-customs-in-the-kota-belud-di.md). *JMBRAS* 24(3): 159–160
 - [J.L. Humphreys](./jl-humphreys.md) (1916). [A Naning wedding-speech](./a-naning-wedding-speech.md). *JSBRAS* 72: 25–33
 - Humphreys, J.L. A Naning recital. SB 83
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. Panjat](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Panjat. *Reprint* 15
 - [W.G. Stirling](./william-george-stirling.md) (1925). [A Chinese wedding in the reform style](./a-chinese-wedding-in-the-reform-style.md). *JMBRAS* 3(3): 1–5
 - [W.W. Skeat](./walter-william-skeat.md) (1949). [The Malay boat-shaped puan](./the-malay-boat-shaped-puan.md). *JMBRAS* 22: 180–181
 - Winstedt, R.O. Hindu element in Malay wedding ceremony. SB 79
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1929). [An old Perak account of betrothal ceremonies](./an-old-perak-account-of-betrothal-ceremonies.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 7(3): 448–450
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1929). [An old Perak account of betrothal ceremonies](./an-old-perak-account-of-betrothal-ceremonies.md). *JMBRAS* 7(3): 448–450
 
 ## References
 

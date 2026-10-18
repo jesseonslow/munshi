@@ -82,7 +82,7 @@ The records collectively document performance traditions that were, at the time 
 - [Mubin Sheppard](./mubin-sheppard.md) (1938). [The Trengganu ‘rodat’](./the-trengganu-rodat.md). *JMBRAS* 16: 109–114
 - Sheppard, M. _Joget Gamelan_ Trengganu. MB 40(1)
 - Sheppard, M. _Manora_ in Kelantan. MB 46(1)
-- [Swettenham, F.A.](./sir-frank-swettenham.md) (1878). [A Malay nautch](./a-malay-nautch.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 2: 163–167
+- [Swettenham, F.A.](./sir-frank-swettenham.md) (1878). [A Malay nautch](./a-malay-nautch.md). *JSBRAS* 2: 163–167
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 
 ## References

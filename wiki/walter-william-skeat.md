@@ -57,7 +57,7 @@ Skeat's work thus occupies a distinctive position in the history of Malayan scho
 ## MBRAS Sources
 
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) et al. (1953). [The Cambridge University Expedition to parts of the Malay Peninsula, 1899–1900: personal accounts. W.W. Skeat and F.F. Laidlaw. {Introd. C.A. Gibson-Hill](./the-cambridge-university-expedition-to-parts-of-the-malay-pe.md). *JMBRAS* 26(4): 1–174
-- [Noorduyn. J](./noorduyn-j.md) (1988). [The Bugis genealogy of the Raja Muda family of Riau-Johor](./the-bugis-genealogy-of-the-raja-muda-family-of-riau-johor.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 61(2): 63–92
+- [Noorduyn. J](./noorduyn-j.md) (1988). [The Bugis genealogy of the Raja Muda family of Riau-Johor](./the-bugis-genealogy-of-the-raja-muda-family-of-riau-johor.md). *JMBRAS* 61(2): 63–92
 - [Laidlaw, F.F](./ff-laidlaw.md). Obituary. MB 26(1)
 
 ## Bibliography

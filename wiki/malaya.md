@@ -151,7 +151,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 - [Parkinson, C.N](./cn-parkinson.md). History of United Sua Betong. Monograph 26
 - [George L. Peet](./george-l-peet.md) (2017). [A Journal in the Federal Capital](./a-journal-in-the-federal-capital.md). ** : 180
 - [Shakila Yacob](./shakila-yacob.md) (2021). [PETRONAS, Oil Money, and Malaysia's National Sovereignty](./petronas-oil-money-and-malaysias-national-sovereignty.md). *JMBRAS* 94: 119–144
-- [Wong Yee Tuan](./wong-yee-tuan.md) (2010). [More than a tea planter: John Archibald Russell and his businesses in Malaya, 1899‒1933](./more-than-a-tea-planter-john-archibald-russell-and-his-busin.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 83: 29–51
+- [Wong Yee Tuan](./wong-yee-tuan.md) (2010). [More than a tea planter: John Archibald Russell and his businesses in Malaya, 1899‒1933](./more-than-a-tea-planter-john-archibald-russell-and-his-busin.md). *JMBRAS* 83: 29–51
 
 ### History
 
@@ -172,7 +172,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 - [Caldecott, A](./a-caldecott.md). Malay Peninsula in 17th and 18th centuries. SB 82
 - [W. Cheah](./w-cheah.md) (2012). [Ming China’s support for Sultan Mahmud of Melaka and its hostility towards the Portuguese after the fall of Melaka in 1511](./ming-chinas-support-for-sultan-mahmud-of-melaka-and-its-host.md). *JMBRAS* 85(2): 55–77
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1956). [On the alleged death of Sultan Al’a’ud-din of Johore at Acheh, in 1613](./on-the-alleged-death-of-sultan-alaud-din-of-johore-at-acheh-.md). *JMBRAS* 29: 125–145
-- [Jack, W](./w-jack.md). William Jack’s letters to [Nathaniel Wallich](./nathaniel-wallich.md), 1819–21. SB 7
+- [Jack, W](./w-jack.md). William Jack’s letters to Nathaniel Wallich, 1819–21. SB 7
 - Josselin de Jong, P.E. Who’s Who in the [Malay Annals](./malay-annals.md). MB 34(2)
 - [P.E. de Josselin de Jong](./pe-de-josselin-de-jong.md) (1965). [The rise and decline of a national hero](./the-rise-and-decline-of-a-national-hero.md). *JMBRAS* 38(2): 140–155
 - [D. Kraal](./d-kraal.md) (2010). [The circumstances surrounding the untimely death of Jan S. Timmerman-Thijssen, governor of Malacca 1818-1823](./the-circumstances-surrounding-the-untimely-death-of-jan-s-ti.md). *JMBRAS* 83: 9–28
@@ -232,7 +232,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 - [P.H. Kratoska](./paul-h-kratoska.md) (1984). [Penghulus in Perak and Selangor: rationalisation and decline of a traditional Malay office](./penghulus-in-perak-and-selangor-rationalisation-and-decline-.md). *JMBRAS* 57(2): 31–60
 - [Low Choo Chin](./low-choo-chin.md) (2016). [Immigration control during the Emergency](./immigration-control-during-the-emergency.md). *JMBRAS* 89: 35–59
 - [Mahani Musa](./mahani-musa.md) (2021). ['I Want to Live': Malayan Communist Party Struggles as Seen by Female Defectors](./i-want-to-live-malayan-communist-party-struggles-as-seen-by-.md). *JMBRAS* 94: 75–100
-- Milner, A.C. Who created [Malaysia](./malaysia.md)’s plural society? MB 76(2)
+- Milner, A.C. Who created Malaysia’s plural society? MB 76(2)
 - [M. Opper](./m-opper.md) (2019). [Boo Chih Fu and the first Malaysian Communist Party split](./boo-chih-fu-and-the-first-malaysian-communist-party-split.md). *JMBRAS* 92: 41–66
 - [Razan Rosman](./razan-rosman.md) and [Sarena Abdullah](./sarena-abdullah.md) (2018). [Wak Ketok and the quest for Malay identity in 1930s Malaya. Razan Rosman and Sarena Abdullah](./wak-ketok-and-the-quest-for-malay-identity-in-1930s-malaya-r.md). *JMBRAS* 91(2): 19–48
 - [Tan Miau Ing](./tan-miau-ing.md) (2015). [The formation of the Malayan Chinese Association (MCA) revisited](./the-formation-of-the-malayan-chinese-association-mca-revisit.md). *JMBRAS* 88(2): 105–124
@@ -257,7 +257,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 - [I.H.N. Evans](./ivor-hugh-norman-evans.md) (1936). [Notes on Malayan antiquities](./notes-on-malayan-antiquities.md). *JMBRAS* 14(3): 280–281
 - [Gibson-Hill, C.A](./carl-alexander-gibson-hill.md). Old boat found at Pontian. MB 25(1)
 - [Ahmad Fauzi Abdul Hamid](./ahmad-fauzi-abdul-hamid.md) et al. (2019). [Shariaization of Malay-Muslim identity in contemporary Malaysia](./shariaization-of-malay-muslim-identity-in-contemporary-malay.md). *JMBRAS* 91(2): 1–18
-- [Anon](./anon-and-unidentifiable-initials.md). [Keane, A.H. Malayan antiquities. (Review in Nature 1885)](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Keane, A.H. Malayan antiquities. (Review in Nature 1885). *Reprint* 15
 - [J. Loewenstein](./j-loewenstein.md) and [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [Papers on the Malayan metal age](./papers-on-the-malayan-metal-age.md). *JMBRAS* 29(2): 1–138
 - [H.D. Noone](./hd-noone.md) (1941). [A find of pottery sherds on a beach near Sepang, Selangor](./a-find-of-pottery-sherds-on-a-beach-near-sepang-selangor.md). *JMBRAS* 19(2): 217–218
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1924). [Antiquities of Malaya. Part I](./antiquities-of-malaya-part-i.md). *JMBRAS* 2(3): 289–291
@@ -304,7 +304,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 - [D.D. Daly](./dd-daly.md) (2025). [Surveys and Explorations in the Native States of the Malayan Peninsula, 1875–82. Facsimile reprint. With a note P. Kratoska](./surveys-and-explorations-in-the-native-states-of-the-malayan.md). *JMBRAS* 98: 99–126
 - [De Saint-Pol Lias, X.B.](./x-brau-de-saint-pol-lias.md). Interior of the Malay Peninsula. MB 94(1)
 - [J.G. Koenig](./jg-koenig.md) (1894). [Journal of a voyage from India to Siam and Malacca in 1779](./journal-of-a-voyage-from-india-to-siam-and-malacca-in-1779.md). *JSBRAS* 27: 57–133
-- Maxwell, W.E. Journal of a journey from [Province Wellesley](./province-wellesley.md) to Selama in 1874. SB 19
+- Maxwell, W.E. Journal of a journey from Province Wellesley to Selama in 1874. SB 19
 - Anon (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 - [J.J. Sheehan](./jj-sheehan.md) (1934). [Seventeenth century visitors to the Malay Peninsula](./seventeenth-century-visitors-to-the-malay-peninsula.md). *JMBRAS* 12(2): 71–107
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) et al. (1953). [The Cambridge University Expedition to parts of the Malay Peninsula, 1899–1900: personal accounts. W.W. Skeat and F.F. Laidlaw. {Introd. C.A. Gibson-Hill](./the-cambridge-university-expedition-to-parts-of-the-malay-pe.md). *JMBRAS* 26(4): 1–174

@@ -57,7 +57,7 @@ The Society's journal has documented German engagement with the Malay world acro
 - [A. Graf](./a-graf.md) (2007). [German works on Malay culture and literature since the nineteenth century](./german-works-on-malay-culture-and-literature-since-the-ninet.md). *JMBRAS* 80(2): 51–65
 - [E.U. Kratz](./eu-kratz.md) (1981). [The journey to the East: 17th and 18th century German travel books as sources of study](./the-journey-to-the-east-17th-and-18th-century-german-travel-.md). *JMBRAS* 54: 65–81
 - [H. Warnk](./h-warnk.md) (2007). [The role of translations in the development of modern Malay literature](./the-role-of-translations-in-the-development-of-modern-malay-.md). *JMBRAS* 80: 91–113
-- [H. Warnk](./h-warnk.md) (2011). [From romanticism to colonial pragmatics: Malay language and literature studies in Germany 1800‒1945](./from-romanticism-to-colonial-pragmatics-malay-language-and-l.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 84(2): 67–94
+- [H. Warnk](./h-warnk.md) (2011). [From romanticism to colonial pragmatics: Malay language and literature studies in Germany 1800‒1945](./from-romanticism-to-colonial-pragmatics-malay-language-and-l.md). *JMBRAS* 84(2): 67–94
 
 ## References
 

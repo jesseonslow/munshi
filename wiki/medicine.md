@@ -84,7 +84,7 @@ The Society's literature on medicine reveals a shifting set of priorities across
 
 - [Abdullah, Dato’ Sedia Raja](./dato-sedia-raja-abdullah.md). Mandi ayer gawar. MB 4(2)
 - [C.O. Blagden](./co-blagden.md) (1896). [Notes on the folk-lore and popular religion of the Malays](./notes-on-the-folk-lore-and-popular-religion-of-the-malays.md). *JSBRAS* 29: 1–12
-- Anon. [Burton, V. (quoted) Influence of the breath in healing](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Burton, V. (quoted) Influence of the breath in healing. *Reprint* 15
 - [M.C. Clark](./mc-clark.md) (1954). [Kalatong: the Murut treatment of chronic disease](./kalatong-the-murut-treatment-of-chronic-disease.md). *JMBRAS* 27: 68–72
 - [F.C. Colley](./fc-colley.md) (1978). [Traditional Indian medicine in Malaysia](./traditional-indian-medicine-in-malaysia.md). *JMBRAS* 51: 77–109
 - [A.H. Everett](./alfred-hart-everett.md) (1879). [On the guliga of Borneo](./on-the-guliga-of-borneo.md). *JSBRAS* 4: 56–58
@@ -93,17 +93,17 @@ The Society's literature on medicine reveals a shifting set of priorities across
 - [Hanitsch R](./hanitsch-r.md) (1918). [On a serow from Annam](./on-a-serow-from-annam.md). *JSBRAS* 78: 59–65
 - Hose, G.F. Contents of a Dyak medicine chest. SB 39
 - [H. Marriott](./h-marriott.md) (1903). [Malay witchcraft](./malay-witchcraft.md). *JSBRAS* 39: 209–210
-- Anon. [Maxwell, W.E. Medicine](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Marriott. H. Senna](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Marriott. H. Mantra](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Medicine. *Reprint* 15
+- Anon. Marriott. H. Senna. *Reprint* 15
+- Anon. Marriott. H. Mantra. *Reprint* 15
 - Metcalf, R Supernatural causes of illness in central north Borneo. MB 55(2)
 - [Perham, J](./j-perham.md). Manangism in Borneo. SB 19
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1890). [On the so-called tiger’s milk “susu rimau” of the Malays](./on-the-so-called-tigers-milk-susu-rimau-of-the-malays.md). *JSBRAS* 22: 341–344
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1900). [On the use of the slow loris in Malay medicine](./on-the-use-of-the-slow-loris-in-malay-medicine.md). *JSBRAS* 34: 31–34
-- Anon. [Scortecchini, B. The Lagundi (Vitex trifolia)](./mbras-reprint-15.md). *Reprint* 15
-- [W.W. Skeat](./walter-william-skeat.md) (1898). [Some records of Malay magic by an eye-witness](./some-records-of-malay-magic-by-an-eye-witness.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 31: 1–41
+- Anon. Scortecchini, B. The Lagundi (Vitex trifolia). *Reprint* 15
+- [W.W. Skeat](./walter-william-skeat.md) (1898). [Some records of Malay magic by an eye-witness](./some-records-of-malay-magic-by-an-eye-witness.md). *JSBRAS* 31: 1–41
 - [Smith, C.C](./cc-smith.md). Daun sengugu (Clerodendron serratum). NQ
-- [Anon](./anon-and-unidentifiable-initials.md). [Wray, L. Ipoh tree (Antiaris toxicaria)](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Wray, L. Ipoh tree (Antiaris toxicaria). *Reprint* 15
 
 ### Western Medicine
 

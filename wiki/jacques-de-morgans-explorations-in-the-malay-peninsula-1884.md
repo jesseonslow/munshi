@@ -50,16 +50,16 @@ This volume benefits from a generous endowment by DYMM Sultan Nazrin Muizzuddin 
 - Part Two: Excerpts from Selected Articles by Jacques de Morgan relating to the Malay Peninsula
 - History of the Malay Peninsula
 - The Neolithic Era in the Malay Peninsula
-- Negritos of the Malay Peninsula: [Ethnography](./ethnography.md) and Linguistics
-- On [Sakai](./sakai.md) Concepts of Law
-- Publications on the [Negritos](./negritos.md) in the Malay Peninsula
-- [Botany](./botany.md) and [Zoology](./zoology.md)
-- The [Geology](./geology.md) and Mining Industry of Perak and Neighbouring States
+- Negritos of the Malay Peninsula: Ethnography and Linguistics
+- On Sakai Concepts of Law
+- Publications on the Negritos in the Malay Peninsula
+- Botany and Zoology
+- The Geology and Mining Industry of Perak and Neighbouring States
 - Part Three: Appendices
 - Additional notes to the travel journal by Antonio J. Guerreiro
-- The [Orang Asli](./orang-asli.md) populations that Jacques de Morgan encountered during his travels by Antonio J. Guerreiro
+- The Orang Asli populations that Jacques de Morgan encountered during his travels by Antonio J. Guerreiro
 - Ethnographic Collections from the Malay Peninsula (1880-96) in the Trocadero Museum of Ethnology by Antonio J. Guerreiro
-- Introduction to J. de Morgan's collection from [Malaysia](./malaysia.md) at the Musée d'Archéologie nationale(MAN) by Christine Lorre
+- Introduction to J. de Morgan's collection from Malaysia at the Musée d'Archéologie nationale(MAN) by Christine Lorre
 - The Jacques de Morgan Collection from the Malay Peninsula. Items not moved to MAN in 2002 by Christine Lorre
 - Preliminary Catalogue of the Collection conserved at MAN
 - A Chronological and Thematic Bibliography of Publications by Jacques de Morgan

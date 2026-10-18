@@ -30,7 +30,7 @@ Several species are noted for distinctive ecological associations. *Salganea mor
 
 ## MBRAS Sources
 
-- [Hanitsch R](./hanitsch-r.md) (1915). [Malayan Blattidae](./malayan-blattidae.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 69: 17–178 and MB 1(3)
+- [Hanitsch R](./hanitsch-r.md) (1915). [Malayan Blattidae](./malayan-blattidae.md). *JSBRAS* 69: 17–178 and MB 1(3)
 
 ## References
 

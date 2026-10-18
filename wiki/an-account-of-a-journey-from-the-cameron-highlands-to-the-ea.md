@@ -30,7 +30,7 @@ jstor: https://www.jstor.org/stable/41559829
 
 # An account of a journey from the Cameron Highlands to the east coast railway and of a visit to the Temiar settlements in the valleys of the Sungai Blatop and S. Ber
 
-[A.C. Baker](./ac-baker.md), a Malayan Civil Service officer, published this reconnaissance account in 1933 documenting a journey from the [Cameron Highlands](./cameron-highlands.md) to the Gua Musang railway station through the previously unmapped interior of [Ulu Kelantan](./ulu-[kelantan](./kelantan.md).md). The expedition, directed by the Governor of the [Federated Malay States](./federated-[malay](./malay.md)-states.md), aimed to assess a potential east-west access route linking the [Cameron Highlands](./cameron-highlands.md) road system to the East Coast Railway while simultaneously recording ethnographic and geological observations of the [Temiar](./temiar.md) ([Sakai](./sakai.md)) communities encountered along the way.
+[A.C. Baker](./ac-baker.md), a Malayan Civil Service officer, published this reconnaissance account in 1933 documenting a journey from the [Cameron Highlands](./cameron-highlands.md) to the Gua Musang railway station through the previously unmapped interior of [Ulu Kelantan](./ulu-kelantan.md). The expedition, directed by the Governor of the [Federated Malay States](./federated-malay-states.md), aimed to assess a potential east-west access route linking the [Cameron Highlands](./cameron-highlands.md) road system to the East Coast Railway while simultaneously recording ethnographic and geological observations of the [Temiar](./temiar.md) ([Sakai](./sakai.md)) communities encountered along the way.
 
 ## Summary
 

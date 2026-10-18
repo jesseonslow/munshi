@@ -25,7 +25,7 @@ publication_type: journal_article
 
 # A grammar and vocabulary of the Dusun language
 
-[A.L. Gossens](./al-gossens.md) published this descriptive grammar and English-to-Dusun (Kadazan) vocabulary in 1924 in the *[Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, providing one of the earliest systematic linguistic accounts of the language spoken by the Kadazan people of the interior of [British North Borneo](./british-north-[borneo](./borneo.md).md). The work combines a concise morphological and syntactic outline with an extensive alphabetical lexicon, reflecting the colonial-era practice of documenting indigenous [languages](./languages.md) for administrative and missionary purposes.
+[A.L. Gossens](./al-gossens.md) published this descriptive grammar and English-to-Dusun (Kadazan) vocabulary in 1924 in the *[Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, providing one of the earliest systematic linguistic accounts of the language spoken by the Kadazan people of the interior of [British North Borneo](./british-north-borneo.md). The work combines a concise morphological and syntactic outline with an extensive alphabetical lexicon, reflecting the colonial-era practice of documenting indigenous [languages](./languages.md) for administrative and missionary purposes.
 
 ## Summary
 

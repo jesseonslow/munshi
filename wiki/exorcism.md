@@ -35,7 +35,7 @@ The Society's literature on exorcism rests almost entirely on [W. G. Stirling](.
 
 ## MBRAS Sources
 
-- [W.G. Stirling](./william-george-stirling.md) (1924). [Chinese exorcists](./chinese-exorcists.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 2: 41–47
+- [W.G. Stirling](./william-george-stirling.md) (1924). [Chinese exorcists](./chinese-exorcists.md). *JMBRAS* 2: 41–47
 
 ## References
 

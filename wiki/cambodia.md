@@ -41,7 +41,7 @@ The Society's literature on Cambodia has been shaped by a single but substantial
 ## MBRAS Sources
 
 - [Anon](./anon-and-unidentifiable-initials.md). Exploration in Camboja. SB 10
-- [Mohamed Zain bin Musa](./mohamed-zain-bin-musa.md) (2001). [Malay and Cham relations with the kingdom of Cambodia during and after the French protectorate (1863–2000](./malay-and-cham-relations-with-the-kingdom-of-cambodia-during.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 74(2): 1–21
+- [Mohamed Zain bin Musa](./mohamed-zain-bin-musa.md) (2001). [Malay and Cham relations with the kingdom of Cambodia during and after the French protectorate (1863–2000](./malay-and-cham-relations-with-the-kingdom-of-cambodia-during.md). *JMBRAS* 74(2): 1–21
 
 ## References
 

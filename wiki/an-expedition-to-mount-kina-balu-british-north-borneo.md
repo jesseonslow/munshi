@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41560944
 
 # An expedition to Mount Kina Balu, British North Borneo
 
-R. Hanitsch, a naturalist attached to the [Raffles](./stamford-raffles.md) Museum in [Singapore](./singapore.md), published this account in 1900 of his March–April 1899 expedition to Mount Kina Balu (Kinabalu) in [British North Borneo](./british-north-[borneo](./borneo.md).md), in which he abandoned the summit attempt at 4,200 feet and instead conducted intensive zoological collecting on the lower mountain ranges. The article combines a day-by-day field narrative with a comprehensive scientific report that yielded six new taxa to [science](./science.md), including two new genera.
+R. Hanitsch, a naturalist attached to the [Raffles](./stamford-raffles.md) Museum in [Singapore](./singapore.md), published this account in 1900 of his March–April 1899 expedition to Mount Kina Balu (Kinabalu) in [British North Borneo](./british-north-borneo.md), in which he abandoned the summit attempt at 4,200 feet and instead conducted intensive zoological collecting on the lower mountain ranges. The article combines a day-by-day field narrative with a comprehensive scientific report that yielded six new taxa to [science](./science.md), including two new genera.
 
 ## Summary
 

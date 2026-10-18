@@ -77,7 +77,7 @@ A recurring theme in this recent scholarship is one of attribution and erasure. 
 - Medway, Gathorne Gathorne-Hardy, Lord. The ‘Everett Collection’ in the Natural History Museum, London. MB 86(2)
 - [L.C. Rookmaaker](./lc-rookmaaker.md) and [John van Wyhe](./john-van-wyhe.md) (2012). [In Alfred Russel Wallace’s shadow: his forgotten assistant: Charles Allen (1839–1892](./in-alfred-russel-wallaces-shadow-his-forgotten-assistant-cha.md). *JMBRAS* 85(2): 17–54
 - [John van Wyhe](./john-van-wyhe.md) and [Gerrell M. Drawhorn](./gerrell-m-drawhorn.md) (2015). [‘I am Ali Wallace‘: The Malay Assistant of Alfred Russel Wallace](./i-am-ali-wallace.md). *JMBRAS* 88: 3-31
-- [John van Wyhe](./john-van-wyhe.md) (2018). [Wallace’s help: the many people who aided A. R. Wallace in the Malay archipelago](./wallaces-help-the-many-people-who-aided-a-r-wallace-in-the-m.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 91: 41–68
+- [John van Wyhe](./john-van-wyhe.md) (2018). [Wallace’s help: the many people who aided A. R. Wallace in the Malay archipelago](./wallaces-help-the-many-people-who-aided-a-r-wallace-in-the-m.md). *JMBRAS* 91: 41–68
 
 ## References
 

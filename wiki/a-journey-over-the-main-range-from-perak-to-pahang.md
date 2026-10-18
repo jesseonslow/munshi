@@ -26,7 +26,7 @@ publication_type: note
 
 # A journey over the main range from Perak to Pahang
 
-[J.E. Nathan](./je-nathan.md)'s 1915 account documents a west-to-east traverse of the Titiwangsa main range from Ulu Slim in [Perak](./perak.md) to the Lipis river in [Pahang](./pahang.md), retracing the route taken by [Frank Swettenham](./sir-frank-[swettenham](./swettenham.md).md) and party in 1885. Nathan's central purpose is comparative: to assess what thirty years of colonial administration and mining activity had changed in this remote interfluve, and his conclusion is that the changes have been surprisingly modest.
+[J.E. Nathan](./je-nathan.md)'s 1915 account documents a west-to-east traverse of the Titiwangsa main range from Ulu Slim in [Perak](./perak.md) to the Lipis river in [Pahang](./pahang.md), retracing the route taken by [Frank Swettenham](./sir-frank-swettenham.md) and party in 1885. Nathan's central purpose is comparative: to assess what thirty years of colonial administration and mining activity had changed in this remote interfluve, and his conclusion is that the changes have been surprisingly modest.
 
 ## Summary
 

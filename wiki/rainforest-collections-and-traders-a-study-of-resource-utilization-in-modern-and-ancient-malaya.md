@@ -44,7 +44,7 @@ Dunn was a pioneer scholar-physician in the field of international health and an
 1. Methods and Sources of Data
 1. Geographical Heterogeneity and Diversity in the Southern Malay Peninsula
 1. Present-day Biotic and Non-Biotic Resources in the Forest of the Malayan
-1. Protohistoric and Prehistoric Resources in the Forest of the Southern [Malay](./malay.md) Peninsula
+1. Protohistoric and Prehistoric Resources in the Forest of the Southern Malay Peninsula
 1. Ethnoecology
 1. Forest Product Collection and Trade in Modern Malaya
 1. Forest Product Collecting and Trade Between the 5th. and 19th. Centuries

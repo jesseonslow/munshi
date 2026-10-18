@@ -25,7 +25,7 @@ publication_type: document
 
 # A Murut vocabulary. With an introductory note G.C. Woolley
 
-[N.B. Baboneau](./nb-baboneau.md), an officer in the [British North Borneo](./british-north-[borneo](./borneo.md).md) Service, compiled this Murut vocabulary between 1911 and 1914 with the assistance of Keningau Murut speakers; it was published posthumously in 1922 with an introductory note by [G.C. Woolley](./gc-woolley.md), who supplies the ethnographic and dialectological framework. The work represents one of the earliest systematic attempts to record the Murut language in written form, produced within the context of expanding colonial administration in the interior of [British North Borneo](./british-north-borneo.md).
+[N.B. Baboneau](./nb-baboneau.md), an officer in the [British North Borneo](./british-north-borneo.md) Service, compiled this Murut vocabulary between 1911 and 1914 with the assistance of Keningau Murut speakers; it was published posthumously in 1922 with an introductory note by [G.C. Woolley](./gc-woolley.md), who supplies the ethnographic and dialectological framework. The work represents one of the earliest systematic attempts to record the Murut language in written form, produced within the context of expanding colonial administration in the interior of [British North Borneo](./british-north-borneo.md).
 
 ## Summary
 

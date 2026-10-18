@@ -40,7 +40,7 @@ publication_type: journal_article
 
 ## Abstract
 
-Huta Uruk Petros emigrated from [Sumatra](./sumatra.md) to [Perak](./perak.md) in the [Federated Malay States](./federated-[malay](./malay.md)-states.md) in 1914. He and his growing [family](./family.md) built a new life there until his and his wife’s deaths triggered a battle over custody of his children. This essay analyses the children’s decisions to ‘become [Malay](./malay.md)’ and to convert from [Christianity](./christianity.md) to [Islam](./islam.md) as they made decisions about their identity and where they belonged. Their story raises questions about the meaning of [religion](./religion.md), gender, age, kinship, law, colonial power, and local custom in a small town in British [Malaya](./malaya.md) around 1930. Decisions hinged upon welfare issues and the age of adulthood in British and Muslim law.
+Huta Uruk Petros emigrated from [Sumatra](./sumatra.md) to [Perak](./perak.md) in the [Federated Malay States](./federated-malay-states.md) in 1914. He and his growing [family](./family.md) built a new life there until his and his wife’s deaths triggered a battle over custody of his children. This essay analyses the children’s decisions to ‘become [Malay](./malay.md)’ and to convert from [Christianity](./christianity.md) to [Islam](./islam.md) as they made decisions about their identity and where they belonged. Their story raises questions about the meaning of [religion](./religion.md), gender, age, kinship, law, colonial power, and local custom in a small town in British [Malaya](./malaya.md) around 1930. Decisions hinged upon welfare issues and the age of adulthood in British and Muslim law.
 
 ## Summary
 

@@ -59,7 +59,7 @@ The bead studies represent a third strand, beginning with Gardner's 1930s collec
 - Sieveking, G. de G. Recent archaeological discoveries in Malaya –Johore Lama (1952–53). MB 27(1)
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 - [G. de G. Sieveking](./g-de-g-sieveking.md) (1955). [The fortified city of Johor Lama and the use of archaeological evidence. {In Papers on Johor Lama and the Portuguese in Malaya, 1511–1641](./the-fortified-city-of-johor-lama-and-the-use-of-archaeologic.md). *JMBRAS* 28(2): 198–199
-- [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [The stamped wares from Johore Lama](./the-stamped-wares-from-johore-lama.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 29: 194–195
+- [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [The stamped wares from Johore Lama](./the-stamped-wares-from-johore-lama.md). *JMBRAS* 29: 194–195
 
 ## References
 

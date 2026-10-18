@@ -103,8 +103,8 @@ The most recent contributions address demographic transformation and philologica
 - [S.E. Dalrymple](./se-dalrymple.md) (1884). [The Tawaran and Putatan rivers, North Borneo](./the-tawaran-and-putatan-rivers-north-borneo.md). *JSBRAS* 13: 261–272
 - [Hanitsch R](./hanitsch-r.md) (1900). [An expedition to Mount Kina Balu, British North Borneo](./an-expedition-to-mount-kina-balu-british-north-borneo.md). *JSBRAS* 34: 49–88
 - [Lee Yong Leng](./lee-yong-leng.md) (1978). [Population changes in Sabah, 1960–70](./population-changes-in-sabah-196070.md). *JMBRAS* 51: 63–76
-- [R.M. Little](./rm-little.md) (1887). [Report on a journey from Tuaran to Kiau and ascent of Kinabalu Mountain](./report-on-a-journey-from-tuaran-to-kiau-and-ascent-of-kinaba.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 19: 1–25
-- Tagge, A. [Frank Hatton](./frank-hatton.md)’s folly (in N Borneo). MB 70(1)
+- [R.M. Little](./rm-little.md) (1887). [Report on a journey from Tuaran to Kiau and ascent of Kinabalu Mountain](./report-on-a-journey-from-tuaran-to-kiau-and-ascent-of-kinaba.md). *JSBRAS* 19: 1–25
+- Tagge, A. Frank Hatton’s folly (in N Borneo). MB 70(1)
 
 ### History
 
@@ -113,7 +113,7 @@ The most recent contributions address demographic transformation and philologica
 - [Hugh Low](./sir-hugh-low.md) et al. (1998). [Papers Relating to Brunei](./papers-relating-to-brunei.md). ** : 192
 - [E.P. Gueritz](./ep-gueritz.md) (1884). [British North Borneo](./british-north-borneo.md). *JSBRAS* 14: 323–335
 - [P.J. Rivers](./pj-rivers.md) (2004). [The origin of ‘Sabah’ and a reappraisal of Overbeck as Maharajah](./the-origin-of-sabah-and-a-reappraisal-of-overbeck-as-maharaj.md). *JMBRAS* 77: 67–99
-- [Anon](./anon-and-unidentifiable-initials.md). [Schaalje, M. Ancient Chinese colony in N Borneo](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Schaalje, M. Ancient Chinese colony in N Borneo. *Reprint* 15
 - [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1956). [The Mat Salleh revolt (1894–1905](./the-mat-salleh-revolt-18941905.md). *JMBRAS* 29: 20–36
 - [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1954). [William Pryer, the founder of Sandakan](./william-pryer-the-founder-of-sandakan.md). *JMBRAS* 27: 35–50
 - Tregonning, K.G. Notes on church history in Sabah. MB 39(1)

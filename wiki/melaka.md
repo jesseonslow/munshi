@@ -134,7 +134,7 @@ From the 1970s onwards, the emphasis moved towards quantitative economic analysi
 - [P.G. de Bruijn](./pg-de-bruijn.md) and [Harrison B](./harrison-b.md) (1953). [Trade in the Straits of Malacca in 1785: a memorandum. . Harrison](./trade-in-the-straits-of-malacca-in-1785-a-memorandum-harriso.md). *JMBRAS* 26: 56–62
 - [I.H. Burkill](./ih-burkill.md) (1941). [Duarte Barbosa’s references to trade at Malacca in Cutch, Costus and Aleppo Galls](./duarte-barbosas-references-to-trade-at-malacca-in-cutch-cost.md). *JMBRAS* 19: 120–121
 - [P.G. de Bruijn](./pg-de-bruijn.md) and [Harrison B](./harrison-b.md) (1953). [Trade in the Straits of Malacca in 1785: a memorandum. . Harrison](./trade-in-the-straits-of-malacca-in-1785-a-memorandum-harriso.md). *JMBRAS* 26: 56–62
-- [D. Lewis](./diane-lewis.md) (1970). [The growth of the country trade to the Straits of Malacca, 1760–1777](./the-growth-of-the-country-trade-to-the-straits-of-malacca-17.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 43(2): 114–130
+- [D. Lewis](./diane-lewis.md) (1970). [The growth of the country trade to the Straits of Malacca, 1760–1777](./the-growth-of-the-country-trade-to-the-straits-of-malacca-17.md). *JMBRAS* 43(2): 114–130
 
 ### History
 
@@ -154,7 +154,7 @@ From the 1970s onwards, the emphasis moved towards quantitative economic analysi
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1920). [The genealogy of Malacca’s kings from a copy of the Bustanu‘s-Salatin](./the-genealogy-of-malaccas-kings-from-a-copy-of-the-bustanus-.md). *JSBRAS* 81: 39–47
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1921). [Indian and Malay beliefs](./indian-and-malay-beliefs.md). *JSBRAS* 83: 88–93
 - [Winstedt, R.O](./richard-olaf-winstedt.md). Two legends of Malacca. SB 85
-- [R. Cardon](./r-cardon.md) (1934). [Portuguese Malacca](./portuguese-malacca.md). *JMBRAS* 12(2): 1–23
+- [R. Cardon](./r-cardon.md) (1934). Portuguese Malacca. *JMBRAS* 12(2): 1–23
 - [R. Cardon](./r-cardon.md) (1947). [The old church on the Malacca hill](./the-old-church-on-the-malacca-hill.md). *JMBRAS* 20: 188–234
 - [R. Cardon](./r-cardon.md) (1948). [Old Malacca: Tranqueira and Gajah Berang](./old-malacca-tranqueira-and-gajah-berang.md). *JMBRAS* 21: 104–116
 - [W. Cheah](./w-cheah.md) (2012). [Ming China’s support for Sultan Mahmud of Melaka and its hostility towards the Portuguese after the fall of Melaka in 1511](./ming-chinas-support-for-sultan-mahmud-of-melaka-and-its-host.md). *JMBRAS* 85(2): 55–77
@@ -174,7 +174,7 @@ From the 1970s onwards, the emphasis moved towards quantitative economic analysi
 - [D.F.A. Hervey](./dudley-francis-amelius-hervey.md) and [F. Valentijn](./f-valentijn.md) (1890). [Valentyn’s account of Malacca](./valentyns-account-of-malacca.md). *JSBRAS* 22: 225–246
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1935). [The fall of Malacca](./the-fall-of-malacca.md). *JMBRAS* 13(2): 68–69
 - [Abdullah bin Abdul Kadir](./munshi-abdullah.md) and [A.H. Hill](./anthony-haydock-hill.md) (1955). [The Hikayat Abdullah; an annotated translation. A.H. Hill](./the-hikayat-abdullah-an-annotated-translation-ah-hill.md). *JMBRAS* 28(3): 1–354
-- [Anon](./anon-and-unidentifiable-initials.md). [Anon. Armenian inscription 1774](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Anon. Armenian inscription 1774. *Reprint* 15
 - [I. Baxter](./i-baxter.md) (1984). [Dutch records from Malacca in the India Office Records](./dutch-records-from-malacca-in-the-india-office-records.md). *JMBRAS* 56(2): 105–134
 - [C.O. Blagden](./co-blagden.md) and [L.A. Mills](./la-mills.md) (1925). [British Malaya, 1824–1867](./british-malaya-1824-67.md). *JMBRAS* 3(2): 1–338
 - [P. Borschberg](./peter-borschberg.md) (2010). [Ethnicity, language and culture in Melaka after the transition from Portuguese to Dutch rule (seventeenth century](./ethnicity-language-and-culture-in-melaka-after-the-transitio.md). *JMBRAS* 83(2): 93–117

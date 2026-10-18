@@ -140,7 +140,7 @@ In the Malay Peninsula, Quaritch Wales's 1970 reconsideration of his earlier arc
 - [E.E. McKinnon](./ee-mckinnon.md) (1980). [A note on a gold ‘tali’ from Kota Cina](./a-note-on-a-gold-tali-from-kota-cina.md). *JMBRAS* 53(2): 117
 - [R.S. Shelford](./rs-shelford.md) (1905). [An illustrated catalogue of the ethnographical collection of the Sarawak Museum](./an-illustrated-catalogue-of-the-ethnographical-collection-of.md). *JSBRAS* 43: 1–67
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1928). [Gold ornaments dug up at Fort Canning, Singapore](./gold-ornaments-dug-up-at-fort-canning-singapore.md). *JMBRAS* 6(4): 1–4
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [The Sundang and other Malaysian art motifs](./the-sundang-and-other-malaysian-art-motifs.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 19(2): 238–241
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [The Sundang and other Malaysian art motifs](./the-sundang-and-other-malaysian-art-motifs.md). *JMBRAS* 19(2): 238–241
 
 ## References
 

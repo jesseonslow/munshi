@@ -74,7 +74,7 @@ Tregonning's brief 1806 naval note, while geographically peripheral to the main 
 
 - [D.K. Bassett](./dk-bassett.md) (1958). [English trade in Celebes, 1613–1667](./english-trade-in-celebes-16131667.md). *JMBRAS* 31: 1–39
 - [W. Cummings](./w-cummings.md) (1998). [The Melaka Malay Diaspora in Makassar, c 1500–1669](./the-melaka-malay-diaspora-in-makassar-c-15001669.md). *JMBRAS* 71: 106–121
-- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1959). [A forgotten naval battle](./a-forgotten-naval-battle.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 32: 202–204
+- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1959). [A forgotten naval battle](./a-forgotten-naval-battle.md). *JMBRAS* 32: 202–204
 
 ## References
 

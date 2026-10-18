@@ -51,7 +51,7 @@ The records do not extend to other regions of the Malay Peninsula or Borneo, nor
 ## MBRAS Sources
 
 - [W.D. Funkhouser](./wd-funkhouser.md) (1928). [Spolia mentawiensia: Membracidae, Homoptera](./spolia-mentawiensia-membracidae-homoptera.md). *JMBRAS* 6: 13–14
-- [F. Muir](./f-muir.md) (1926). [Spolia mentawiensia. Fulgoroidea. Hornoptera. Introd. C.B. Kloss](./spolia-mentawiensia-fulgoroidea-hornoptera-introd-cb-kloss.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 4(3): 392–412
+- [F. Muir](./f-muir.md) (1926). [Spolia mentawiensia. Fulgoroidea. Hornoptera. Introd. C.B. Kloss](./spolia-mentawiensia-fulgoroidea-hornoptera-introd-cb-kloss.md). *JMBRAS* 4(3): 392–412
 
 ## References
 

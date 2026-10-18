@@ -34,7 +34,7 @@ The paper forms part of the broader "Spolia Mentawiensia" series, a systematic b
 
 ## MBRAS Sources
 
-- [R.E. Holttum](./re-holttum.md) (1928). [Spolia mentawiensia: Pteridophyta](./spolia-mentawiensia-pteridophyta.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 6: 14–23
+- [R.E. Holttum](./re-holttum.md) (1928). [Spolia mentawiensia: Pteridophyta](./spolia-mentawiensia-pteridophyta.md). *JMBRAS* 6: 14–23
 
 ## References
 

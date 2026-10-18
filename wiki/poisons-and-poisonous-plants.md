@@ -62,10 +62,10 @@ The two studies together illustrate the broadening scope of the subject as it wa
 
 ## MBRAS Sources
 
-- [Bastin, J.S.](./john-bastin.md) J.N. Foersch and the poison tree of [Java](./java.md) (Antiaris toxicaria Leschenault). MB 58(2)
+- [Bastin, J.S.](./john-bastin.md) J.N. Foersch and the poison tree of Java (Antiaris toxicaria Leschenault). MB 58(2)
 - [W.C. Brown](./wc-brown.md) (1891). [A note on rengas poisoning](./a-note-on-rengas-poisoning.md). *JSBRAS* 24: 83–85
-- [J.A. Campbell](./ja-campbell.md) (1916). [An experimental investigation concerning the effects of “Tuba” (Derris elliptica](./an-experimental-investigation-concerning-the-effects-of-tuba.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 73: 129–137
-- [Anon](./anon-and-unidentifiable-initials.md). [Wray, L. Ipoh tree (Antiaris toxicaria)](./mbras-reprint-15.md). *Reprint* 15
+- [J.A. Campbell](./ja-campbell.md) (1916). [An experimental investigation concerning the effects of “Tuba” (Derris elliptica](./an-experimental-investigation-concerning-the-effects-of-tuba.md). *JSBRAS* 73: 129–137
+- [Anon](./anon-and-unidentifiable-initials.md). Wray, L. Ipoh tree (Antiaris toxicaria). *Reprint* 15
 
 ## References
 

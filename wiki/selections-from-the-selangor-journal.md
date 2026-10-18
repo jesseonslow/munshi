@@ -34,13 +34,13 @@ Particularly enchanting is the section on People, devoted to a series of delecta
 
 - Introduction
 - References
-  1. **Kuala Lumpur** - Improvements - Open spaces - Lake Gardens - Racecourse - Cemetery and funerals - Bridges - Roads and pavements - Vehicles - Refuse disposal - Stray animals - Public nuisance - Cost of living - Surrounding [villages](./villages.md)
-  1. **The Countryside** - [Klang](./klang.md) - Kuala Selangor - Kuala Langat - Ulu Langat - [Ulu Selangor](./ulu-selangor.md) - Timber - Meteorological
+  1. **Kuala Lumpur** - Improvements - Open spaces - Lake Gardens - Racecourse - Cemetery and funerals - Bridges - Roads and pavements - Vehicles - Refuse disposal - Stray animals - Public nuisance - Cost of living - Surrounding villages
+  1. **The Countryside** - Klang - Kuala Selangor - Kuala Langat - Ulu Langat - Ulu Selangor - Timber - Meteorological
   1. **Infrastructure** - Railway - Ports - Communications - Buildings and structures - Waterworks
-  1. **[Coffee](./coffee.md)** - Estates - Cultivation methods Lands - Planters' Associations
-  1. **Commerce and Industry** - [Commerce](./commerce.md) - Currency - Savings Bank - Mining - [Fisheries](./fisheries.md)
-  1. **Public Services - Administration** - [Education](./education.md) -Electricity - Lands - Legal - Medical - [Military](./military.md) - Museum - [Newspapers](./newspapers.md) and magazines - Posts and telegraphs - [Police](./police.md) - Public works - Sanitary board - State finances - Welfare
-  1. **People** - The Malay community - Malay personalities - The [Chinese](./chinese.md) - Old hands - The Aborigines - Recreation Clubs and sport
+  1. **Coffee** - Estates - Cultivation methods Lands - Planters' Associations
+  1. **Commerce and Industry** - Commerce - Currency - Savings Bank - Mining - Fisheries
+  1. **Public Services - Administration** - Education -Electricity - Lands - Legal - Medical - Military - Museum - Newspapers and magazines - Posts and telegraphs - Police - Public works - Sanitary board - State finances - Welfare
+  1. **People** - The Malay community - Malay personalities - The Chinese - Old hands - The Aborigines - Recreation Clubs and sport
   1. **Problems - Fires** - Wild animals (as predators) - Crime
 - [Index](./index.md)
 

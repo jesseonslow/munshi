@@ -34,7 +34,7 @@ The principal source for the early history of Fraser's Hill is the memoir by J. 
 
 ## MBRAS Sources
 
-- [J.B. Scrivenor](./jb-scrivenor.md) (1931). [Recollections of Cameron’s Highlands and Fraser’s Hill](./recollections-of-camerons-highlands-and-frasers-hill.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 9: 2–14
+- [J.B. Scrivenor](./jb-scrivenor.md) (1931). [Recollections of Cameron’s Highlands and Fraser’s Hill](./recollections-of-camerons-highlands-and-frasers-hill.md). *JMBRAS* 9: 2–14
 
 ## References
 

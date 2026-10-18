@@ -60,7 +60,7 @@ The principal scholarly treatment of Perlis's history in the Society's [literatu
 
 ## MBRAS Sources
 
-- [Hussain Baba bin Mohamad](./hussain-baba-bin-mohamad.md) (1969). [Sejarah negeri dan raja-raja Perlis](./sejarah-negeri-dan-raja-raja-perlis.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 42(2): 175–196
+- [Hussain Baba bin Mohamad](./hussain-baba-bin-mohamad.md) (1969). [Sejarah negeri dan raja-raja Perlis](./sejarah-negeri-dan-raja-raja-perlis.md). *JMBRAS* 42(2): 175–196
 - [Julie Tang Su Chin](./julie-tang-su-chin.md) (2002). [Sejarah Kerajaan Perlis 1841 - 1957](./sejarah-kerajaan-perlis-1841-1957.md). ** : 370
 
 ## References

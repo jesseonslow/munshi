@@ -49,7 +49,7 @@ Cheah Boon Kheng's article, published in the *[JMBRAS](./journal-of-the-malaysia
 ## MBRAS Sources
 
 - [W. Cheah](./w-cheah.md) (1981). [Social banditry and rural crime in North Kedah, 1909–1929](./social-banditry-and-rural-crime-in-north-kedah-19091929.md). *JMBRAS* 54(2): 98–130
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. _Ganju_](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. _Ganju_. *Reprint* 15
 
 ## References
 

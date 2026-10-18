@@ -109,7 +109,7 @@ Across this entire trajectory, a persistent tension runs between the desire to d
 - [Ahmad Fauzi Abdul Hamid](./ahmad-fauzi-abdul-hamid.md) et al. (2019). [Shariaization of Malay-Muslim identity in contemporary Malaysia](./shariaization-of-malay-muslim-identity-in-contemporary-malay.md). *JMBRAS* 91(2): 1–18
 - Hussein, Syed Alatas (1968). [The grading of occupational prestige amongst the Malays in Malaysia](./the-grading-of-occupational-prestige-amongst-the-malays-in-m.md). *JMBRAS* 41: 146–156
 - Hussein, Syed Alatas (1968). [The grading of occupational prestige amongst the Malays in Malaysia](./the-grading-of-occupational-prestige-amongst-the-malays-in-m.md). *JMBRAS* 41: 146–156
-- [Archaimbault, C](./c-archaimbault.md). Sam Sam of Kedah and [Perlis](./perlis.md). MB 30(1)
+- [Archaimbault, C](./c-archaimbault.md). Sam Sam of Kedah and Perlis. MB 30(1)
 - [K.O.L. Burridge](./kol-burridge.md) (1956). [The Malay composition of a village in Johore](./the-malay-composition-of-a-village-in-johore.md). *JMBRAS* 29(3): 60–77
 - [K.O.L. Burridge](./kol-burridge.md) (1957). [Managerial influences in a Johore village](./managerial-influences-in-a-johore-village.md). *JMBRAS* 30: 93–114
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1952). [Notes on the series “Papers on Malay Subjects”](./notes-on-the-series-papers-on-malay-subjects.md). *JMBRAS* 25: 194–199

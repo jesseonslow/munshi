@@ -88,10 +88,10 @@ Alfred's contributions in the 1980s addressed the gap left by Gibson-Hill's pass
 - [H.G. Dalton](./hg-dalton.md) (1926). [Some Malay boats and their uses](./some-malay-boats-and-their-uses.md). *JMBRAS* 4(2): 192–200
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1954). [The boats of local origin employed in the Malayan fishing industry. {In Papers on Malayan fishing methods](./the-boats-of-local-origin-employed-in-the-malayan-fishing-in.md). *JMBRAS* 27(2): 145–174
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
-- [Teo Teng-hong](./teo-teng-hong.md) (1951). [Chinese ceremonies at the launching of a new boat](./chinese-ceremonies-at-the-launching-of-a-new-boat.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 24: 183–186
+- [Teo Teng-hong](./teo-teng-hong.md) (1951). [Chinese ceremonies at the launching of a new boat](./chinese-ceremonies-at-the-launching-of-a-new-boat.md). *JMBRAS* 24: 183–186
 ### Sailing boats
 
-- Abbott, W.I. Bark canoes among Jakuns and [Dayaks](./dayaks.md). SB49
+- Abbott, W.I. Bark canoes among Jakuns and Dayaks. SB49
 - [E.R. Alfred](./er-alfred.md) (1987). [Boats of Singapore](./boats-of-singapore.md). *JMBRAS* 60(2): 99–114
 - [E.R. Alfred](./er-alfred.md) (1986). [The Pulau Brani Jong](./the-pulau-brani-jong.md). *JMBRAS* 59(2): 133–138
 - [F. Andrew Smith](./f-andrew-smith.md) (2023). [James Carnegy and the ‘Country Trade’ in Penang, c.1802–1824](./james-carnegy-and-the-country-trade-in-penang-c18021824.md). *JMBRAS* 96: 51–79
@@ -109,7 +109,7 @@ Alfred's contributions in the 1980s addressed the gap left by Gibson-Hill's pass
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1952). [The Orang Laut of the Singapore River and the sampan panjang](./the-orang-laut-of-the-singapore-river-and-the-sampan-panjang.md). *JMBRAS* 25: 161–174
 - Gibson-Hill, C.A. Old boat found at Pontian. MB 25(1)
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1953). [The origin of the Trengganu perahu pinas](./the-origin-of-the-trengganu-perahu-pinas.md). *JMBRAS* 26: 206–210
-- Gibson-Hill, C.A. [Orang Laut](./orang-laut.md) of Singapore River and the _sampan panjang_. MB 42(1)
+- Gibson-Hill, C.A. Orang Laut of Singapore River and the _sampan panjang_. MB 42(1)
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
 - [Ismail Ali](./ismail-ali.md) and [J. Wong Kon Ling](./j-wong-kon-ling.md) (2008). [Boo’gok-boo’gok : the winged boat of the Sea Bajau in Sabah, Malaysia](./boogok-boogok-the-winged-boat-of-the-sea-bajau-in-sabah-mala.md). *JMBRAS* 81: 19–26
 

@@ -97,9 +97,9 @@ The records also reveal a persistent concern with attribution and erasure. Van W
 - [Khoo Kay Kim](./khoo-kay-kim.md) (1983). [Dictionary of Malaysian biography project](./dictionary-of-malaysian-biography-project.md). *JMBRAS* 56(2): 141
 - [D. Kraal](./d-kraal.md) (2010). [The circumstances surrounding the untimely death of Jan S. Timmerman-Thijssen, governor of Malacca 1818-1823](./the-circumstances-surrounding-the-untimely-death-of-jan-s-ti.md). *JMBRAS* 83: 9–28
 - [Kratoska, P.H.](./paul-h-kratoska.md) Authorship of A Yellow Sleuth. MB 89(2)
-- [Wong Ah Fook](./wong-ah-fook.md) MB 77(2)
+- Wong Ah Fook MB 77(2)
 - [B. Luyt](./brendan-luyt.md) (2019). [Producing Malaya : the photography of Carl A. Gibson-Hill](./producing-malaya-the-photography-of-carl-a-gibson-hill.md). *JMBRAS* 92: 1–20
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. T.J. Newbold](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. T.J. Newbold. *Reprint* 15
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1890). [Raja Haji](./raja-haji.md). *JSBRAS* 22: 173–224
 - [L. Metzger](./l-metzger.md) (1996). [Joseph Ducroix, a French agent of the Comintern in Singapore (1931–1932](./joseph-ducroix-a-french-agent-of-the-comintern-in-singapore-.md). *JMBRAS* 69: 1–20
 - [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md). *JMBRAS* 24(2): 1–127
@@ -118,7 +118,7 @@ The records also reveal a persistent concern with attribution and erasure. Van W
 - [Sivachandralingam Sundara Raja](./sivachandralingam-sundara-raja.md) (2021). [Thamboosamy Pillai and the Colonial Elite of British Malaya](./thamboosamy-pillai-and-the-colonial-elite-of-british-malaya.md). *JMBRAS* 94: 101–117
 - Scott, W. Journals, 1794–1805. MB 92(2)
 - Tagge, A. Hatton’s folly (in N Borneo). MB 70(1)
-- Tan Liok Ee. Tan Cheng Lok, [Tan Kah Kee](./tan-kah-kee.md) and [Lim Lian Geok](./lim-lian-geok.md). MB 68(1)
+- Tan Liok Ee. Tan Cheng Lok, Tan Kah Kee and Lim Lian Geok. MB 68(1)
 - [Tan Miau Ing](./tan-miau-ing.md) (2017). [A Chinese labour broker in Malaya: Lee Kwai Lim and his Kam Lun Tai company](./a-chinese-labour-broker-in-malaya-lee-kwai-lim-and-his-kam-l.md). *JMBRAS* 90(2): 55–69
 - [R.W. Taylor](./rw-taylor.md) (2014). [The orientalist Hans Friedrich Overbeck 1882–1942: his entomological work, prisoner-ofwar experiences and known photographic images](./the-orientalist-hans-friedrich-overbeck-18821942-his-entomol.md). *JMBRAS* 87: 37–51
 - [Thomson, J.T](./jt-thomson.md). J.R.Logan – career. SB 7
@@ -132,7 +132,7 @@ The records also reveal a persistent concern with attribution and erasure. Van W
 - [J. Chan](./j-chan.md) (2023). [Recording the Emergency: On the Historical Fiction of Jin Zhimang, Anthony Burgess, and Han Suyin](./recording-the-emergency-on-the-historical-fiction-of-jin-zhi.md). *JMBRAS* 96: 121–148
 - [Hill, L](./l-hill.md). English language fiction relating to Malaysia, Singapore and Brunei. MB 60(1)
 - [N. Khor Jin Keong](./neil-khor-jin-keong.md) (2008). [Imperial cosmopolitan Malaya: a study of Realist fiction in the Straits Chinese Magazine](./imperial-cosmopolitan-malaya-a-study-of-realist-fiction-in-t.md). *JMBRAS* 81: 27–48
-- [Peranakan](./peranakan.md) [Chinese literature](./chinese-literature.md) in [Penang](./penang.md) and the region. MB 82(2)
+- Peranakan Chinese literature in Penang and the region. MB 82(2)
 - [Mohamed Rashidi Pakri](./mohamed-rashidi-pakri.md) (2004). [Between the Malay peasants and a beautiful theory: romanticism and the imperialist agenda in Hugh Clifford’s early fiction](./between-the-malay-peasants-and-a-beautiful-theory-romanticis.md). *JMBRAS* 77(2): 107–124
 - [W.R. Roff](./william-r-roff.md) (1982). [English-language fiction relating to Malaysia, Singapore and Brunei: a check-list](./english-language-fiction-relating-to-malaysia-singapore-and-.md). *JMBRAS* 55: 62–77
 

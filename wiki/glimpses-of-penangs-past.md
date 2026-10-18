@@ -36,22 +36,22 @@ Reprint No. 33 - Glimpses of Penang's Past has been made possible through the ge
 - *Illustrations*
 - *Introduction*
 - Early Settlement
-  1. [Memoir of Captain Francis Light, Who Founded Penang](./memoir-of-captain-francis-light-who-founded-penang.md) by *A.M.S.*
-  1. [Early Days in Penang](./early-days-in-penang.md) by *the Rev. Keppel Garnier*
-  1. The Settlement of Penang by *James Scott, edited by [K.J. Fielding](./kj-fielding.md)*
-  1. [Francis Light and Penang](./francis-light-and-penang.md) by *[R. Bonney](./r-bonney.md)*
+  1. Memoir of Captain Francis Light, Who Founded Penang by *A.M.S.*
+  1. Early Days in Penang by *the Rev. Keppel Garnier*
+  1. The Settlement of Penang by *James Scott, edited by K.J. Fielding*
+  1. Francis Light and Penang by *R. Bonney*
 - Administrative and Economic Development
-  1. Plan for a Volunteer [Police](./police.md) in the Muda Districts, Province Wellesley by *J.R. Logan*
-  1. [A Note on Early Legislation in Penang](./a-note-on-early-legislation-in-penang.md) by *Tan Soo Chye*
-  1. [The Early Land Administration and Agricultural Development of Penang](./the-early-land-administration-and-agricultural-development-o.md) by *K.G. Tregonning*
-  1. Governor Bannerman and the Penang Tin Scheme 1818-1819 by *[C.D. Cowan](./cd-cowan.md)*
-  1. [Chinese](./chinese.md)-[Malay](./malay.md) Socio-Economic Networks in the Penang-[Kedah](./kedah.md)-North [Sumatra](./sumatra.md) Triangle, 1880-1909: A Case Study of [Lim Leng Cheak](./lim-leng-cheak.md) by *Wu Xiao An*
-  1. Ordering of Housing and the Urbanisation Process: Shophouses in Colonial Penang by *[Mai Lin Tjoa-Bonatz](./mai-lin-tjoa-bonatz.md)*
+  1. Plan for a Volunteer Police in the Muda Districts, Province Wellesley by *J.R. Logan*
+  1. A Note on Early Legislation in Penang by *Tan Soo Chye*
+  1. The Early Land Administration and Agricultural Development of Penang by *K.G. Tregonning*
+  1. Governor Bannerman and the Penang Tin Scheme 1818-1819 by *C.D. Cowan*
+  1. Chinese-Malay Socio-Economic Networks in the Penang-Kedah-North Sumatra Triangle, 1880-1909: A Case Study of Lim Leng Cheak by *Wu Xiao An*
+  1. Ordering of Housing and the Urbanisation Process: Shophouses in Colonial Penang by *Mai Lin Tjoa-Bonatz*
 - People and Culture
-  1. Memorandum on the [Various](./various.md) Tribes Inhabiting Penang and [Province Wellesley](./province-wellesley.md) by *[J.R. Logan](./james-richardson-logan.md)*
-  1. [Buddhist Temples and Associations in Penang](./buddhist-temples-and-associations-in-penang.md) 1845-1948 by *Benny Liow Woon Khin*
-  1. [Malay Words in Baba Hokkien](./malay-words-in-baba-hokkien.md) of Penang by *[Teoh Boon Seong](./boon-seong-teoh.md) and [Lim Beng Soon](./lim-beng-soon.md)*
-  1. Malays and [the Red and White Flag Societies](./the-red-and-white-flag-societies.md) in Penang, 1830s-1920s by *[Mahani Musa](./mahani-musa.md)*
+  1. Memorandum on the Various Tribes Inhabiting Penang and Province Wellesley by *J.R. Logan*
+  1. Buddhist Temples and Associations in Penang 1845-1948 by *Benny Liow Woon Khin*
+  1. Malay Words in Baba Hokkien of Penang by *Teoh Boon Seong and Lim Beng Soon*
+  1. Malays and the Red and White Flag Societies in Penang, 1830s-1920s by *Mahani Musa*
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

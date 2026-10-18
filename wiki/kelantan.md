@@ -122,7 +122,7 @@ The post-war period brought administrative
 
 - [R. Braddell](./r-braddell.md) (1951). [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md). *JMBRAS* 24(3): 154–157
 - [A. Rentse](./a-rentse.md) (1936). [A note on Kelantan gold coins](./a-note-on-kelantan-gold-coins.md). *JMBRAS* 14(3): 305
-- [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1940). [Report on excavation in Kelantan](./report-on-excavation-in-kelantan.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 18(2): 1–22
+- [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1940). [Report on excavation in Kelantan](./report-on-excavation-in-kelantan.md). *JMBRAS* 18(2): 1–22
 
 ### Description and travel
 
@@ -132,7 +132,7 @@ The post-war period brought administrative
 - [Clifford, H.C](./sir-hugh-charles-clifford.md). 1895 expedition to Kelantan and Trengganu. MB 34(1) and Reprints 4, 13
 - [W. Davison](./w-davison.md) (1889). [Journal of a trip to Pahang etc. with H.E. the Governor, August 17th to 27th, 1889](./journal-of-a-trip-to-pahang-etc-with-he-the-governor-august-.md). *JSBRAS* 20: 83–90
 - [Haryati Hasan](./haryati-hasan.md) (2005). [Malay women and prostitution in Kota Bharu, Kelantan, 1950s–1970s](./malay-women-and-prostitution-in-kota-bharu-kelantan-1950s197.md). *JMBRAS* 78: 97–120
-- [Hsieh Ching-kao](./hsieh-ching-kao.md). trans. [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md). Chinese account of Kelantan in 18th century. MB 26(1)
+- Hsieh Ching-kao. trans. [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md). Chinese account of Kelantan in 18th century. MB 26(1)
 - [Hsu Yun-ts'iao](./hsu-yun-tsiao.md) (1947). [Notes on Tan Tan](./notes-on-tan-tan.md). *JMBRAS* 20: 47–63
 - [S.M. Middlebrook](./sm-middlebrook.md) (1933). [Pulai: an early Chinese settlement in Kelantan](./pulai-an-early-chinese-settlement-in-kelantan.md). *JMBRAS* 11(2): 151–156
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358

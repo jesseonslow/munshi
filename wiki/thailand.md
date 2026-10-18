@@ -82,9 +82,9 @@ The 1992 institutional profile of the Siam Society by [Piriya Krairiksh](./piriy
 - [S.J. O'Connor](./sj-oconnor.md) (1968). [The Takuapa Vishnu: a further note](./the-takuapa-vishnu-a-further-note.md). *JMBRAS* 41: 205–207
 - [S.J. O'Connor](./sj-oconnor.md) (1982). [Ancient sculptures from Tambon Na San, Nakhon Si Thammarat Province, Peninsular Thailand](./ancient-sculptures-from-tambon-na-san-nakhon-si-thammarat-pr.md). *JMBRAS* 55(2): 60–61
 - [M.C. Subhadradis Diskul](./mc-subhadradis-diskul.md) (1980). [Chedi at Wat Keo, Chaiya, Suratthani](./chedi-at-wat-keo-chaiya-suratthani.md). *JMBRAS* 53(2): 1–4
-- [Wales, H.G.Q](./horace-geoffrey-quaritch-wales.md). The Takuapa [Vishnu](./vishnu.md). MB 40(1)
+- [Wales, H.G.Q](./horace-geoffrey-quaritch-wales.md). The Takuapa Vishnu. MB 40(1)
 - [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1974). [Langkasuka and Tambralinga: some archaeological notes](./langkasuka-and-tambralinga-some-archaeological-notes.md). *JMBRAS* 47: 13–40
-- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1974). [Stone brackets from Tha Rua, Nakhon Si Thammarat](./stone-brackets-from-tha-rua-nakhon-si-thammarat.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 47(2): 148–149
+- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1974). [Stone brackets from Tha Rua, Nakhon Si Thammarat](./stone-brackets-from-tha-rua-nakhon-si-thammarat.md). *JMBRAS* 47(2): 148–149
 
 ### Description and travel
 

@@ -78,7 +78,7 @@ More recently, [H.S. Barlow](./henry-sackville-barlow.md)'s 2000 note on a Georg
 
 ## MBRAS Sources
 
-- Anon. [Anon. The Light family](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Anon. The Light family. *Reprint* 15
 - [H.S. Barlow](./henry-sackville-barlow.md) (2000). [Francis Light’s “Silver Bason”?](./francis-lights-silver-bason.md). *JMBRAS* 73: 117–120
 - [H.S. Barlow](./henry-sackville-barlow.md) and [A.T. Gallop](./at-gallop.md) (2024). [A Further Note on Francis Light’s ‘Silver Bason’](./a-further-note-on-francis-lights-silver-bason.md). *JMBRAS* 97(2): 111–117
 - [R. Bonney](./r-bonney.md) (1965). [Francis Light and Penang](./francis-light-and-penang.md). *JMBRAS* 38: 135–138
@@ -89,7 +89,7 @@ More recently, [H.S. Barlow](./henry-sackville-barlow.md)'s 2000 note on a Georg
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 - [Wazir Jahan Karim](./wazir-jahan-karim.md). A revisionist account of early Penang and Francis Light. MB 85(2)
 - [F. Light](./f-light.md) and [C.E. Wurtzburg](./ce-wurtzburg.md) (1938). [A letter from Captain Light to Lord Cornwallis dated 20th June, 1788. Communicated C.E. Wurtzburg](./a-letter-from-captain-light-to-lord-cornwallis-dated-20th-ju.md). *JMBRAS* 16: 115–122
-- [C.E. Wurtzburg](./ce-wurtzburg.md) (1948). [A note on Captain Light](./a-note-on-captain-light.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 21: 116
+- [C.E. Wurtzburg](./ce-wurtzburg.md) (1948). [A note on Captain Light](./a-note-on-captain-light.md). *JMBRAS* 21: 116
 
 ## References
 

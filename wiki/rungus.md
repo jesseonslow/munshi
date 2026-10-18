@@ -41,7 +41,7 @@ The principal scholarly treatment of Rungus social organisation is G. N. Appell'
 
 ## MBRAS Sources
 
-- [G.N. Appell](./gn-appell.md) (1968). [Social groupings among the Rungus, a cognatic society of northern Borneo](./social-groupings-among-the-rungus-a-cognatic-society-of-nort.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 41(2): 193–202
+- [G.N. Appell](./gn-appell.md) (1968). [Social groupings among the Rungus, a cognatic society of northern Borneo](./social-groupings-among-the-rungus-a-cognatic-society-of-nort.md). *JMBRAS* 41(2): 193–202
 
 ## References
 

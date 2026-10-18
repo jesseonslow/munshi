@@ -36,7 +36,7 @@ Originally from [Kuala Lumpur](./kuala-lumpur.md), Mulaika Hijjas studied at Har
 - Chapter 1: Not Just Fryers of Bananas and Sweet Potatoes: Women in the Malay Literary Community
 - Chapter 2: The Best Ones Make You Cry: Genre, Gender and Catharsis
 - Chapter 3: Ruling Passions: The Control of Emotion in Syair Siti Zuhrah and Syair Sultan Yahya
-- Chapter 4: From Battlefield to Bedroom: War and [Marriage](./marriage.md) in Syair Siti Zubaidah and Syair Sultan Abdul Muluk
+- Chapter 4: From Battlefield to Bedroom: War and Marriage in Syair Siti Zubaidah and Syair Sultan Abdul Muluk
 - Chapter 5: Calculating Women, Foolish Men: Reason in Syair Siti Dhawiyyah and Syair Saudagar Bodoh
 - Conclusion: The Heritage of the Disguised Heroine Syair
 - Appendix 1: Women Authors and Copyists

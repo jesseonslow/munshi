@@ -130,7 +130,7 @@ The cumulative effect of this literature is a multi-layered understanding of Pen
 
 ### History
 
-- Anon. [Anon. The Light family](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Anon. The Light family. *Reprint* 15
 - [R. Bonney](./r-bonney.md) (1965). [Francis Light and Penang](./francis-light-and-penang.md). *JMBRAS* 38: 135–138
 - Anon (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 - [J.S. Bastin](./john-bastin.md) and [M.S. Brown](./ms-brown.md) (1959). [Historical sketch of Penang in 1794. With an appendix on the failure of Penang as a naval base and shipbuilding centre, M. Stubbs Brown. .S. Bastin](./historical-sketch-of-penang-in-1794-with-an-appendix-on-the-.md). *JMBRAS* 32: 1–32
@@ -148,11 +148,11 @@ The cumulative effect of this literature is a multi-layered understanding of Pen
 - [S.L. Lewis](./sl-lewis.md) (2009). [Print and colonial port cultures of the Indian Ocean littorals: Penang and Rangoon](./print-and-colonial-port-cultures-of-the-indian-ocean-littora.md). *JMBRAS* 82(2): 9–24
 - [Loh Wei Leng](./loh-wei-leng.md) (2009). [Penang as commercial centre: trade and shipping networks](./penang-as-commercial-centre-trade-and-shipping-networks.md). *JMBRAS* 82(2): 25–37
 - [Badriyah Haji Salleh](./badriyah-haji-salleh.md) and [Mahani Musa](./mahani-musa.md) (2013). [Muslims merchants and traders in Penang, 1860s–1970s. Mahani Musa and Badriyah Haji Salleh](./muslims-merchants-and-traders-in-penang-1860s1970s-mahani-mu.md). *JMBRAS* 86(2): 33–58
-- Anon. [Maxwell, W.E. Perak and Penang in 1829](./mbras-reprint-15.md). *Reprint* 15 and SB 15
-- Anon. [Maxwell, W.E. Visit of Lord Bentinck in 1828](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Perak and Penang in 1829. *Reprint* 15 and SB 15
+- Anon. Maxwell, W.E. Visit of Lord Bentinck in 1828. *Reprint* 15
 - Nahuis van Burgst, Baron H.G. Extracts from letters. MB 19(2)
 - Noordin Hussin. Melaka and Penang 1780–1830 compared. MB 75(2)
-- Anon. [Saunders, C.J. Malay burial ground at Penang of about 1700](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Saunders, C.J. Malay burial ground at Penang of about 1700. *Reprint* 15
 - Scott, H. The settlement of Penang. MB 28(1)
 - Anon (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 - Scott, H. Historical sketch of Penang in 1794 and its failure as a naval base and shipyard. MB 32(1)
@@ -162,7 +162,7 @@ The cumulative effect of this literature is a multi-layered understanding of Pen
 - [F. Andrew Smith](./f-andrew-smith.md) (2021). [William Scott in Penang: Missing Material, Maritime Matters, and More](./william-scott-in-penang-missing-material-maritime-matters-an.md). *JMBRAS* 94(2): 185–197
 - [F. Andrew Smith](./f-andrew-smith.md) (2023). [James Carnegy and the ‘Country Trade’ in Penang, c.1802–1824](./james-carnegy-and-the-country-trade-in-penang-c18021824.md). *JMBRAS* 96: 51–79
 - [F.G. Stevens](./fg-stevens.md) (1929). [A contribution to the early history of Prince of Wales Island](./a-contribution-to-the-early-history-of-prince-of-wales-islan.md). *JMBRAS* 7(3): 377–414
-- Vaillant, A. Penang and [Province Wellesley](./province-wellesley.md) in 1837 tr. [C. Dyer](./colin-dyer.md). MB 90(2)
+- Vaillant, A. Penang and Province Wellesley in 1837 tr. [C. Dyer](./colin-dyer.md). MB 90(2)
 - [Wazir Jahan Karim](./wazir-jahan-karim.md). Bapu Alaidin and the early settlement of Penang. MB 85(2)
 - Wu Xiao An. Sino-Malay trade relations in Penang, Kedah and N Sumatra. MB 70(2)
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325

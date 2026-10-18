@@ -51,7 +51,7 @@ Wilkinson's definitive takeaway is that Batara Guru represents the supreme deity
 
 ## Context
 
-- The article draws on primary sources published in the *[Selangor](./selangor.md) Journal* (1894, 1895) and on Wilkinson's own field collection of pantuns from an illiterate Malay informant; it also engages with [W.W. Skeat](./walter-william-skeat.md)'s *Essays relating to [Indo-China](./indo-[china](./china.md).md)* (Second Series) as a secondary reference.
+- The article draws on primary sources published in the *[Selangor](./selangor.md) Journal* (1894, 1895) and on Wilkinson's own field collection of pantuns from an illiterate Malay informant; it also engages with [W.W. Skeat](./walter-william-skeat.md)'s *Essays relating to [Indo-China](./indo-china.md)* (Second Series) as a secondary reference.
 - Wilkinson was a [Straits Settlements](./straits-settlements.md) civil servant and naturalist; the article reflects the contemporary colonial-scholarly interest in documenting "native" religious practices before their disappearance under [Islam](./islam.md) and modernization.
 
 ## References

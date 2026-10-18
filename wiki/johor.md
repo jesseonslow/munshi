@@ -97,7 +97,7 @@ More recent contributions have expanded the scope of inquiry. Borschberg's 2019 
 - [D.F.A. Hervey](./dudley-francis-amelius-hervey.md) (1881). [The Endau and its tributaries](./the-endau-and-its-tributaries.md). *JSBRAS* 8: 93–132
 - [H.W Lake](./hw-lake.md) (1894). [A journey to the source of the Indau](./a-journey-to-the-source-of-the-indau.md). *JSBRAS* 25: 1–9
 - [H.J. Kelsall](./hj-kelsall.md) and [H.W Lake](./hw-lake.md) (1894). [A journey on the Sembrong river, from Kuala Indau to Batu Pahat](./a-journey-on-the-sembrong-river-from-kuala-indau-to-batu-pah.md). *JSBRAS* 26: 1–33
-- [F.A Weld](./fa-weld.md) (2022). [Visits of the Governor of the Straits Settlements to the Maharajah of Johor in 1874, 1880, and 1882. Facsimile reprint](./visits-of-the-governor-of-the-straits-settlements-to-the-mah.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 95: 105–119
+- [F.A Weld](./fa-weld.md) (2022). [Visits of the Governor of the Straits Settlements to the Maharajah of Johor in 1874, 1880, and 1882. Facsimile reprint](./visits-of-the-governor-of-the-straits-settlements-to-the-mah.md). *JMBRAS* 95: 105–119
 
 ### Economy
 
@@ -109,7 +109,7 @@ More recent contributions have expanded the scope of inquiry. Borschberg's 2019 
 
 - [A. Rahman Tang Abdullah](./a-rahman-tang-abdullah.md) (2011). [Sultan Abu Bakar’s foreign guests and travels abroad, 1860s-1895: fact and fiction in early Malay historical accounts](./sultan-abu-bakars-foreign-guests-and-travels-abroad-1860s-18.md). *JMBRAS* 84: 1–22
 - [Abdul Aziz](./abdul-aziz.md) (1934). [The opening of the Johore dewan, 1875](./the-opening-of-the-johore-dewan-1875.md). *JMBRAS* 12(2): 168
-- [Abu Talib Ahmad](./abu-talib-ahmad.md). Marriage and [divorce](./divorce.md) among Johor Malays during Japanese
+- [Abu Talib Ahmad](./abu-talib-ahmad.md). Marriage and divorce among Johor Malays during Japanese
 - [‘Ali bin Raja Haji Ahmad Raja Haji](./ali-bin-raja-haji-ahmad-raja-haji.md) and [R.O. Winstedt](./richard-olaf-winstedt.md) (1932). [A Malay history of Riau and Johore (Tuhfat-al-Nafis)](./a-malay-history-of-riau-and-johore-tuhfat-al-nafis.md). *JMBRAS* 10(2): 1–320
 - [J. de V. Allen](./j-de-v-allen.md) (1972). [Johore 1901–1914: the railway concession; the Johore Advisory Board: Swettenham’s resignation and the first General Adviser](./johore-19011914-the-railway-concession-the-johore-advisory-b.md). *JMBRAS* 45(2): 1–28
 - [L.Y. Andaya](./leonard-andaya.md) (1972). [Raja Kechil and the Minangkabau conquest of Johor in 1718](./raja-kechil-and-the-minangkabau-conquest-of-johor-in-1718.md). *JMBRAS* 45(2): 51–75
@@ -144,7 +144,7 @@ More recent contributions have expanded the scope of inquiry. Borschberg's 2019 
 
 ### Name
 
-- Anon. [Maxwell, W.E. Johore or Johor?](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Johore or Johor?. *Reprint* 15
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1923). [Was Johore once named Langkasuka?](./was-johore-once-named-langkasuka.md). *JMBRAS* 1: 253
 
 ## References

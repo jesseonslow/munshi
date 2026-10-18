@@ -32,12 +32,12 @@ Professor Anthony John Stockwell is one of the leading historians specialising i
 
 - Introduction: the government of Malaya and the development of Malay Politics before the Japanese invasion
   1. Malay Political developments during the Japanese occupation of Malaya 1942 – 45
-  1. The emergence of a new British policy for [Malaya](./malaya.md) 1942 – 45
+  1. The emergence of a new British policy for Malaya 1942 – 45
   1. Conflict – September 1945 to April 1946
   1. The Malay response to the Malayan Union – principles and practicalities
   1. Constitutional negotiations and Malay politics
   1. UMNO and the Malays 1946 – 48
-  1. [Malay](./malay.md) radicalism 1945 – 48
+  1. Malay radicalism 1945 – 48
   1. Cult movements and the struggle for political control in the kampong 1945 – 48
   1. The Malayan Union in retrospect
 - Appendix: Biographical notes

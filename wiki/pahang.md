@@ -95,7 +95,7 @@ The most recent contribution, Tunku Tan Sri Dato' Shahriman's 2003 article on [t
 - [Shahriman bin Tunku Sulaiman Tunku Tan Sri Dato'](./shahriman-bin-tunku-sulaiman-tunku-tan-sri-dato.md) (2003). [The Pahang capital](./the-pahang-capital.md). *JMBRAS* 76(2): 87–92
 - [E. Thio](./e-thio.md) (1957). [The extension of British control to Pahang](./the-extension-of-british-control-to-pahang.md). *JMBRAS* 30: 46–74
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1932). [The early Sultans of Pahang](./the-early-sultans-of-pahang.md). *JMBRAS* 10: 45–54
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1932). [The early rulers of Perak, Pahang and Acheh](./the-early-rulers-of-perak-pahang-and-acheh.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 10: 32–44
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1932). [The early rulers of Perak, Pahang and Acheh](./the-early-rulers-of-perak-pahang-and-acheh.md). *JMBRAS* 10: 32–44
 
 ### Antiquities
 

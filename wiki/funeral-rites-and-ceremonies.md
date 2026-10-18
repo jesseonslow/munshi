@@ -94,7 +94,7 @@ Across the full span of the records, a consistent theme emerges: funeral rites a
 - [J. Kelly](./john-kelly.md) (2016). [Nation and consecration: conversions of death into sacrifice in Singapore](./nation-and-consecration-conversions-of-death-into-sacrifice-.md). *JMBRAS* 89: 84–105
 - [Li Nanlan](./li-nanlan.md). National mourning rites for Lee Kuan Yew. MB 89(1)
 - [Scott, J](./j-scott.md).G. Annamese funeral rites (extract from France and Tongking 1885). SB 15
-- [M. Topley](./m-topley.md) (1952). [Chinese rites for the repose of the soul; with special reference to Cantonese custom](./chinese-rites-for-the-repose-of-the-soul-with-special-refere.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 25: 149–160
+- [M. Topley](./m-topley.md) (1952). [Chinese rites for the repose of the soul; with special reference to Cantonese custom](./chinese-rites-for-the-repose-of-the-soul-with-special-refere.md). *JMBRAS* 25: 149–160
 
 ## References
 

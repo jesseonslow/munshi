@@ -46,7 +46,7 @@ Maxwell left Selangor in 1892 to become Colonial Secretary and later acting Gove
 
 ## MBRAS Sources
 
-- [J.M. Gullick](./john-michael-gullick.md) (1991). [William Maxwell and the study of Malay society](./william-maxwell-and-the-study-of-malay-society.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 64(2): 5–46
+- [J.M. Gullick](./john-michael-gullick.md) (1991). [William Maxwell and the study of Malay society](./william-maxwell-and-the-study-of-malay-society.md). *JMBRAS* 64(2): 5–46
 - Mohamad Rashidi Pakri. The Maxwell-Swettenham rivalry. MB 84(2)
 - [Kynnersley, C.W.S](./cws-kynnersley.md). Obituary. SB 32
 

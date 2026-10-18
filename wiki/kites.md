@@ -43,7 +43,7 @@ The principal scholarly treatment of Kelantan kite-flying in the Society's [lite
 
 ## MBRAS Sources
 
-- [A.H. Hill](./anthony-haydock-hill.md) (1952). [Some Kelantan games and entertainments](./some-kelantan-games-and-entertainments.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 25: 20–34
+- [A.H. Hill](./anthony-haydock-hill.md) (1952). [Some Kelantan games and entertainments](./some-kelantan-games-and-entertainments.md). *JMBRAS* 25: 20–34
 
 ## References
 

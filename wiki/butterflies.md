@@ -82,7 +82,7 @@ The archival record also reveals the institutional infrastructure that supported
 - [R.S. Shelford](./rs-shelford.md) (1901). [A list of the butterflies of Mt. Penrissen, Sarawak, with notes on the species](./a-list-of-the-butterflies-of-mt-penrissen-sarawak-with-notes.md). *JSBRAS* 35: 29–42
 - [R.S. Shelford](./rs-shelford.md) (1903). [A swarm of butterflies in Sarawak](./a-swarm-of-butterflies-in-sarawak.md). *JSBRAS* 39: 203–204
 - [R.S. Shelford](./rs-shelford.md) (1904). [A list of the butterflies of Borneo with description of new species](./a-list-of-the-butterflies-of-borneo-with-description-of-new-.md). *JSBRAS* 41: 81–111
-- [R.S. Shelford](./rs-shelford.md) (1906). [A list of the butterflies of Borneo, and Nymphalinae](./a-list-of-the-butterflies-of-borneo-and-nymphalinae.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 45: 89–136
+- [R.S. Shelford](./rs-shelford.md) (1906). [A list of the butterflies of Borneo, and Nymphalinae](./a-list-of-the-butterflies-of-borneo-and-nymphalinae.md). *JSBRAS* 45: 89–136
 
 ## References
 

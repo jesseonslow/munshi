@@ -69,7 +69,7 @@ Collins's 2002 study represents the most analytically sophisticated treatment in
 - [E.M. Frame](./em-frame.md) (1976). [Several musical forms of Sabah, Malaysia](./several-musical-forms-of-sabah-malaysia.md). *JMBRAS* 49(2): 156–163
 - [Hamilton, A.W](./hamilton-aw.md). The Boria. SB 82
 - [J. Harding](./harding-j.md) and [J.M. Gullick](./john-michael-gullick.md) (1997). [The music of Negara-Ku. J](./the-music-of-negara-ku-j.md). *JMBRAS* 70(2): 68–74
-- [Haughton, H.T](./haughton-ht.md). [Boria](./boria.md). SB 30
+- [Haughton, H.T](./haughton-ht.md). Boria. SB 30
 - [C.B. Kloss](./cb-kloss.md) (1906). [Malayan musical instruments](./malayan-musical-instruments.md). *JSBRAS* 45: 285–287
 - [W. Linehan](./w-linehan.md) (1951). [The nobat and the Orang Kalau of Perak](./the-nobat-and-the-orang-kalau-of-perak.md). *JMBRAS* 24(3): 60–68
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358

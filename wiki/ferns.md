@@ -69,7 +69,7 @@ The literature also reflects the practical constraints of colonial-era fieldwork
 - Hose, G.F. Catalogue of Borneo ferns. SB 32
 - Ridley, H.N. Matonia pectinata in the Karimon islands. SB 22
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1908). [A list of the ferns of the Malay Peninsula](./a-list-of-the-ferns-of-the-malay-peninsula.md). *JSBRAS* 50: 1–59 and MB 4(1)
-- [H.N. Ridley](./henry-nicholas-ridley.md) (1919). [The fern-allies and Characeae of the Malay Peninsula](./the-fern-allies-and-characeae-of-the-malay-peninsula.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 80: 139–164
+- [H.N. Ridley](./henry-nicholas-ridley.md) (1919). [The fern-allies and Characeae of the Malay Peninsula](./the-fern-allies-and-characeae-of-the-malay-peninsula.md). *JSBRAS* 80: 139–164
 
 ## References
 

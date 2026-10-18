@@ -48,15 +48,15 @@ Gimlette's account is notable for several reasons. First, it documents a specifi
 
 ## Research and Documentation
 
-The three records span a decade and a half and represent three distinct modes of engagement with bees: the botanical-entomological, the literary-ethnographic, and the ritual-ethnographic. Burkill's 1917 note is characteristically concise and mechanistic, concerned with the physical interaction between insect and flower and its reproductive consequences. It belongs to a tradition of [natural history](./natural-[history](./history.md).md) observation that treats the bee as a vector of mechanical force within a floral system. Dussek's 1928 note shifts the focus entirely to human culture, documenting the oral literature that accompanied honey collection and thereby situating the bee within a framework of Malay poetic and performative tradition. Gimlette's 1926 account occupies a middle ground, combining the personal narrative of a colonial resident with ethnographic observation of ritual practice and comparative belief.
+The three records span a decade and a half and represent three distinct modes of engagement with bees: the botanical-entomological, the literary-ethnographic, and the ritual-ethnographic. Burkill's 1917 note is characteristically concise and mechanistic, concerned with the physical interaction between insect and flower and its reproductive consequences. It belongs to a tradition of [natural history](./natural-history.md) observation that treats the bee as a vector of mechanical force within a floral system. Dussek's 1928 note shifts the focus entirely to human culture, documenting the oral literature that accompanied honey collection and thereby situating the bee within a framework of Malay poetic and performative tradition. Gimlette's 1926 account occupies a middle ground, combining the personal narrative of a colonial resident with ethnographic observation of ritual practice and comparative belief.
 
 What unites the three is a consistent refusal to treat the bee as a purely biological object. Even Burkill, whose note is the most narrowly scientific, is concerned with the bee's agency in shaping the reproductive outcome of a plant species. Dussek and Gimlette, for their part, document the bee as a figure in human cosmology and culture. The literature thus presents a composite picture in which the bee is simultaneously an ecological agent, an economic resource, and a cosmological signifier—a tripartite significance that the Society's contributors, working in different disciplines and at different times, each addressed from their own vantage point.
 
 ## MBRAS Sources
 
 - [I.H. Burkill](./ih-burkill.md) (1917). [A note upon the way in which bees settle on flowers of Derris thyrsi-flora and the injury resulting from their search for honey](./a-note-upon-the-way-in-which-bees-settle-on-flowers-of-derri.md). *JSBRAS* 77: 263–264
-- [O.T. Dussek](./ot-dussek.md) (1928). [Bersandui: verses recited by collectors of honey in Rembau](./bersandui-verses-recited-by-collectors-of-honey-in-rembau.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 6(4): 56–57
-- [J.D. Gimlette](./jd-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 4(3): 421–422
+- [O.T. Dussek](./ot-dussek.md) (1928). [Bersandui: verses recited by collectors of honey in Rembau](./bersandui-verses-recited-by-collectors-of-honey-in-rembau.md). *JMBRAS* 6(4): 56–57
+- [J.D. Gimlette](./jd-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md). *JMBRAS* 4(3): 421–422
 
 ## References
 

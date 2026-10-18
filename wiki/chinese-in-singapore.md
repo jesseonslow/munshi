@@ -83,7 +83,7 @@ More recent scholarship has expanded the analytical frame. Jones's 2009 article 
 - [R. Jones](./r-jones.md) (2009). [The Chiangchew Hokkiens, the true pioneers in the Nanyang](./the-chiangchew-hokkiens-the-true-pioneers-in-the-nanyang.md). *JMBRAS* 82(2): 39–66
 - [B.Z. Keo](./bz-keo.md) (2025). [Kapitans and Unofficials: Ethnic Intermediaries in the Straits Settlements, 1786–1942](./kapitans-and-unofficials-ethnic-intermediaries-in-the-strait.md). *JMBRAS* 98: 45–70
 - [Khoo Salma Nasution](./khoo-salma-nasution.md) (2008). [Hokkien Chinese on the Phuket mining frontier: the Penang connection and the emergence of the Phuket Baba community](./hokkien-chinese-on-the-phuket-mining-frontier-the-penang-con.md). *JMBRAS* 82(2): 81–112
-- [Khor, N.](./neil-khor-jin-keong.md) [Peranakan](./peranakan.md) [Chinese literature](./chinese-literature.md) in Penang and the region. MB 82(2)
+- [Khor, N.](./neil-khor-jin-keong.md) Peranakan Chinese literature in Penang and the region. MB 82(2)
 - [Lee Su Kim](./lee-su-kim.md) (2009). [The Peranakan associations of Malaysian and Singapore: history and current scenario](./the-peranakan-associations-of-malaysian-and-singapore-histor.md). *JMBRAS* 82(2): 167–177
 - [Loh Wei Leng](./loh-wei-leng.md) (2009). [Introduction: Penang Chinese in Penang and the region: evolving identities and networks](./introduction-penang-chinese-in-penang-and-the-region-evolvin.md). *JMBRAS* 82(2): 1–7
 - [Loh Wei Leng](./loh-wei-leng.md) (2009). [Penang as commercial centre: trade and shipping networks](./penang-as-commercial-centre-trade-and-shipping-networks.md). *JMBRAS* 82(2): 25–37
@@ -98,10 +98,10 @@ More recent scholarship has expanded the analytical frame. Jones's 2009 article 
 - [Thum Ping Tjin](./thum-ping-tjin.md) (2010). [Chinese newspapers in Singapore, 1945–1963: mediators of elite and popular tastes in culture and politics](./chinese-newspapers-in-singapore-19451963-mediators-of-elite-.md). *JMBRAS* 83: 53–76
 - [M. Topley](./m-topley.md) (1951). [Some occasional rites performed by the Singapore Cantonese](./some-occasional-rites-performed-by-the-singapore-cantonese.md). *JMBRAS* 24(3): 120–144
 - [M. Topley](./m-topley.md) (1952). [Chinese rites for the repose of the soul; with special reference to Cantonese custom](./chinese-rites-for-the-repose-of-the-soul-with-special-refere.md). *JMBRAS* 25: 149–160
-- [Topley, M](./m-topley.md). Paper [charms](./charms.md) and prayer sheets in Chinese worship. MB 26(1)
+- [Topley, M](./m-topley.md). Paper charms and prayer sheets in Chinese worship. MB 26(1)
 - [M. Topley](./m-topley.md) (1954). [Chinese women’s vegetarian houses in Singapore](./chinese-womens-vegetarian-houses-in-singapore.md). *JMBRAS* 27: 51–67
 - [M. Topley](./m-topley.md) (1956). [Chinese religion and religious institutions in Singapore](./chinese-religion-and-religious-institutions-in-singapore.md). *JMBRAS* 29: 70–118
-- [C.M. Turnbull](./constance-mary-turnbull.md) (1958). [Communal disturbances in the Straits Settlements in 1857](./communal-disturbances-in-the-straits-settlements-in-1857.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 31: 94–144
+- [C.M. Turnbull](./constance-mary-turnbull.md) (1958). [Communal disturbances in the Straits Settlements in 1857](./communal-disturbances-in-the-straits-settlements-in-1857.md). *JMBRAS* 31: 94–144
 
 ## References
 

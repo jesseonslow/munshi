@@ -63,9 +63,9 @@ No subsequent papers in the Society's journals are attested in the available rec
 ## MBRAS Sources
 
 - [N.B. Dennys](./nicholas-belfield-dennys.md) (1878). [Breeding pearls](./breeding-pearls.md). *JSBRAS* 1: 31–37
-- [Anon](./anon-and-unidentifiable-initials.md). [Dennys, N.B. Breeding pearls and bacteria in rice](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Dennys, N.B. Breeding pearls and bacteria in rice. *Reprint* 15
 - W.E. (Maxwell?) Breeding pearls. SB 3
-- [P. Pécot](./p-pécot.md) et al. (2020). [The voyages of Father Pécot in the Peninsula, 1821–23](./the-voyages-of-father-pécot-in-the-peninsula-182123.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 93(2): 167–92
+- [P. Pécot](./p-pécot.md) et al. (2020). [The voyages of Father Pécot in the Peninsula, 1821–23](./the-voyages-of-father-pécot-in-the-peninsula-182123.md). *JMBRAS* 93(2): 167–92
 
 ## References
 

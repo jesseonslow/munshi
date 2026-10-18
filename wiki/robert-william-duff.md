@@ -66,7 +66,7 @@ The final arbitration proceedings, which concluded in 1925 with an award of £37
 ## MBRAS Sources
 
 - [E. Levos](./e-levos.md) (1997). [Robert W. Duff: a British seigneur in Kelantan, 1892–1932](./robert-w-duff-a-british-seigneur-in-kelantan-18921932.md). *JMBRAS* 70: 1–19
-- [Shaharil Talib (L.R. Robert)](./shaharil-talib-lr-robert.md) (1972). [The Duff syndicate in Kelantan, 1900–1902](./the-duff-syndicate-in-kelantan-19001902.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 45: 81–110
+- [Shaharil Talib (L.R. Robert)](./shaharil-talib-lr-robert.md) (1972). [The Duff syndicate in Kelantan, 1900–1902](./the-duff-syndicate-in-kelantan-19001902.md). *JMBRAS* 45: 81–110
 
 ## References
 

@@ -25,7 +25,7 @@ publication_type: journal_article
 
 # A day at Christmas Island
 
-[H. N. Ridley](./henry-nicholas-ridley.md), Director of the [Singapore](./singapore.md) Botanic Gardens, published this [natural history](./natural-[history](./history.md).md) account in 1891 following a single day's visit to [Christmas Island](./christmas-island.md) aboard HMS *Redpole* in August 1890. The article documents the island's flora and fauna in considerable detail and uses the observations to address the broader biogeographical question of how remote oceanic [islands](./islands.md) are colonized.
+[H. N. Ridley](./henry-nicholas-ridley.md), Director of the [Singapore](./singapore.md) Botanic Gardens, published this [natural history](./natural-history.md) account in 1891 following a single day's visit to [Christmas Island](./christmas-island.md) aboard HMS *Redpole* in August 1890. The article documents the island's flora and fauna in considerable detail and uses the observations to address the broader biogeographical question of how remote oceanic [islands](./islands.md) are colonized.
 
 ## Summary
 

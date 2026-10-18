@@ -52,7 +52,7 @@ Sharpe's paper establishes the Larut Range as a distinct ornithological zone wit
 ## Context
 
 - Sharpe held the position of assistant keeper in the Zoological Department of the British Museum; the paper was originally presented to the Zoological Society of London on 3 May 1887 and [reprinted](./reprinted.md) here with the Society's permission (p. 125).
-- The study relies on the physical specimens deposited at the British Museum and on Wray's first-hand field observations from the Perak Museum station, representing an early example of the collaborative museum–field-station arrangement that characterised colonial [natural history](./natural-[history](./history.md).md) in the [Straits Settlements](./straits-settlements.md).
+- The study relies on the physical specimens deposited at the British Museum and on Wray's first-hand field observations from the Perak Museum station, representing an early example of the collaborative museum–field-station arrangement that characterised colonial [natural history](./natural-history.md) in the [Straits Settlements](./straits-settlements.md).
 
 ## References
 <!-- Grounded occurrences and citations -->

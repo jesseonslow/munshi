@@ -34,7 +34,7 @@ The Society's engagement with Brandstetter's work was mediated almost entirely t
 
 ## MBRAS Sources
 
-- [C.O. Blagden](./co-blagden.md) (1905). [Dr. Brandstetter’s Malayo-Polynesian researches: an appreciation](./dr-brandstetters-malayo-polynesian-researches-an-appreciatio.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 42: 211–216
+- [C.O. Blagden](./co-blagden.md) (1905). [Dr. Brandstetter’s Malayo-Polynesian researches: an appreciation](./dr-brandstetters-malayo-polynesian-researches-an-appreciatio.md). *JSBRAS* 42: 211–216
 
 ## References
 

@@ -46,7 +46,7 @@ Subsequent contributions were more limited in scope. Linehan's 1926 note in the 
 - [W. Linehan](./w-linehan.md) (1926). [Reinstatement of an orang hulur](./reinstatement-of-an-orang-hulur.md). *JMBRAS* 4(2): 184–186
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1890). [The law relating to slavery among the Malays (with extracts from the Perak Code of Laws relating to slavery: the original text with transliteration and translation](./the-law-relating-to-slavery-among-the-malays-with-extracts-f.md). *JSBRAS* 22: 247–297
 - [Patrick Sullivan](./patrick-sullivan.md) (1982). [Social Relations of Dependence in a Malay State: 19th Century Perak](./social-relations-of-dependence-in-a-malay-state-19th-century-perak.md). ** : 102
-- Tregonning. K.G. The elimination of slavery in North [Borneo](./borneo.md). MB 26(1)
+- Tregonning. K.G. The elimination of slavery in North Borneo. MB 26(1)
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 
 ## References

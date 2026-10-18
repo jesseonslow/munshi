@@ -34,7 +34,7 @@ This volume benefits from the generous sponsorship by Think City Sdn Bhd, an urb
 ## Contents
 
 - Introduction
-- Chapter 1: Historical Context, Pre-18th century Trade and [Shipping](./shipping.md) in the [Melaka](./melaka.md) Strait
+- Chapter 1: Historical Context, Pre-18th century Trade and Shipping in the Melaka Strait
 - Chapter 2: 1786-1830: Colonial Beginnings, Early Settlement
 - Chapter 3: 1830-1867: Vicissitudes, Addressing Challenges Arising in the Region
 - Chapter 4: 1868-1945: Transitions, Entrepot to Malayan Port

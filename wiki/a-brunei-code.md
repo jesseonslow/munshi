@@ -57,7 +57,7 @@ A central argument is that the synergy between scientific collecting, the establ
 - The 1905 FMS Museums expedition to Gunung Tahan (the highest peak in Peninsular Malaysia) was partly funded by the British Museum; specimens were divided between that museum and the Selangor Museum, with seven birds from the expedition now in World Museum (p. 134).
 - Robinson's 1928 field guide *The Birds of the Malay Peninsula* was described by Frederick Nutter Chasen as having "stimulated an interest in birds throughout the country that has added more to our knowledge of life-histories in one decade than in the previous fifty years" (p. 135).
 - By 1931, Scrivenor reported weekend "invasions" of the hill stations by European residents, confirming the transition from scientific collecting sites to popular resorts (p. 136).
-- The Selangor Museum was demolished in 1959; most of its bird collections were transferred to the [Raffles](./stamford-raffles.md) Museum (now the [Lee Kong Chian](./lee-kong-chian.md) [Natural History](./natural-[history](./history.md).md) Museum, [Singapore](./singapore.md)) in 1926, with additional holdings at NHMUK and the American Museum of [Natural History](./natural-history.md) (pp. 136–137).
+- The Selangor Museum was demolished in 1959; most of its bird collections were transferred to the [Raffles](./stamford-raffles.md) Museum (now the [Lee Kong Chian](./lee-kong-chian.md) [Natural History](./natural-history.md) Museum, [Singapore](./singapore.md)) in 1926, with additional holdings at NHMUK and the American Museum of [Natural History](./natural-history.md) (pp. 136–137).
 
 ### Conclusion
 

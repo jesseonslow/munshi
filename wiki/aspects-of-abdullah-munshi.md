@@ -36,7 +36,7 @@ The second section turns to Abdullah as a person. Traill resolves the disputed q
 ### Key Findings
 
 - Alfred North's 1843 document (held at the Library of Congress, Washington, published by C. Skinner, B.K.1. 1978) identifies North as the "friend" who prompted Abdullah to write the *Hikayat*, providing a written list of topics that corresponds closely to the work's actual structure (pp. 36–37).
-- Traill argues Abdullah's birth date was 18 August 1795, the morning the British took Malacca from the Dutch under Major Cook, based on the opening paragraph of the chapter "Peri Abdullah Di-Peranakkan" in the *Hikayat* ([Malay Literature](./malay-[literature](./literature.md).md) Series 4, 1949, p. 9 et seq.) (pp. 44–45).
+- Traill argues Abdullah's birth date was 18 August 1795, the morning the British took Malacca from the Dutch under Major Cook, based on the opening paragraph of the chapter "Peri Abdullah Di-Peranakkan" in the *Hikayat* ([Malay Literature](./malay-literature.md) Series 4, 1949, p. 9 et seq.) (pp. 44–45).
 - The *Hikayat* was completed in 1843 and lithographed in 1849; in the 1849 edition Abdullah deleted the reference to his being "46 years of age" that appeared in the 1843 text, suggesting he recognised the figure was incorrect (pp. 43–44).
 - Abdullah's fee as interpreter on his voyage to [Kelantan](./kelantan.md) was $80/-, and his missionary employers agreed to his absence partly "to help to pay his debts" (p. 51).
 - Mohd. Ibrahim bin Abdullah, Abdullah's son, served as Dato' Dalam of the [Johore](./johor.md) Court, accompanied [Sultan Abu Bakar](./sultan-abu-bakar.md) to Europe in 1878, and died in 1904; his *Kisah Pelayaran* was printed in 1919 (pp. 46–47).

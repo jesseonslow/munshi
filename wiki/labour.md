@@ -60,7 +60,7 @@ The most recent contribution, Kaur's 2000 article, marks a decisive turn towards
 - [W.L. Blythe](./wl-blythe.md) (1947). [Historical sketch of Chinese labour in Malaya](./historical-sketch-of-chinese-labour-in-malaya.md). *JMBRAS* 20: 64–114
 - [Leong Yee Fong](./leong-yee-fong.md) (1996). [Labour laws and the development of trade unionism in peninsular Malaysia, 1945–1960](./labour-laws-and-the-development-of-trade-unionism-in-peninsu.md). *JMBRAS* 69(2): 23–38
 - [C.M. Turnbull](./constance-mary-turnbull.md) (1970). [Convicts in the Straits Settlements, 1826–1867](./convicts-in-the-straits-settlements-18261867.md). *JMBRAS* 43: 87–103
-- [Yeo Kim Wah](./yeo-kim-wah.md) (1976). [Communist involvement in Malayan labour strikes: 1936 (The communist challenge in the Malayan labour scene, Sept. 1936–Mar. 1937](./communist-involvement-in-malayan-labour-strikes-1936-the-com.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 49(2): 36–79
+- [Yeo Kim Wah](./yeo-kim-wah.md) (1976). [Communist involvement in Malayan labour strikes: 1936 (The communist challenge in the Malayan labour scene, Sept. 1936–Mar. 1937](./communist-involvement-in-malayan-labour-strikes-1936-the-com.md). *JMBRAS* 49(2): 36–79
 
 ### In Java
 

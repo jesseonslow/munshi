@@ -58,7 +58,7 @@ A later entry, Maxwell's 1997 '[Notes and Queries](./notes-and-queries.md),' app
 
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1997). [Notes and Queries](./notes-and-queries.md). ** : 146
 - To Muda Orang Kaya Besar. The Pancha Persada. MB 24(3)
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1931). [Tokin](./tokin.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 9: 137
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1931). [Tokin](./tokin.md). *JMBRAS* 9: 137
 
 ## References
 

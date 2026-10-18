@@ -75,7 +75,7 @@ The British Library's collection remains the unrivalled resource for the study o
 - [P.H. Kratoska](./paul-h-kratoska.md) and [Mubin Sheppard](./mubin-sheppard.md) (2022). [Dato Haji Mubin Sheppard. With a note P. Kratoska](./dato-haji-mubin-sheppard-with-a-note-p-kratoska.md). *JMBRAS* 95: 95–103
 - [R. Tol](./r-tol.md) (2020). [Pengembaraan La Galigo ke Washington D.C.: Memperkenalkan Husin bin Ismail [The La Galigo manuscripts in Washington D.C.: Introducing Husin bin Ismail](./pengembaraan-la-galigo-ke-washington-dc-memperkenalkan-husin.md). *JMBRAS* 93(2): 65–72
 - [J. Van Der Putten](./j-van-der-putten.md) (2020). [Literary agents in the Malay World: Scribes and copyists](./literary-agents-in-the-malay-world-scribes-and-copyists.md). *JMBRAS* 93(2): 1–9
-- [C.E. Wurtzburg](./ce-wurtzburg.md) (1950). [The Baptist mission press at Bencoolen](./the-baptist-mission-press-at-bencoolen.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 23(3): 136–142
+- [C.E. Wurtzburg](./ce-wurtzburg.md) (1950). [The Baptist mission press at Bencoolen](./the-baptist-mission-press-at-bencoolen.md). *JMBRAS* 23(3): 136–142
 
 ## References
 

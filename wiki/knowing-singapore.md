@@ -29,7 +29,7 @@ What was Singapore before T. S. [Raffles](./stamford-raffles.md) set up an [East
 
 ## Contents
 
-- Introduction by [Kwa Chong Guan](./kwa-chong-guan.md)
+- Introduction by Kwa Chong Guan
 - Part 1: Singapore and its Straits in European Publications, c. 1400–1819 13
 - Definitions and Methodology
 - Quantification and Categorisation

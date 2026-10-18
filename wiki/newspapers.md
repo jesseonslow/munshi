@@ -79,7 +79,7 @@ J.M. Gullick's 1953 linguistic survey and Thum Ping Tjin's 2010 study of the Chi
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1935). [The Singapore Chronicle, 1824–37](./the-singapore-chronicle-182437.md). *JMBRAS* 26: 175–199
 - [J.M. Gullick](./john-michael-gullick.md) (1953). [Style and translation in the Malay press](./style-and-translation-in-the-malay-press.md). *JMBRAS* 26: 14–23
 - [R.D. Hill](./rd-hill.md) (1971). [Materials for historical geography and economic history of Southeast Asia in nineteenth century Malayan newspapers](./materials-for-historical-geography-and-economic-history-of-s.md). *JMBRAS* 44(2): 151–198
-- [Thum Ping Tjin](./thum-ping-tjin.md) (2010). [Chinese newspapers in Singapore, 1945–1963: mediators of elite and popular tastes in culture and politics](./chinese-newspapers-in-singapore-19451963-mediators-of-elite-.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 83: 53–76
+- [Thum Ping Tjin](./thum-ping-tjin.md) (2010). [Chinese newspapers in Singapore, 1945–1963: mediators of elite and popular tastes in culture and politics](./chinese-newspapers-in-singapore-19451963-mediators-of-elite-.md). *JMBRAS* 83: 53–76
 - [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md). Malay journalism. MB 19(2)
 
 ## References

@@ -78,7 +78,7 @@ A persistent historiographical tension runs through the literature: the question
 - [Izrin Muaz Md Adnan](./izrin-muaz-md-adnan.md) (2012). [A history of the Acheen Street Malay enclave from oral history accounts](./a-history-of-the-acheen-street-malay-enclave-from-oral-histo.md). *JMBRAS* 85: 1–44
 - [R. Jones](./r-jones.md) (2009). [The Chiangchew Hokkiens, the true pioneers in the Nanyang](./the-chiangchew-hokkiens-the-true-pioneers-in-the-nanyang.md). *JMBRAS* 82(2): 39–66
 - [Khoo Salma Nasution](./khoo-salma-nasution.md) (2008). [Hokkien Chinese on the Phuket mining frontier: the Penang connection and the emergence of the Phuket Baba community](./hokkien-chinese-on-the-phuket-mining-frontier-the-penang-con.md). *JMBRAS* 82(2): 81–112
-- [Khor, N.](./neil-khor-jin-keong.md) Peranakan [Chinese literature](./chinese-literature.md) in Penang and the region. MB 82(2)
+- [Khor, N.](./neil-khor-jin-keong.md) Peranakan Chinese literature in Penang and the region. MB 82(2)
 - [Lee Su Kim](./lee-su-kim.md) (2009). [The Peranakan associations of Malaysian and Singapore: history and current scenario](./the-peranakan-associations-of-malaysian-and-singapore-histor.md). *JMBRAS* 82(2): 167–177
 - [S.L. Lewis](./sl-lewis.md) (2009). [Print and colonial port cultures of the Indian Ocean littorals: Penang and Rangoon](./print-and-colonial-port-cultures-of-the-indian-ocean-littora.md). *JMBRAS* 82(2): 9–24
 - [Loh Wei Leng](./loh-wei-leng.md) (2009). [Introduction: Penang Chinese in Penang and the region: evolving identities and networks](./introduction-penang-chinese-in-penang-and-the-region-evolvin.md). *JMBRAS* 82(2): 1–7
@@ -90,7 +90,7 @@ A persistent historiographical tension runs through the literature: the question
 - [Tan Chee Beng](./tan-chee-beng.md) (1980). [Baba Malay dialect](./baba-malay-dialect.md). *JMBRAS* 53: 150–166
 - [Tan Chee Beng](./tan-chee-beng.md) (1982). [Peranakan Chinese in northeast Kelantan, with special reference to Chinese religion](./peranakan-chinese-in-northeast-kelantan-with-special-referen.md). *JMBRAS* 55: 26–52
 - [Tan Sooi Beng](./tan-sooi-beng.md) (2009). [Peranakan street culture in Penang: towards revitalization](./peranakan-street-culture-in-penang-towards-revitalization.md). *JMBRAS* 82(2): 157–166
-- [Lim Beng Soon](./lim-beng-soon.md) and [Boon Seong Teoh](./boon-seong-teoh.md) (1999). [Malay words in Baba Hokkien](./malay-words-in-baba-hokkien.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 72: 125–137
+- [Lim Beng Soon](./lim-beng-soon.md) and [Boon Seong Teoh](./boon-seong-teoh.md) (1999). [Malay words in Baba Hokkien](./malay-words-in-baba-hokkien.md). *JMBRAS* 72: 125–137
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 - [Wazir Jahan Karim](./wazir-jahan-karim.md). Bapu Alaidin and the early settlement of Penang. MB 85(2)
 

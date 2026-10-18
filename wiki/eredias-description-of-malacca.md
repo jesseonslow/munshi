@@ -46,15 +46,15 @@ John Vivian Gottlieb Mills (1887-1987) began his career in [Malaya](./malaya.md)
 - Plan of the Fortification of the Citadel of Malacca
 - Hills and Rivers of Malacca
 - Outskirts of Malacca Town
-- [Ptolemy](./ptolemy.md)’s Map of Asia and S E Asia
+- Ptolemy’s Map of Asia and S E Asia
 - District of Malacca
 - An Ancient Map showing the Isthmus of Tanjong Tuan and Tanjong Batuala
 - Eredia’s Map showing Tanjong Tuan (near Malacca) close to Tanjong Batuala (on Sumatra)
 - Sketch of an open pod of durian
 - Sketch of a mangosteen
 - A Map of the Malay Peninsula and Sumatra
-- A Map of [Sumatra](./sumatra.md) during Eredia’s Period
-- A man wearing a sarong and [kris](./keris.md)
+- A Map of Sumatra during Eredia’s Period
+- A man wearing a sarong and kris
 - A Malay lanchar and A Chinese junk
 - The Near East
 - The Far East
@@ -70,7 +70,7 @@ John Vivian Gottlieb Mills (1887-1987) began his career in [Malaya](./malaya.md)
 - Map of Cathay which also shows Malacca
 - Map of Cathay
 - May of Indostan
-- Map of [India](./india.md)
+- Map of India
 - Plates
 
 ## Summary

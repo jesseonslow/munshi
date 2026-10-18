@@ -53,7 +53,7 @@ The Hanitsch note of 1918 exemplifies both the strengths and the limitations of 
 ## MBRAS Sources
 
 - [Hanitsch R](./hanitsch-r.md) (1918). [On a serow from Annam](./on-a-serow-from-annam.md). *JSBRAS* 78: 59–65
-- [H. Norman](./h-norman.md) and [H.N. Ridley](./henry-nicholas-ridley.md) (1906). [Note on the wild goat of the Malay Peninsula](./note-on-the-wild-goat-of-the-malay-peninsula.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 45: 279
+- [H. Norman](./h-norman.md) and [H.N. Ridley](./henry-nicholas-ridley.md) (1906). [Note on the wild goat of the Malay Peninsula](./note-on-the-wild-goat-of-the-malay-peninsula.md). *JSBRAS* 45: 279
 
 ## References
 

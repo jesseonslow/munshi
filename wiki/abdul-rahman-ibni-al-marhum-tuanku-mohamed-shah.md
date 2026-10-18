@@ -58,7 +58,7 @@ The limits of the available record should be noted. The Bryson and Blelloch acco
 ## MBRAS Sources
 
 - [I.W. Blelloch](./iw-blelloch.md) and [H.P. Bryson](./hp-bryson.md) (1936). [Record of the ceremonial followed at the death and funeral of Yang Di-Pertuan Besar, Tuanku Muhammad, G.C.M.G., K.C.V.O., ibni al-Marhum Yam Tuan Antah, and at the proclamation of his son Tunku Abdu’l Rahman as his successor](./record-of-the-ceremonial-followed-at-the-death-and-funeral-o.md). *JMBRAS* 14(3): 272–279
-- [J.J. Sheehan](./jj-sheehan.md) (1936). [The installation of Tengku Kursiah as Tengku Ampuan, Negri Sembilan](./the-installation-of-tengku-kursiah-as-tengku-ampuan-negri-se.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 14(3): 243–246
+- [J.J. Sheehan](./jj-sheehan.md) (1936). [The installation of Tengku Kursiah as Tengku Ampuan, Negri Sembilan](./the-installation-of-tengku-kursiah-as-tengku-ampuan-negri-se.md). *JMBRAS* 14(3): 243–246
 
 ## References
 

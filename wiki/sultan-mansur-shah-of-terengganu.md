@@ -36,7 +36,7 @@ The principal challenge in reconstructing Sultan Mansur's life lies in the absen
 
 ## MBRAS Sources
 
-- [B.W. Andaya](./barbara-watson-andaya.md) (1976). [An examination of the sources concerning the reign of Sultan Mansur Syah of Trengganu (1741–1795) with special reference to the Tuhfat-al-Nafis](./an-examination-of-the-sources-concerning-the-reign-of-sultan.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 49(2): 80–106
+- [B.W. Andaya](./barbara-watson-andaya.md) (1976). [An examination of the sources concerning the reign of Sultan Mansur Syah of Trengganu (1741–1795) with special reference to the Tuhfat-al-Nafis](./an-examination-of-the-sources-concerning-the-reign-of-sultan.md). *JMBRAS* 49(2): 80–106
 
 ## References
 

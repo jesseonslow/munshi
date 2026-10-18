@@ -78,8 +78,8 @@ A recurring historiographical tension runs through these works: the extent to wh
 ## MBRAS Sources
 
 - [A. Antonissen](./a-antonissen.md) (1966). [Carlos Cuarteron. In Tregonning, K.G. Two notes on Church history in Sabah](./carlos-cuarteron-in-tregonning-kg-two-notes-on-church-histor.md). *JMBRAS* 39: 168–171
-- Bienz, A. [Basel Mission](./basel-mission-in-north-borneo.md). {In K.G.Tregonning. Catholic Church in Sabah}. MB 39(1)
-- Bresson, L. [Odoric of Pordenone](./odoric-of-pordenone.md). MB 70(2)
+- Bienz, A. Basel Mission. {In K.G.Tregonning. Catholic Church in Sabah}. MB 39(1)
+- Bresson, L. Odoric of Pordenone. MB 70(2)
 - [L. Bressan](./l-bressan.md) and [A. Candilio](./a-candilio.md) (2000). [Sultan Abu Bakar’s visit to the Italian king and to the Pope](./sultan-abu-bakars-visit-to-the-italian-king-and-to-the-pope.md). *JMBRAS* 73: 43–54
 - [G. Dabin](./g-dabin.md) and [W.E. Maxwell](./sir-william-edward-maxwell.md) (1885). [A missionary’s journey through Laos from Bangkok to Ubon (.E. Maxwell](./a-missionarys-journey-through-laos-from-bangkok-to-ubon-e-ma.md). *JSBRAS* 15: 103–117
 - [J.R. Daniel](./jr-daniel.md) (1992). [Diversity among Indian Christians in Peninsular Malaysia](./diversity-among-indian-christians-in-peninsular-malaysia.md). *JMBRAS* 65: 71–85
@@ -90,7 +90,7 @@ A recurring historiographical tension runs through these works: the extent to wh
 - [Mat Zin bin Mat Kib](./mat-zin-bin-mat-kib.md) (2004). [Christianization in Sabah and the development of indigenous communities: a historical study](./christianization-in-sabah-and-the-development-of-indigenous-.md). *JMBRAS* 77: 53–65
 - [L. O'Sullivan](./l-osullivan.md) (1984). [The London Missionary Society: a written record of missionaries and printing presses in the Straits Settlements 1815–1847](./the-london-missionary-society-a-written-record-of-missionari.md). *JMBRAS* 57(2): 61–104
 - [Hassan Shuhaimi Nik, bin Nik Abdul Rahman](./hassan-shuhaimi-nik-bin-nik-abdul-rahman.md) and [Raimy Ché-Ross](./raimy-ché-ross.md) (2007). [Current issues on prehistory and protohistory in Malaysian archaeology,](./current-issues-on-prehistory-and-protohistory-in-malaysian-a.md). *JMBRAS* 80: 59–89
-- [P. Pécot](./p-pécot.md) et al. (2020). [The voyages of Father Pécot in the Peninsula, 1821–23](./the-voyages-of-father-pécot-in-the-peninsula-182123.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 93(2): 167–92
+- [P. Pécot](./p-pécot.md) et al. (2020). [The voyages of Father Pécot in the Peninsula, 1821–23](./the-voyages-of-father-pécot-in-the-peninsula-182123.md). *JMBRAS* 93(2): 167–92
 
 ## References
 

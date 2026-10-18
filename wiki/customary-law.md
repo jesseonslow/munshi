@@ -132,7 +132,7 @@ The third phase, represented by Hooker's 1968 note [[4]](#ref-4), marks a shift 
 ### Borneo
 
 - [I.H.N. Evans](./ivor-hugh-norman-evans.md) (1949). [Dusun customary law](./dusun-customary-law.md). *JMBRAS* 22: 31–37
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1923). [A Brunei code](./a-brunei-code.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 1: 251
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1923). [A Brunei code](./a-brunei-code.md). *JMBRAS* 1: 251
 - [Hugh Low](./sir-hugh-low.md) et al. (1998). [Papers Relating to Brunei](./papers-relating-to-brunei.md). ** : 192
 
 ### Malaya
@@ -144,9 +144,9 @@ The third phase, represented by Hooker's 1968 note [[4]](#ref-4), marks a shift 
 - [Khasnor Johan](./khasnor-johan.md) (1999). [The Undang-Undang Melaka: reflections on Malay society in the fifteenth century Malacca](./the-undang-undang-melaka-reflections-on-malay-society-in-the.md). *JMBRAS* 72(2): 131–150
 - [Kloss, C.B](./cb-kloss.md). Adatrechtbundels: Adat law bundle. {Notice} MB 4(1)
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1884). [The law and customs of the Malays with reference to the tenure of land](./the-law-and-customs-of-the-malays-with-reference-to-the-tenu.md). *JSBRAS* 13: 73–220
-- Anon. [Maxwell, W.E. _Ganju_](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. _Ganju_. *Reprint* 15
 - [T.S. Raffles](./ts-raffles.md) (1879). [The maritime code of the Malays](./the-maritime-code-of-the-malays.md). *JSBRAS* 4: 1–20
-- [Taylor, E.N](./en-taylor.md). Malay [family](./family.md) law on property. MB 15(1)
+- [Taylor, E.N](./en-taylor.md). Malay family law on property. MB 15(1)
 - [Anon](./anon-and-unidentifiable-initials.md). _Undang-Undang Laut_. SB 3 and 4 and MB 29(3)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1928). [Kedah laws](./kedah-laws.md). *JMBRAS* 6(2): 1–44
 

@@ -100,7 +100,7 @@ The 1970s and 1980s witness the full emergence of multi-disciplinary and scienti
 
 ### Borneo
 
-- [R. Braddell](./r-braddell.md) and [Tom Harrisson](./tom-harrisson.md) (1949). [A note on Sambas and Borneo. {With notes T. Harrisson](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 22(4): 1–15
+- [R. Braddell](./r-braddell.md) and [Tom Harrisson](./tom-harrisson.md) (1949). [A note on Sambas and Borneo. {With notes T. Harrisson](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
 - [Harrisson B](./harrisson-b.md) (1977). [Tom Harrisson’s unpublished legacy on Niah](./tom-harrissons-unpublished-legacy-on-niah.md). *JMBRAS* 50: 41–51
 - [Tom Harrisson](./tom-harrisson.md) (1949). [Gold and Indian influences in west Borneo](./gold-and-indian-influences-in-west-borneo.md). *JMBRAS* 22(4): 33–110
 - [Tom Harrisson](./tom-harrisson.md) (1967). [Recent archaeological discoveries in East Malaysia and Brunei](./recent-archaeological-discoveries-in-malaysia-1965-east-mala.md). *JMBRAS* 40: 140–148
@@ -108,7 +108,7 @@ The 1970s and 1980s witness the full emergence of multi-disciplinary and scienti
 - [K.A. Nilakanta Sastri](./k-a-nilakanta-sastri.md) (1949). [A note on the Sambas finds](./a-note-on-the-sambas-finds.md). *JMBRAS* 22(4): 16–19
 - [W.G.H. Solheim](./wgh-solheim.md) (1977). [The Niah research program](./the-niah-research-program.md). *JMBRAS* 50: 28–40
 - [Tan Yeok-Seong](./tan-yeok-seong.md) (1949). [The incense burner from the Sambas treasures](./the-incense-burner-from-the-sambas-treasures.md). *JMBRAS* 22(4): 19–22
-- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1949). [The Sambas finds in relation to the problems of Indo-Malaysian art development](./the-sambas-finds-in-relation-to-the-problems-of-indo-malaysi.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 22(4): 23–32
+- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1949). [The Sambas finds in relation to the problems of Indo-Malaysian art development](./the-sambas-finds-in-relation-to-the-problems-of-indo-malaysi.md). *JMBRAS* 22(4): 23–32
 
 ### China, Indonesia, Thailand
 
@@ -118,12 +118,12 @@ The 1970s and 1980s witness the full emergence of multi-disciplinary and scienti
 
 ### Malaya
 
-- Ali bin Haji Taha. Megalithic alignment at [Kg Ipoh](./kampong-ipoh.md), Tampin, NS. MB 55(1)
+- Ali bin Haji Taha. Megalithic alignment at Kg Ipoh, Tampin, NS. MB 55(1)
 - [Dunn, F.L](./fl-dunn.md). [Excavations at Gua Kechil, Pahang](./excavations-at-gua-kechil-pahang.md). MB 37(2)
 - [Foong See-ton](./foong-see-ton.md) (1959). [The University of Malaya Archaeological Society’s survey of the Kuala Muda area (South Kedah), in July 1956](./the-university-of-malaya-archaeological-societys-survey-of-t.md). *JMBRAS* 32: 209–213
 - [Ahmad Fauzi Abdul Hamid](./ahmad-fauzi-abdul-hamid.md) et al. (2019). [Shariaization of Malay-Muslim identity in contemporary Malaysia](./shariaization-of-malay-muslim-identity-in-contemporary-malay.md). *JMBRAS* 91(2): 1–18
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1955). [Johore Lama and other ancient sites on the Johore River. {In Papers on Johore Lama and the Portuguese in Malaya (1511–1641](./johore-lama-and-other-ancient-sites-on-the-johore-river-in-p.md). *JMBRAS* 28(2): 126–197
-- [Harrower G](./harrower-g.md) (1933). [Skeletal remains from the Kuala Selinsing excavations, Perak, Malay Peninsula](./skeletal-remains-from-the-kuala-selinsing-excavations-[perak](./perak.md)-.md). *JMBRAS* 11(2): 190–210
+- [Harrower G](./harrower-g.md) (1933). [Skeletal remains from the Kuala Selinsing excavations, Perak, Malay Peninsula](./skeletal-remains-from-the-kuala-selinsing-excavations-perak-.md). *JMBRAS* 11(2): 190–210
 - [Hassan Shuhaimi Nik, bin Nik Abdul Rahman](./hassan-shuhaimi-nik-bin-nik-abdul-rahman.md) and [Kamarudin bin Zakaria](./kamarudin-bin-zakaria.md) (1993). [Recent archaeological discoveries in Sungai Mas, Kedah. Nik Hassan Suhaimi bin Nik Abd. Rahman and Kamaruddin bin Zakaria](./recent-archaeological-discoveries-in-sungai-mas-kedah-nik-ha.md). *JMBRAS* 66(2): 73–80
 - [Hassan Shuhaimi Nik, bin Nik Abdul Rahman](./hassan-shuhaimi-nik-bin-nik-abdul-rahman.md) and [Raimy Ché-Ross](./raimy-ché-ross.md) (2007). [Current issues on prehistory and protohistory in Malaysian archaeology,](./current-issues-on-prehistory-and-protohistory-in-malaysian-a.md). *JMBRAS* 80: 59–89
 - [Hassan Shuhaimi Nik, bin Nik Abdul Rahman](./hassan-shuhaimi-nik-bin-nik-abdul-rahman.md) (2007). [Rejoinder to W.G. Solheim’s comments on his article in MB 80(1](./rejoinder-to-wg-solheims-comments-on-his-article-in-mb-801.md). *JMBRAS* 80(2): 104
@@ -133,14 +133,14 @@ The 1970s and 1980s witness the full emergence of multi-disciplinary and scienti
 - [W. Linehan](./w-linehan.md) (1928). [Some discoveries on the Tembeling](./some-discoveries-on-the-tembeling.md). *JMBRAS* 6(4): 66–77
 - [W. Linehan](./w-linehan.md) (1930). [Notes on some further archaeological discoveries in Pahang](./notes-on-some-further-archaeological-discoveries-in-pahang.md). *JMBRAS* 8(2): 314–317
 - [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md) (1969). [Excavations at Gua Kechil, Pahang](./excavations-at-gua-kechil-pahang.md). *JMBRAS* 42(2): 197–205
-- [V. Bujeng](./v-bujeng.md) et al. (2025). [The Bukit Choras Inscriptions and the Significance of the Sāgaramatiparipṛcchā Verses to Ancient Kedah.](./the-bukit-choras-[inscriptions](./inscriptions.md)-and-the-significance-of-the-sā.md). *JMBRAS* 98(2): 5–34
-- [H.D. Noone](./hd-noone.md) (1941). [A find of pottery sherds on a beach near Sepang, Selangor](./a-find-of-pottery-sherds-on-a-beach-near-sepang-[selangor](./selangor.md).md). *JMBRAS* 19(2): 217–218
-- [Piriya Krairiksh](./piriya-krairiksh.md) (1974). [A note on the Makara balustrade at Malacca](./a-note-on-the-makara-balustrade-at-[malacca](./melaka.md).md). *JMBRAS* 47: 96–103
+- [V. Bujeng](./v-bujeng.md) et al. (2025). [The Bukit Choras Inscriptions and the Significance of the Sāgaramatiparipṛcchā Verses to Ancient Kedah.](./the-bukit-choras-inscriptions-and-the-significance-of-the-sā.md). *JMBRAS* 98(2): 5–34
+- [H.D. Noone](./hd-noone.md) (1941). [A find of pottery sherds on a beach near Sepang, Selangor](./a-find-of-pottery-sherds-on-a-beach-near-sepang-selangor.md). *JMBRAS* 19(2): 217–218
+- [Piriya Krairiksh](./piriya-krairiksh.md) (1974). [A note on the Makara balustrade at Malacca](./a-note-on-the-makara-balustrade-at-malacca.md). *JMBRAS* 47: 96–103
 - [Raimy Ché-Ross](./raimy-ché-ross.md). Lost city of Kota Gelanggi: textual evidence and aerial photography. MB
 - [W.G.H. Solheim](./wgh-solheim.md) (2007). [Comments on Nik Hassan Nik Abdul Rahman’s article in MB 80(1](./comments-on-nik-hassan-nik-abdul-rahmans-article-in-mb-801.md). *JMBRAS* 80(2): 102–104
 - [M. Sullivan](./m-sullivan.md) (1958). [Excavations in Kedah and Province Wellesley, 1957](./excavations-in-kedah-and-province-wellesley-1957.md). *JMBRAS* 31: 188–219
 - [F.E. Treloar](./francis-edward-treloar.md) (1979). [A priest’s bell and a temple lamp: reinterpretation of the function of some Kedah artefacts](./a-priests-bell-and-a-temple-lamp-reinterpretation-of-the-fun.md). *JMBRAS* 52(2): 48–50
-- [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1940). [Report on excavation in Kelantan](./report-on-excavation-in-[kelantan](./kelantan.md).md). *JMBRAS* 18(2): 1–22
+- [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1940). [Report on excavation in Kelantan](./report-on-excavation-in-kelantan.md). *JMBRAS* 18(2): 1–22
 - [Hamilton A.W](./hamilton-aw.md) (1947). [The first Dutch–Malay vocabulary](./the-first-dutchmalay-vocabulary.md). *JMBRAS* 20(2): 20–25
 - [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1953). [Objects from the Tui gold mine, Pahang](./objects-from-the-tui-gold-mine-pahang.md). *JMBRAS* 26: 219–220
 - Wales, H.G.Q. Ancient Indian colonisation in Malaya. MB 18(1)

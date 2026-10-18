@@ -86,11 +86,11 @@ The 1941 article by [Ishak bin Ahmad](./ishak-bin-ahmad.md) on Malay fishermen's
 - Anon. The South. SB 30
 - [C.O. Blagden](./co-blagden.md) (1896). [Notes on the folk-lore and popular religion of the Malays](./notes-on-the-folk-lore-and-popular-religion-of-the-malays.md). *JSBRAS* 29: 1–12
 - [W. Cameron](./w-cameron.md) (1900). [A Pulau Tiuman superstition](./a-pulau-tiuman-superstition.md). *JSBRAS* 34: 101
-- Anon. [Copley, G. Malay superstitions](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Copley, G. Malay superstitions. *Reprint* 15
 - [Hale A](./hale-a.md) (1898). [Folk-lore and the Menangkabau code in the Negri Sembilan](./folk-lore-and-the-menangkabau-code-in-the-negri-sembilan.md). *JSBRAS* 31: 43–61
-- Anon. [Haughton, H.T. The berik-berik or baberik of Malacca](./mbras-reprint-15.md). *Reprint* 15
-- [Anon](./anon-and-unidentifiable-initials.md). [Hervey, D.F.A. Signs and omens](./mbras-reprint-15.md). *Reprint* 15
-- [Ishak bin Ahmad](./ishak-bin-ahmad.md) (1941). [Malay fishermen’s superstitions](./malay-fishermens-superstitions.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 19: 131–136
+- Anon. Haughton, H.T. The berik-berik or baberik of Malacca. *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Hervey, D.F.A. Signs and omens. *Reprint* 15
+- [Ishak bin Ahmad](./ishak-bin-ahmad.md) (1941). [Malay fishermen’s superstitions](./malay-fishermens-superstitions.md). *JMBRAS* 19: 131–136
 
 ## References
 

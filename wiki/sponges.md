@@ -33,7 +33,7 @@ Willimott's 1939 survey, conducted in association with the [Fisheries](./fisheri
 
 ## MBRAS Sources
 
-- [S.G. Willimott](./sg-willimott.md) (1939). [Malayan sponges](./malayan-sponges.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 17: 121–130
+- [S.G. Willimott](./sg-willimott.md) (1939). [Malayan sponges](./malayan-sponges.md). *JMBRAS* 17: 121–130
 
 ## References
 

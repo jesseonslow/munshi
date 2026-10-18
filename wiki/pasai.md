@@ -74,8 +74,8 @@ The most substantial contribution to the study of Pasai in the Society's [litera
 - [H. Overbeck](./h-overbeck.md) (1933). [Hikayat Maharaja Ravana](./hikayat-maharaja-ravana.md). *JMBRAS* 11(2): 111–132
 - [R. Roolvink](./r-roolvink.md) (1965). [The answer of Pasai](./the-answer-of-pasai.md). *JMBRAS* 38(2): 129–139
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1938). [The chronicles of Pasai](./the-chronicles-of-pasai.md). *JMBRAS* 16(2): 24–30
-- Winstedt, R.O. Did Pasai rule [Kedah](./kedah.md) in the 14th century? MB 18(2)
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1940). [A Pasai chief with a Persian memorial inscription](./a-pasai-chief-with-a-persian-memorial-inscription.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 18(2): 149
+- Winstedt, R.O. Did Pasai rule Kedah in the 14th century? MB 18(2)
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1940). [A Pasai chief with a Persian memorial inscription](./a-pasai-chief-with-a-persian-memorial-inscription.md). *JMBRAS* 18(2): 149
 
 ## References
 

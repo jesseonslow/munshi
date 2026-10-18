@@ -33,7 +33,7 @@ Arms and armour in the [Malay](./malay.md) Peninsula and [Borneo](./borneo.md) c
 
 ## Shields and Defensive Implements
 
-The study of shields in the [Malay](./malay.md) Peninsula has a modest but distinct place in the Society's [literature](./literature.md). [W. Linehan](./w-linehan.md)'s 1951 article, "[Shields in the Perak Museum](./shields-in-the-[perak](./perak.md)-museum.md)," provides a survey of shield specimens held in the collection of the Perak Museum [[1]](#ref-1). The piece, published in the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, Vol. 24, No. 3, pp. 104–113, describes the physical characteristics of the shields in the museum's holdings, offering a typological account of defensive [implements](./implements.md) associated with the Perak region. The article's significance lies in its documentation of a specific institutional collection at a time when such holdings were being systematically catalogued for scholarly use. The [Perak](./perak.md) Museum collection thus represents one node in a broader network of colonial-era museum acquisitions that preserved material evidence of indigenous martial culture, much of which had been displaced or lost through the processes of modernisation and the decline of traditional warfare in the region.
+The study of shields in the [Malay](./malay.md) Peninsula has a modest but distinct place in the Society's [literature](./literature.md). [W. Linehan](./w-linehan.md)'s 1951 article, "[Shields in the Perak Museum](./shields-in-the-perak-museum.md)," provides a survey of shield specimens held in the collection of the Perak Museum [[1]](#ref-1). The piece, published in the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, Vol. 24, No. 3, pp. 104–113, describes the physical characteristics of the shields in the museum's holdings, offering a typological account of defensive [implements](./implements.md) associated with the Perak region. The article's significance lies in its documentation of a specific institutional collection at a time when such holdings were being systematically catalogued for scholarly use. The [Perak](./perak.md) Museum collection thus represents one node in a broader network of colonial-era museum acquisitions that preserved material evidence of indigenous martial culture, much of which had been displaced or lost through the processes of modernisation and the decline of traditional warfare in the region.
 
 ## Archery: Material Constraints and Technological Determinism
 
@@ -66,9 +66,9 @@ The gaps in the record are notable. No article in the available set addresses fi
 ## MBRAS Sources
 
 - [W. Linehan](./w-linehan.md) (1951). [Shields in the Perak Museum](./shields-in-the-perak-museum.md). *JMBRAS* 24(3): 104–113
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. Fighting dress of the Malays](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Fighting dress of the Malays. *Reprint* 15
 - [N.W. Simmonds](./nw-simmonds.md) (1959). [Archery in South-east Asia and the Pacific](./archery-in-south-east-asia-and-the-pacific.md). *JMBRAS* 32: 67–104
-- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1974). [The origin of the “tulang mawas”](./the-origin-of-the-tulang-mawas.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 47: 110–111
+- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1974). [The origin of the “tulang mawas”](./the-origin-of-the-tulang-mawas.md). *JMBRAS* 47: 110–111
 
 ## References
 

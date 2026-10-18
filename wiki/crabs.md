@@ -43,7 +43,7 @@ The study of land crabs in the Indo-West-Pacific has been shaped by the island e
 
 ## MBRAS Sources
 
-- [D.S. Johnson](./ds-johnson.md) (1965). [Land crabs](./land-crabs.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 38(2): 43–66
+- [D.S. Johnson](./ds-johnson.md) (1965). [Land crabs](./land-crabs.md). *JMBRAS* 38(2): 43–66
 
 ## References
 

@@ -55,9 +55,9 @@ Tan Sri Datuk Haji Abdul [Mubin Sheppard](./mubin-sheppard.md) (1905-1994) was o
   1. Dress
   1. Weapons
   1. Silat — the Malay Art of Self-Defence
-  1. Metal Work, Pane/an Weaving and [Pottery](./pottery.md)
+  1. Metal Work, Pane/an Weaving and Pottery
   1. Sireh — the Ceremonial Leaf
-  1. [Kites](./kites.md) and Kite Flying
+  1. Kites and Kite Flying
   1. Spinning Tops and Top Spinning
   1. Decorative Art and the Spirit World
 - Epilogue

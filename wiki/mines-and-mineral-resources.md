@@ -88,10 +88,10 @@ The post-war and contemporary literature reflects the maturation of the extracti
 - [L.C. Isnard](./lc-isnard.md) (1890). [Gemencheh (District of Johol) Negri Sembilan](./gemencheh-district-of-johol-negri-sembilan.md). *JSBRAS* 21: 167–171
 - [Shaharil Talib (L.R. Robert)](./shaharil-talib-lr-robert.md) (1972). [The Duff syndicate in Kelantan, 1900–1902](./the-duff-syndicate-in-kelantan-19001902.md). *JMBRAS* 45: 81–110
 - [Shakila Yacob](./shakila-yacob.md) (2021). [PETRONAS, Oil Money, and Malaysia's National Sovereignty](./petronas-oil-money-and-malaysias-national-sovereignty.md). *JMBRAS* 94: 119–144
-- [Tenison Woods, J.E](./je-tenison-woods.md). Malayan [physical geography](./physical-geography.md). MB 93(1)
+- [Tenison Woods, J.E](./je-tenison-woods.md). Malayan physical geography. MB 93(1)
 - [Hamilton A.W](./hamilton-aw.md) (1947). [The first Dutch–Malay vocabulary](./the-first-dutchmalay-vocabulary.md). *JMBRAS* 20(2): 20–25
 - Willbourn, E.S. Minerals found in British Malaya. MB 3(3)
-- [E.S. Willbourn](./es-willbourn.md) (1926). [The geology and mining industries of Johore](./the-geology-and-mining-industries-of-johore.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 4(3): 288–332
+- [E.S. Willbourn](./es-willbourn.md) (1926). [The geology and mining industries of Johore](./the-geology-and-mining-industries-of-johore.md). *JMBRAS* 4(3): 288–332
 - [Willbourn, E.S](./es-willbourn.md). Geology and mining industries of Johore. MB 6(4)
 
 ## References

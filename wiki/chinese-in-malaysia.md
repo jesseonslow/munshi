@@ -97,7 +97,7 @@ Winzeler's 1981 ethnographic study of [the rural Chinese of the Kelantan plain](
 ## MBRAS Sources
 
 - [S. Bhar](./s-bhar.md) (1980). [Sandakan: gun running village to timber centre, 1870–1979](./sandakan-gun-running-village-to-timber-centre-18701979.md). *JMBRAS* 53: 120–149
-- Bienz, A. [Basel Mission in North Borneo](./basel-mission-in-north-borneo.md). MB 39(1)
+- Bienz, A. Basel Mission in North Borneo. MB 39(1)
 - [S.A. Carstens](./sa-carstens.md) (1980). [Pulai: memories of a gold mining settlement in Ulu Kelantan](./pulai-memories-of-a-gold-mining-settlement-in-ulu-kelantan.md). *JMBRAS* 53: 50–67
 - [D. Freeman](./d-freeman.md) (1924). [Fire-walking at Ampang, Selangor](./fire-walking-at-ampang-selangor.md). *JMBRAS* 2: 74–76
 - [J.C. Jackson](./jc-jackson.md) (1965). [Chinese agricultural pioneering in Singapore and Johore, 1800–1917](./chinese-agricultural-pioneering-in-singapore-and-johore-1800.md). *JMBRAS* 38: 77–105
@@ -105,7 +105,7 @@ Winzeler's 1981 ethnographic study of [the rural Chinese of the Kelantan plain](
 - [S.M. Middlebrook](./sm-middlebrook.md) (1933). [Pulai: an early Chinese settlement in Kelantan](./pulai-an-early-chinese-settlement-in-kelantan.md). *JMBRAS* 11(2): 151–156
 - Anon (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 - [V. Purcell](./victor-purcell.md) (1947). [Chinese settlement in Malacca](./chinese-settlement-in-malacca.md). *JMBRAS* 20: 115–125 and Reprints 4 and 25
-- [Anon](./anon-and-unidentifiable-initials.md). [Schaalje, M. Ancient Chinese colony in N Borneo](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Schaalje, M. Ancient Chinese colony in N Borneo. *Reprint* 15
 - [K. Shinozaki](./k-shinozaki.md) (2006). [The foundation of the Penang Chinese Chamber of Commerce in 1903: Protecting Chinese business interests in the two states](./the-foundation-of-the-penang-chinese-chamber-of-commerce-in-.md). *JMBRAS* 79: 43–65
 - [Tan Chee Beng](./tan-chee-beng.md) (1982). [Peranakan Chinese in northeast Kelantan, with special reference to Chinese religion](./peranakan-chinese-in-northeast-kelantan-with-special-referen.md). *JMBRAS* 55: 26–52
 - [R.L. Winzeler](./rl-winzeler.md) (1981). [The rural Chinese of the Kelantan plain](./the-rural-chinese-of-the-kelantan-plain.md). *JMBRAS* 54(3): 1–23
@@ -129,7 +129,7 @@ Winzeler's 1981 ethnographic study of [the rural Chinese of the Kelantan plain](
 - [Wang Gungwu](./wang-gungwu.md) (1958). [The Nanhai trade: a study of the early history of Chinese trade in the South China Sea](./the-nanhai-trade-a-study-of-the-early-history-of-chinese-tra.md). *JMBRAS* 31(2): 1–135
 - [P. Wheatley](./paul-wheatley.md) (1955). [The Malay Peninsula as known to the Chinese of the third century A.D](./the-malay-peninsula-as-known-to-the-chinese-of-the-third-cen.md). *JMBRAS* 28: 1–23
 - [R.L. Winzeler](./rl-winzeler.md) (1981). [The rural Chinese of the Kelantan plain](./the-rural-chinese-of-the-kelantan-plain.md). *JMBRAS* 54(3): 1–23
-- [R.B. McKenna](./rb-mckenna.md) and [C.F. Yong](./cf-yong.md) (1984). [Sir Arthur Young and political control of the Chinese in Malaya and the Straits Settlements](./sir-arthur-young-and-political-control-of-the-chinese-in-mal.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 57(2): 1–30
+- [R.B. McKenna](./rb-mckenna.md) and [C.F. Yong](./cf-yong.md) (1984). [Sir Arthur Young and political control of the Chinese in Malaya and the Straits Settlements](./sir-arthur-young-and-political-control-of-the-chinese-in-mal.md). *JMBRAS* 57(2): 1–30
 
 ## References
 

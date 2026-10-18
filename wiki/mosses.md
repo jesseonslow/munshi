@@ -37,7 +37,7 @@ The absence of further moss-related publications may reflect the general difficu
 ## MBRAS Sources
 
 - [H.N. Dixon](./hn-dixon.md) (1928). [Spolia mentwiensia: Musci](./spolia-mentwiensia-musci.md). *JMBRAS* 6: 23–24
-- [Moths](./moths.md) Kelsall, H. J. Sphingidae of [Singapore](./singapore.md). SB 22
+- Moths Kelsall, H. J. Sphingidae of Singapore. SB 22
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1908). [The crackling moth](./the-crackling-moth.md). *JSBRAS* 50: 109–110
 - [L. Wray](./l-wray.md) (1887). [Summary of the report on the pomeloe moth](./summary-of-the-report-on-the-pomeloe-moth.md). *JSBRAS* 19: 83–86
 

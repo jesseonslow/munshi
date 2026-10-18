@@ -59,7 +59,7 @@ Trocki's 1976 article extended the chronological frame back to the 1740s and cor
 ## MBRAS Sources
 
 - [J.C. Jackson](./jc-jackson.md) (1965). [Chinese agricultural pioneering in Singapore and Johore, 1800–1917](./chinese-agricultural-pioneering-in-singapore-and-johore-1800.md). *JMBRAS* 38: 77–105
-- [C.A. Trocki](./ca-trocki.md) (1976). [The origin of the kangchu system, 1740–1860](./the-origin-of-the-kangchu-system-17401860.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 49(2): 132–155
+- [C.A. Trocki](./ca-trocki.md) (1976). [The origin of the kangchu system, 1740–1860](./the-origin-of-the-kangchu-system-17401860.md). *JMBRAS* 49(2): 132–155
 
 ## References
 

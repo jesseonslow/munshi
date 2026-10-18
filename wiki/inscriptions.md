@@ -91,7 +91,7 @@ The Bugis inscription in Brunei, published by Noorduyn in 1993, represents the m
 
 ## MBRAS Sources
 
-- Anon. [Anon. Armenian inscription in church at Malacca](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Anon. Armenian inscription in church at Malacca. *Reprint* 15
 - [C.O. Blagden](./co-blagden.md) (1903). [A Buddhist votive tablet](./a-buddhist-votive-tablet.md). *JSBRAS* 39: 205–206
 - [C.O. Blagden](./co-blagden.md) (1913). [The Kota Kapur (Western Bangka) inscription](./the-kota-kapur-western-bangka-inscription.md). *JSBRAS* 64: 69–71
 - [C.O. Blagden](./co-blagden.md) (1924). [A note on the Trengganu inscription](./a-note-on-the-trengganu-inscription.md). *JMBRAS* 2(3): 258–263
@@ -112,7 +112,7 @@ The Bugis inscription in Brunei, published by Noorduyn in 1993, represents the m
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1931). [The Pengkalan Kempas “saint”](./the-pengkalan-kempas-saint.md). *JMBRAS* 9: 134–135
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1940). [A Pasai chief with a Persian memorial inscription](./a-pasai-chief-with-a-persian-memorial-inscription.md). *JMBRAS* 18(2): 149
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1949). [The Ligor inscription](./the-ligor-inscription.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 22: 176–177
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1949). [The Ligor inscription](./the-ligor-inscription.md). *JMBRAS* 22: 176–177
 
 ## References
 

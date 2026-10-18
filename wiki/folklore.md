@@ -88,7 +88,7 @@ For [Orang Asli](./orang-asli.md) folklore, see [Orang Asli](./orang-asli).
 
 ### Borneo
 
-- Hose, G.F. Contents of a Dyak [medicine](./medicine.md) chest. SB 39
+- Hose, G.F. Contents of a Dyak medicine chest. SB 39
 - [H.G. Keith](./hg-keith.md) (1936). [Ulun-no-bokan (Murut) folklore](./ulun-no-bokan-murut-folklore.md). *JMBRAS* 14(3): 323–326
 - [J. Staal](./j-staal.md) (1940). [Folklore of Sadong Dyaks](./folklore-of-sadong-dyaks.md). *JMBRAS* 18(2): 55–82
 - [E.V. Andreini](./ev-andreini.md) (1931). [A Milano muas](./a-milano-muas.md). *JMBRAS* 9: 129–130
@@ -136,25 +136,25 @@ For [Orang Asli](./orang-asli.md) folklore, see [Orang Asli](./orang-asli).
 - [C.O. Blagden](./co-blagden.md) (1918). [The cannibal king in the “Kedah Annals”](./the-cannibal-king-in-the-kedah-annals.md). *JSBRAS* 79: 47–48
 - [C.O. Blagden](./co-blagden.md) (1920). [The empire of the Maharaja, King of the Mountains and Lord of the Isles](./the-empire-of-the-maharaja-king-of-the-mountains-and-lord-of.md). *JSBRAS* 81: 23–28
 - [R.N. Bland](./rn-bland.md) (1910). [Story of the Burong Geruda and the Raja Merong Mahawangsa](./story-of-the-burong-geruda-and-the-raja-merong-mahawangsa.md). *JSBRAS* 54: 107–115
-- Daud bin Haji Nik Mat, Nik, Dato’ Aria d’Raja. Legend of Sungei Lubok Jong, [Kelantan](./kelantan.md). MB 25(1)
+- Daud bin Haji Nik Mat, Nik, Dato’ Aria d’Raja. Legend of Sungei Lubok Jong, Kelantan. MB 25(1)
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1952). [A possible origin of the Jong stories](./a-possible-origin-of-the-jong-stories.md). *JMBRAS* 25: 177–178
-- Anon. [Hale, A. Legend of Toh Panglima Ghapar of Kinta](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Hale, A. Legend of Toh Panglima Ghapar of Kinta. *Reprint* 15
 - [D.F.A. Hervey](./dudley-francis-amelius-hervey.md) (1883). [Batu Kodok (The Frog Rock](./batu-kodok-the-frog-rock.md). *JSBRAS* 11: 167
-- Anon. [Hervey, D.F.A. Legends of petrified ships](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Hervey, D.F.A. Malacca legends of Nakhoda Ragam](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Hervey, D.F.A. Penang legends of Nakhoda Ragam](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Hervey, D.F.A. Legends of petrified ships. *Reprint* 15
+- Anon. Hervey, D.F.A. Malacca legends of Nakhoda Ragam. *Reprint* 15
+- Anon. Hervey, D.F.A. Penang legends of Nakhoda Ragam. *Reprint* 15
 - [Lister, M.](./martin-lister.md) [The Putri of Mount Ophir](./the-putri-of-mount-ophir.md). SB 18
 - [Maxwell, W.E](./sir-william-edward-maxwell.md). _Raja Donan_, a Malay fairy tale. SB 18
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1886). [The Prince, or Princess of the bamboo](./the-prince-or-princess-of-the-bamboo.md). *JSBRAS* 18: 357–358
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1887). [Raja Ambong: a Malay fairy tale. {Text with summary in English](./raja-ambong-a-malay-fairy-tale-text-with-summary-in-english.md). *JSBRAS* 19: 55–71
-- Anon. [Maxwell, W.E. Legend of _Changkat Rambia_](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. _Nakhoda Ragam_](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Legend of _Toh Kuala Bidor_](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Legend of _Kubang Aji_](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Legend of _Pulau Tunggal_](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. _Sang Kelembai_](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Origin of orchids](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Raja of the bamboo](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Legend of _Changkat Rambia_. *Reprint* 15
+- Anon. Maxwell, W.E. _Nakhoda Ragam_. *Reprint* 15
+- Anon. Maxwell, W.E. Legend of _Toh Kuala Bidor_. *Reprint* 15
+- Anon. Maxwell, W.E. Legend of _Kubang Aji_. *Reprint* 15
+- Anon. Maxwell, W.E. Legend of _Pulau Tunggal_. *Reprint* 15
+- Anon. Maxwell, W.E. _Sang Kelembai_. *Reprint* 15
+- Anon. Maxwell, W.E. Origin of orchids. *Reprint* 15
+- Anon. Maxwell, W.E. Raja of the bamboo. *Reprint* 15
 - Anon. Rich man, poor man and how the pelandok squared the circle. SB 48
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1900). [On the use of the slow loris in Malay medicine](./on-the-use-of-the-slow-loris-in-malay-medicine.md). *JSBRAS* 34: 31–34
 - [M.E. Staley](./me-staley.md) (1912). [Mount Ophir legends](./mount-ophir-legends.md). *JSBRAS* 62: 24–25

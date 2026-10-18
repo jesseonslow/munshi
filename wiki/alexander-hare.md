@@ -18,7 +18,7 @@ type: person
 generated: true
 ---
 
-Alexander Hare (c. 1780s–1832/33) was a London-born merchant who established himself at [Malacca](./melaka.md) by 1807, served as British Resident at Banjermassin in south-east [Borneo](./borneo.md) from 1812 to 1816, and subsequently founded a settlement on the [Cocos-Keeling Islands](./cocos-keeling-[islands](./islands.md).md) in the Indian Ocean between 1826 and 1831. His career intersected with [Sir Stamford Raffles](./stamford-raffles.md)'s early administration in the Straits, and his later life was marked by financial disgrace, expulsion from Dutch territory, and a bitter rivalry with the Shetland-born seaman [John Clunies Ross](./john-clunies-ross.md) over the governance of the Cocos-Keeling atoll. Hare's significance lies in the light his career casts on the commercial and administrative practices of the British [East India Company](./east-[india](./india.md)-company.md) in the early nineteenth century, and on the complex dynamics of British-Dutch competition in the region [[1, pp. 7–9]](#ref-1).
+Alexander Hare (c. 1780s–1832/33) was a London-born merchant who established himself at [Malacca](./melaka.md) by 1807, served as British Resident at Banjermassin in south-east [Borneo](./borneo.md) from 1812 to 1816, and subsequently founded a settlement on the [Cocos-Keeling Islands](./cocos-keeling-islands.md) in the Indian Ocean between 1826 and 1831. His career intersected with [Sir Stamford Raffles](./stamford-raffles.md)'s early administration in the Straits, and his later life was marked by financial disgrace, expulsion from Dutch territory, and a bitter rivalry with the Shetland-born seaman [John Clunies Ross](./john-clunies-ross.md) over the governance of the Cocos-Keeling atoll. Hare's significance lies in the light his career casts on the commercial and administrative practices of the British [East India Company](./east-india-company.md) in the early nineteenth century, and on the complex dynamics of British-Dutch competition in the region [[1, pp. 7–9]](#ref-1).
 
 ## Early Career and the Malacca Connection
 
@@ -59,8 +59,8 @@ The limits of the record should be noted: Hare's death went unrecorded, his son'
 ## MBRAS Sources
 
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1952). [Documents relating to John Clunies Ross, Alexander Hare, and the establishment of the colony on the Cocos-Keeling Islands](./documents-relating-to-john-clunies-ross-alexander-hare-and-t.md). *JMBRAS* 25(4/5): 1–306
-- [Anon](./anon-and-unidentifiable-initials.md) (2011). [The Colourful Early History of the Cocos-Keeling Islands](./the-colourful-early-[history](./history.md)-of-the-cocos-keeling-islands.md). ** : 306
-- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1954). [Raffles, Alexander Hare & Johanna van Hare](./raffles-alexander-hare-johanna-van-hare.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 27: 224–233
+- [Anon](./anon-and-unidentifiable-initials.md) (2011). [The Colourful Early History of the Cocos-Keeling Islands](./the-colourful-early-history-of-the-cocos-keeling-islands.md). ** : 306
+- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1954). [Raffles, Alexander Hare & Johanna van Hare](./raffles-alexander-hare-johanna-van-hare.md). *JMBRAS* 27: 224–233
 
 ## References
 

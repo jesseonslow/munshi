@@ -68,17 +68,17 @@ More recently, the digitisation and conservation of archival material has become
 - [C.O. Blagden](./co-blagden.md) and [L.A. Mills](./la-mills.md) (1925). [British Malaya, 1824–1867](./british-malaya-1824-67.md). *JMBRAS* 3(2): 1–338
 - [P. Daniel](./p-daniel.md) (1941). [A descriptive catalogue of the books relating to Malaysia in the Raffles Museum & Library, Singapore](./a-descriptive-catalogue-of-the-books-relating-to-malaysia-in.md). *JMBRAS* 19(3): 1–125
 - [M.R. Fernando](./mr-fernando.md) (2005). [The lost archives of Melaka: are they really lost?](./the-lost-archives-of-melaka-are-they-really-lost.md). *JMBRAS* 78: 1–36
-- [J.M. Gullick](./john-michael-[gullick](./john-michael-gullick.md).md) (1975). [Selangor, 1876–82: the Bloomfield Douglas diary](./selangor-187682-the-bloomfield-douglas-diary.md). *JMBRAS* 48(2): 1–51
+- [J.M. Gullick](./john-michael-gullick.md) (1975). [Selangor, 1876–82: the Bloomfield Douglas diary](./selangor-187682-the-bloomfield-douglas-diary.md). *JMBRAS* 48(2): 1–51
 - [J.M. Gullick](./john-michael-gullick.md) (2002). [The Cavenagh papers](./the-cavenagh-papers.md). *JMBRAS* 75(2): 51–64
 - [Hardy, T.J](./hardy-tj.md). Catalogue of church records at Malacca, 1642–1898. MB 15(1)
 - [Tom Harrisson](./tom-harrisson.md) and [J. Rennell](./j-rennell.md) (1966). [The unpublished Rennell Ms: a Borneo-Philippine journey, 1762–1763. J. Rennell. . Harrisson](./the-unpublished-rennell-ms-a-borneo-philippine-journey-17621.md). *JMBRAS* 39: 92–136
-- [Haughton H.T](./haughton-ht.md) (1887). [Treaty with Java](./treaty-with-[java](./java.md).md). *JSBRAS* 19: 151–152
+- [Haughton H.T](./haughton-ht.md) (1887). [Treaty with Java](./treaty-with-java.md). *JSBRAS* 19: 151–152
 - [Sally Kent](./sally-kent.md) (2025). [Archives of the British Association of Malaysia and Singapore relating to the Second World War [research note](./archives-of-the-british-association-of-malaysia-and-singapor.md). *JMBRAS* 98(2): 131–137
 - [Hacobian Mac](./hacobian-mac.md) et al. (1936). [The siege and capture of Malacca from the Portuguese in 1640–1641: extracts from the archives of the Dutch East India Company; . 128–429](./the-siege-and-capture-of-malacca-from-the-portuguese-in-1640.md). *JMBRAS* 14: 1–178
-- [Stubbs, R.E](./re-stubbs.md). CO memoranda on [Brunei](./brunei.md) history. MB 41(2)
+- [Stubbs, R.E](./re-stubbs.md). CO memoranda on Brunei history. MB 41(2)
 - [Tan Yeok-Seong](./tan-yeok-seong.md) (1949). [The incense burner from the Sambas treasures](./the-incense-burner-from-the-sambas-treasures.md). *JMBRAS* 22(4): 19–22
-- [P. Tolmie](./p-tolmie.md) (1989). [The holdings of Malayan material in the Rhodes House Library Oxford](./the-holdings-of-malayan-material-in-the-rhodes-house-library.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 62: 89–95
-- [Trocki, C.A](./ca-trocki.md). [Johore](./johor.md) archives and the _kangchu_ system. MB 48(1)
+- [P. Tolmie](./p-tolmie.md) (1989). [The holdings of Malayan material in the Rhodes House Library Oxford](./the-holdings-of-malayan-material-in-the-rhodes-house-library.md). *JMBRAS* 62: 89–95
+- [Trocki, C.A](./ca-trocki.md). Johore archives and the _kangchu_ system. MB 48(1)
 - [Verhoeven, F.R.J](./frj-verhoeven.md). Lost archives of Dutch Malacca. MB 37(2)
 
 ## References

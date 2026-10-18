@@ -36,7 +36,7 @@ Lennox Algernon Mills (1896-1968) was an American academic and specialist in Sou
 ## Contents
 
 - Preface to the First Edition
-- [European](./european.md) influence in the Malay Peninsulat, 1511-1786 [by D.K. Bassett]
+- European influence in the Malay Peninsulat, 1511-1786 [by D.K. Bassett]
 - Penang, 1786-1830
 - Singapore, 1819-26
 - The Anglo-Dutch Treaty of 1824
@@ -44,11 +44,11 @@ Lennox Algernon Mills (1896-1968) was an American academic and specialist in Sou
 - The Malacca Land Problems
 - The Naning War
 - Anglo-Siamese Relations, 1824-67
-- The Malayan Policy of the [East India Company](./east-india-company.md), 1786-1867
-- Trade and [Agriculture](./agriculture.md) in British Malaya
-- The [Chinese](./chinese.md) in British Malaya
+- The Malayan Policy of the East India Company, 1786-1867
+- Trade and Agriculture in British Malaya
+- The Chinese in British Malaya
 - Piracy and the Straits Settlements
-- Rajah Brooke of [Sarawak](./sarawak.md) and the Suppression of the [Piracy](./piracy.md) in [Brunei](./brunei.md)
+- Rajah Brooke of Sarawak and the Suppression of the Piracy in Brunei
 - The Transfer
 - Bibliography of writings in English on British-Malaya, 1787-1867 [by C.M. Turbull]
 

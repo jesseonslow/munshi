@@ -75,7 +75,7 @@ The most recent contribution in the record, Tarling's 1989 lecture, represents a
 - [Khoo Kay Kim](./khoo-kay-kim.md) (1966). [The origin of British administration in Malaya](./the-origin-of-british-administration-in-malaya.md). *JMBRAS* 39: 52–91
 - [Teckwyn Lim](./teckwyn-lim.md) (2021). ['Sixteen Naked Indians': First Contact between the British and the Orang Asli](./sixteen-naked-indians-first-contact-between-the-british-and-.md). *JMBRAS* 94(2): 27–42
 - [P. Loh Fook Seng](./p-loh-fook-seng.md) (1972). [Malay precedence and the federal formula in the Federated Malay States, 1909 to 1939](./malay-precedence-and-the-federal-formula-in-the-federated-ma.md). *JMBRAS* 45(2): 29–50
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. English trade with Perak](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. English trade with Perak. *Reprint* 15
 - [C.O. Blagden](./co-blagden.md) and [L.A. Mills](./la-mills.md) (1925). [British Malaya, 1824–1867](./british-malaya-1824-67.md). *JMBRAS* 3(2): 1–338
 - Milner, A.C. Federation decision 1895. MB 43(1)
 - Mohamad Rashidi Pakri. The [W.E. Maxwell](./sir-william-edward-maxwell.md) and [F.A. Swettenham](./sir-frank-swettenham.md) rivalry. MB 84 (2)
@@ -96,7 +96,7 @@ The most recent contribution in the record, Tarling's 1989 lecture, represents a
 - [Brian T. Unwin](./brian-t-urwin.md) (2025). [Clementi and the Colonial Office: Tensions over Decentralisation Policy in the Malay States, 1930–34](./clementi-and-the-colonial-office-tensions-over-decentralisat.md). *JMBRAS* 98(2): 35–56
 - [Wong Yee Tuan](./wong-yee-tuan.md) (2010). [More than a tea planter: John Archibald Russell and his businesses in Malaya, 1899‒1933](./more-than-a-tea-planter-john-archibald-russell-and-his-busin.md). *JMBRAS* 83: 29–51
 - [L. Wray](./l-wray.md) (2021). [An Account of Affairs in Larut Leading to British Intervention. Facsimile reprint](./an-account-of-affairs-in-larut-leading-to-british-interventi.md). *JMBRAS* 94: 197–202
-- [Yeo Kim Wah](./yeo-kim-wah.md) (1981). [The Guillemard-Maxwell power struggle, 1921–1925](./the-guillemard-maxwell-power-struggle-19211925.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 54: 48–64
+- [Yeo Kim Wah](./yeo-kim-wah.md) (1981). [The Guillemard-Maxwell power struggle, 1921–1925](./the-guillemard-maxwell-power-struggle-19211925.md). *JMBRAS* 54: 48–64
 
 ## References
 

@@ -25,7 +25,7 @@ summarized: true
 
 # A new Gryllacrid
 
-Authored by [J. C. Moulton](./john-coney-moulton.md) and published in 1912, this account chronicles a 1911 expedition to Mount Batu Lawi in [Sarawak](./sarawak.md), [Borneo](./borneo.md), following the footsteps of earlier [explorers](./explorers.md) like Sir Spenser St. John. The narrative details the geographical challenges of navigating the Limbang and Madihit river systems while documenting the ethnographic interactions with diverse indigenous groups such as the Tabuns, [Muruts](./muruts.md), and Kalabits. The overarching thesis emphasizes the region's inaccessibility, the rich but elusive [natural history](./natural-[history](./history.md).md), and the complex social dynamics governing travel through the interior highlands.
+Authored by [J. C. Moulton](./john-coney-moulton.md) and published in 1912, this account chronicles a 1911 expedition to Mount Batu Lawi in [Sarawak](./sarawak.md), [Borneo](./borneo.md), following the footsteps of earlier [explorers](./explorers.md) like Sir Spenser St. John. The narrative details the geographical challenges of navigating the Limbang and Madihit river systems while documenting the ethnographic interactions with diverse indigenous groups such as the Tabuns, [Muruts](./muruts.md), and Kalabits. The overarching thesis emphasizes the region's inaccessibility, the rich but elusive [natural history](./natural-history.md), and the complex social dynamics governing travel through the interior highlands.
 
 ## Summary
 

@@ -82,8 +82,8 @@ The interwar and post-war period introduces a different register. Samusah's bili
 ### Chinese Games
 
 - [Hare G.T](./hare-gt.md) (1898). [The game of chap-ji-ki](./the-game-of-chap-ji-ki.md). *JSBRAS* 31: 63–71
-- [C.W.S. Kynnersley](./cws-kynnersley.md) (1885). [A description of the Chinese lottery known as Hua-Hoey](./a-description-of-the-chinese-lottery-known-as-hua-hoey.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 16: 203–250
-- [Anon](./anon-and-unidentifiable-initials.md). [Pickering, W.A. “_Chai mui_” (Hokkien “_hoah-koon_”)](./mbras-reprint-15.md). *Reprint* 15
+- [C.W.S. Kynnersley](./cws-kynnersley.md) (1885). [A description of the Chinese lottery known as Hua-Hoey](./a-description-of-the-chinese-lottery-known-as-hua-hoey.md). *JSBRAS* 16: 203–250
+- [Anon](./anon-and-unidentifiable-initials.md). Pickering, W.A. “_Chai mui_” (Hokkien “_hoah-koon_”). *Reprint* 15
 
 ### Malay Games
 

@@ -57,7 +57,7 @@ Together, these two contributions document a resource that was simultaneously of
 ## MBRAS Sources
 
 - [D.F.A. Hervey](./dudley-francis-amelius-hervey.md) (1879). [Atrip to Gunong Blumut](./atrip-to-gunong-blumut.md). *JSBRAS* 3: 85–115
-- [H.J. Kelsall](./hj-kelsall.md) et al. (1894). [The camphor tree and the camphor language of Johore](./the-camphor-tree-and-the-camphor-language-of-johore.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 26: 35–37
+- [H.J. Kelsall](./hj-kelsall.md) et al. (1894). [The camphor tree and the camphor language of Johore](./the-camphor-tree-and-the-camphor-language-of-johore.md). *JSBRAS* 26: 35–37
 
 ## References
 

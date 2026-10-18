@@ -34,18 +34,18 @@ Wong Lin Ken's exceptional academic attainments led to his being awarded the Que
 - Wong Lin Ken (1931-1983) by Professor Wang Gungwu
 - Introduction
 1. Singapore and British Trade in the East: 1819-1924
-1. Trade with Dutch Possessions in the Malay Archipelago: [Java](./java.md)
-1. Trade with [Sumatra](./sumatra.md), Bali and Lombok, and the Extension of Dutch Influence
+1. Trade with Dutch Possessions in the Malay Archipelago: Java
+1. Trade with Sumatra, Bali and Lombok, and the Extension of Dutch Influence
 1. Singapore and the Malaysian Traders
-1. The Rise of Free Ports in the [Malay](./malay.md) Archipelago
-1. The Trade of Singapore with [China](./china.md)
-1. Trade with [Siam](./thailand.md) and [Indo-China](./indo-china.md)
+1. The Rise of Free Ports in the Malay Archipelago
+1. The Trade of Singapore with China
+1. Trade with Siam and Indo-China
 1. The Entrepot Trade of Singapore:1819-69
 1. Struggle of a Free Port: 1819-69
 1. The Rise of Singapore: 1819-69
-- Appendix A The Trade of Singapore with [Various](./various.md) Countries: 1824-69
+- Appendix A The Trade of Singapore with Various Countries: 1824-69
 - Appendix B Miscellaneous Statistical Tables
-- Appendix C [Shipping](./shipping.md) in the Harbour of Singapore
+- Appendix C Shipping in the Harbour of Singapore
 - Sources Cited
 - Maps
 

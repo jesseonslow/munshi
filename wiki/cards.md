@@ -55,8 +55,8 @@ The overall record suggests that the study of Malay card games was a relatively 
 ## MBRAS Sources
 
 - [A.H. Hill](./anthony-haydock-hill.md) (1952). [Some Kelantan games and entertainments](./some-kelantan-games-and-entertainments.md). *JMBRAS* 25: 20–34
-- Anon. [Maxwell, W.E. _Daun tiga ‘lei_](./mbras-reprint-15.md). *Reprint* 15
-- [Anon](./anon-and-unidentifiable-initials.md). [Schaalje, M. _Daun tiga ‘lei_](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. _Daun tiga ‘lei_. *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Schaalje, M. _Daun tiga ‘lei_. *Reprint* 15
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1906). [Some notes on Malay card games](./some-notes-on-malay-card-games.md). *JSBRAS* 45: 85–88
 
 ## References

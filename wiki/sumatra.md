@@ -112,7 +112,7 @@ Taken together, these records trace a trajectory from administrative description
 
 - [C.J. Brooks](./cj-brooks.md) (1918). [English tombs and monuments in Bencoolen](./english-tombs-and-monuments-in-bencoolen.md). *JSBRAS* 78: 51–58
 - [Donald J. Goudie](./donald-j-goudie.md) (1989). [Syair Perang Siak](./syair-perang-siak.md). ** : 280
-- [Groeneveldt, W.P](./wp-groeneveldt.md). Notes on [Malaya](./malaya.md) from Chinese sources: Sumatra/Samudra. SB 4
+- [Groeneveldt, W.P](./wp-groeneveldt.md). Notes on Malaya from Chinese sources: Sumatra/Samudra. SB 4
 - [Hall K.R](./hall-kr.md) (1981). [Trade and statecraft in the western archipelago at the dawn of the European age](./trade-and-statecraft-in-the-western-archipelago-at-the-dawn-.md). *JMBRAS* 54: 21–47
 - [Hasselt, M.A.L. van](./hasselt-mal-van.md). Dutch expeditions to the interior 1877–9. SB 15
 - [Hasselt M.A.L. van](./hasselt-mal-van.md) (1885). [The Dutch mid-Sumatra expedition](./the-dutch-mid-sumatra-expedition.md). *JSBRAS* 16: 415–416
@@ -124,18 +124,18 @@ Taken together, these records trace a trajectory from administrative description
 - [Robert Nicholl](./robert-nicholl.md) (1991). [Raja Bongsu of Sulu](./raja-bongsu-of-sulu.md). ** : 82
 - Sumatra Courant (4 April 1878) High Toba. SB 1
 - [E.O. Van Reijn](./eo-van-reijn.md) (1974). [Some remarks on the dialects of north Kerintji: a link with the Mon-Khmer languages](./some-remarks-on-the-dialects-of-north-kerintji-a-link-with-t.md). *JMBRAS* 47(2): 130–138
-- [R.J. Wilkinson](./richard-james-wilkinson.md) (1938). [Bencoolen](./bencoolen.md). *JMBRAS* 16: 127–133
+- [R.J. Wilkinson](./richard-james-wilkinson.md) (1938). Bencoolen. *JMBRAS* 16: 127–133
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1941). [More on Bencoolen](./more-on-bencoolen.md). *JMBRAS* 19: 101–119
-- Wu Xiao An. Sino-Malay trade relations in [Penang](./penang.md), [Kedah](./kedah.md) and N Sumatra. MB 70(2)
+- Wu Xiao An. Sino-Malay trade relations in Penang, Kedah and N Sumatra. MB 70(2)
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
-- [C.E. Wurtzburg](./ce-wurtzburg.md) (1950). [The Baptist mission press at Bencoolen](./the-baptist-mission-press-at-bencoolen.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 23(3): 136–142
+- [C.E. Wurtzburg](./ce-wurtzburg.md) (1950). [The Baptist mission press at Bencoolen](./the-baptist-mission-press-at-bencoolen.md). *JMBRAS* 23(3): 136–142
 
 ## References
 
 1. <span id="ref-1"></span> Hall K.R (1981). [Trade and statecraft in the western archipelago at the dawn of the European age](./trade-and-statecraft-in-the-western-archipelago-at-the-dawn-.md) *JMBRAS* 54(1): 21–47. <a href="https://www.jstor.org/stable/41492897" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
 2. <span id="ref-2"></span> H.F. Kehding (1886). [Sumatra in 1886](./sumatra-in-1886.md) *JSBRAS* 18: 345–349.
 3. <span id="ref-3"></span> E.E. McKinnon (1984). [New data for studying the early coastline in the Jambi area](./new-data-for-studying-the-early-coastline-in-the-jambi-area.md) *JMBRAS* 57(1): 56–66.
-4. <span id="ref-4"></span> R.J. Wilkinson (1938). [Bencoolen](./bencoolen.md) *JMBRAS* 16(1): 127–133.
+4. <span id="ref-4"></span> R.J. Wilkinson (1938). Bencoolen *JMBRAS* 16(1): 127–133.
 5. <span id="ref-5"></span> R.J. Wilkinson (1941). [More on Bencoolen](./more-on-bencoolen.md) *JMBRAS* 19(1): 101–119.
 6. <span id="ref-6"></span> C.J. Brooks (1918). [English tombs and monuments in Bencoolen](./english-tombs-and-monuments-in-bencoolen.md) *JSBRAS* 78: 51–58. <a href="https://www.jstor.org/stable/41561285" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
 7. <span id="ref-7"></span> H.E. Miller and Hulbert Gerard, baron Nahuijs van Burgst (1941). [Extracts from the letters of Col. Nahuijs](./extracts-from-the-letters-of-col-nahuijs-e-miller.md) *JMBRAS* 19(2): 169–209.

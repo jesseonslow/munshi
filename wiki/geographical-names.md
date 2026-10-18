@@ -96,7 +96,7 @@ The historiographical debates documented in these records reveal several points 
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1917). [Place-names in the Hikayat Pasai](./place-names-in-the-hikayat-pasai.md). *JSBRAS* 77: 181
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1923). [Was Johore once named Langkasuka?](./was-johore-once-named-langkasuka.md). *JMBRAS* 1: 253
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1947). [Notes on Malay subjects](./notes-on-malay-subjects.md). *JMBRAS* 20: 140–142
-- [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1925). [The origin of some Malay place-names](./the-origin-of-some-malay-place-names.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 3: 79–82
+- [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1925). [The origin of some Malay place-names](./the-origin-of-some-malay-place-names.md). *JMBRAS* 3: 79–82
 
 ## References
 

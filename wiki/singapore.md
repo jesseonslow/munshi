@@ -134,11 +134,11 @@ The most recent contributions have been methodological in character. Borschberg 
 - [J. Lim](./jhs-lim.md) (1996). [The trishaw industry as a “Bang”–based trade](./the-trishaw-industry-as-a-bangbased-trade.md). *JMBRAS* 69(2): 39–59
 - [B. Luyt](./brendan-luyt.md) (2023). [Printing in Early 20th Century Singapore: The Contrasting Fates of C](./printing-in-early-20th-century-singapore-the-contrasting-fat.md). *JMBRAS* 96(2): 73–88
 - [Sharom Ahmat](./sharom-ahmat.md) (1965). [American trade with Singapore, 1819–65](./american-trade-with-singapore-181965.md). *JMBRAS* 38(2): 241–257
-- [Joseph Balestier](./joseph-balestier.md), first American consul. MB 39(2)
+- Joseph Balestier, first American consul. MB 39(2)
 - [S.J.C. Liu](./sjc-liu.md) and [T.Y.H. Sim](./tyh-sim.md) (2015). [A Peranakan family between Singapore and Shanghai: business-making, networks and identity, 1870s‒1910s](./a-peranakan-family-between-singapore-and-shanghai-business-m.md). *JMBRAS* 88: 33–57
 - [P. Sodhy](./p-sodhy.md) (1983). [United States consuls in Singapore, 1859–1880](./united-states-consuls-in-singapore-18591880.md). *JMBRAS* 56: 12–32
 - [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1965). [The origin of the Straits Steamship Company in 1890](./the-origin-of-the-straits-steamship-company-in-1890.md). *JMBRAS* 38(2): 274–289
-- [Wong Lin Ken](./wong-lin-ken.md) (1960). [The trade of Singapore, 1819–69](./the-trade-of-singapore-181969.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 33(4): 1–315
+- [Wong Lin Ken](./wong-lin-ken.md) (1960). [The trade of Singapore, 1819–69](./the-trade-of-singapore-181969.md). *JMBRAS* 33(4): 1–315
 - [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 
 ### History
@@ -163,9 +163,9 @@ The most recent contributions have been methodological in character. Borschberg 
 - [Kwa Chong Guan](./kwa-chong-guan.md) and [M. Langdon](./m-langdon.md) (2010). [Notes on ‘Sketch of the Land round Singapore Harbour, 7 February 1819’. M. Langdon and Kwa Chong Guan](./notes-on-sketch-of-the-land-round-singapore-harbour-7-februa.md). *JMBRAS* 83: 1–7
 - [Y.K. Lee](./yk-lee.md) (1973). [The grand jury in early Singapore](./the-grand-jury-in-early-singapore.md). *JMBRAS* 46(2): 55–150
 - [Leong Foke Meng](./leong-foke-meng.md) (2004). [Early land transactions in Singapore: the real estates of William Farquhar (1774―1839) and John Crawfurd and their families](./early-land-transactions-in-singapore-the-real-estates-of-wil.md). *JMBRAS* 77: 23–42
-- Anon. [Maxwell, W.E. The founding of Singapore. Malay letters](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. The founding of Singapore. Malay letters. *Reprint* 15
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
-- Anon. [Raffles, R.B. Date of the foundation of Singapore](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Raffles, R.B. Date of the foundation of Singapore. *Reprint* 15
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
 - [T.S. Raffles](./ts-raffles.md) (1878). [The founding of Singapore](./the-founding-of-singapore.md). *JSBRAS* 2: 175–182 and Reprints 1 and 4
 - [Tarling, N.](./nicholas-tarling.md) The Singapore mutiny of 1915. MB 55(2)
@@ -231,7 +231,7 @@ The most recent contributions have been methodological in character. Borschberg 
 - [R. Y. Chen](./r-y-chen.md) (2016). [Minority voices and dominant structures: the case of Amos Yee](./minority-voices-and-dominant-structures-the-case-of-amos-yee.md). *JMBRAS* 89: 123–135
 - [A.E. Cherian](./ae-cherian.md) (2016). [Singaporean reactions to the commemoration of Lee Kuan Yew in Tamil Nadu](./singaporean-reactions-to-the-commemoration-of-lee-kuan-yew-i.md). *JMBRAS* 89: 137–153
 - [C. Eaton](./c-eaton.md) (2015). [A cenotaph for Singapore: contestation and community at the Straits Settlements war memorial](./a-cenotaph-for-singapore-contestation-and-community-at-the-s.md). *JMBRAS* 88(2): 25–50
-- [Emmanuel, M](./m-emmanuel.md). The [Malaysia](./malaysia.md) Cup and Singapore, 1965–1996. MB 84(2)
+- [Emmanuel, M](./m-emmanuel.md). The Malaysia Cup and Singapore, 1965–1996. MB 84(2)
 - [H.W. Firmstone](./hw-firmstone.md) (1905). [Chinese names of streets and places in Singapore and the Malay Peninsula](./chinese-names-of-streets-and-places-in-singapore-and-the-mal.md). *JSBRAS* 42: 53–208
 - [C. Gamba](./c-gamba.md) (1966). [Chinese associations in Singapore](./chinese-associations-in-singapore.md). *JMBRAS* 39(2): 123–168
 - [T.H.H. Hancock](./thh-hancock.md) (1986). [Coleman's Singapore](./colemans-singapore.md). ** : 94

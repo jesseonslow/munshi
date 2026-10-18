@@ -27,11 +27,11 @@ Malay [secret societies](./secret-societies.md) operated in the northern Malay s
 ## Contents
 
 1. Introduction
-2. The Kedah-[Siam](./thailand.md) War and the Creation of a Migrant Community in Penang and [Province Wellesley](./province-wellesley.md)
+2. The Kedah-Siam War and the Creation of a Migrant Community in Penang and Province Wellesley
 3. Societies, 1830s to 1860s
-4. The 1867 [Penang](./penang.md) [Riots](./riots.md)
+4. The 1867 Penang Riots
 5. The White Flag and the Red Flag up to the 1940s
-6. Secret Societies in [Perak](./perak.md), [Kedah](./kedah.md) and [Perlis](./perlis.md)
+6. Secret Societies in Perak, Kedah and Perlis
 7. Conclusion
 - Glossary
 - [Index](./index.md)

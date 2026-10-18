@@ -58,7 +58,7 @@ The memoirs themselves—published in two parts in 2013 and 2014—were original
 - [J.M. Gullick](./john-michael-gullick.md) (1999). [List of publications. {J.M. Gullick](./list-of-publications-jm-gullick.md). *JMBRAS* 72(2): 183–16
 - [J.M. Gullick](./john-michael-gullick.md) (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451948-part-1.md). *JMBRAS* 86(2): 59–76
 - [J.M. Gullick](./john-michael-gullick.md) (2014). [Recollections of my time in Malaya (1945–1956) Part 2](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87: 53–81
-- [J.M. Gullick](./john-michael-gullick.md) (2014). [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-2.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 87(2): 47–89
+- [J.M. Gullick](./john-michael-gullick.md) (2014). [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87(2): 47–89
 
 ## Bibliography
 - (1949) [Sungei Ujong](./sungei-ujong.md). *JMBRAS* 22(2): 1–69

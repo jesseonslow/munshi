@@ -69,7 +69,7 @@ Taken together, these records trace a trajectory from the museum as colonial res
 - [Anon](./anon-and-unidentifiable-initials.md) (2021). [Federated Malay States Museum, Kuala Lumpur, 21 September 1945, Office of Strategic Services, India Burma Theater. Facsimile reprint](./federated-malay-states-museum-kuala-lumpur-21-september-1945.md). *JMBRAS* 94(2): 197–200
 - [G.N. Appell](./gn-appell.md) (1968). [The penis pin at Peabody Museum, Harvard University](./the-penis-pin-at-peabody-museum-harvard-university.md). *JMBRAS* 41(2): 203–205
 - [E. Bartlett](./e-bartlett.md) (1895). [On a new species of “Philentoma”](./on-a-new-species-of-philentoma.md). *JSBRAS* 28: 96–97
-- Bolivar, I. Interesting [Orthoptera](./orthoptera.md) in Sarawak Museum. SB 67
+- Bolivar, I. Interesting Orthoptera in Sarawak Museum. SB 67
 - [J.G.D. Clark](./jgd-clark.md) (1959). [Two bone tools in the Raffles Museum](./two-bone-tools-in-the-raffles-museum.md). *JMBRAS* 32: 197
 - [Corbell, H.E](./he-corbell.md). [Ancient tin ingots in the Perak Museum](./ancient-tin-ingots-in-the-perak-museum.md). MN 26(1)
 - [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md) (2013). [The ‘Everett Collection from Borneo Caves’ in the Natural History Museum, London: its origin, composition and potential for research](./the-everett-collection-from-borneo-caves-in-the-natural-hist.md). *JMBRAS* 86: 79–112

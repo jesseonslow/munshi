@@ -80,7 +80,7 @@ Taken together, these studies reveal a field that has moved from the administrat
 - [Ooi Keat Gin](./ooi-keat-gin.md) (1990). [Education in Sarawak during the period of colonial administration 1846–1961](./education-in-sarawak-during-the-period-of-colonial-administr.md). *JMBRAS* 63(2): 35–68
 - Brooke policy on education in Sarawak. MB 70(2)
 - [R. Stevenson](./r-stevenson.md) (1968). [The Selangor Raja School](./the-selangor-raja-school.md). *JMBRAS* 41: 183–192
-- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1990). [Tertiary education in Malaya: policy and practice, 1905–1962](./tertiary-education-in-malaya-policy-and-practice-19051962.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 63: 1–14
+- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1990). [Tertiary education in Malaya: policy and practice, 1905–1962](./tertiary-education-in-malaya-policy-and-practice-19051962.md). *JMBRAS* 63: 1–14
 
 ## References
 

@@ -63,7 +63,7 @@ The key debates in the literature concern the relative weight of demographic, ec
 ## MBRAS Sources
 
 - [D.S. Ranjit Singh](./ds-ranjit-singh.md) (1998). [British proposals for a dominion of Southeast Asia, 1943–1957](./british-proposals-for-a-dominion-of-southeast-asia-19431957.md). *JMBRAS* 71: 27–40
-- [N. Tarling](./nicholas-tarling.md) (2010). [Britain, the Tunku and West New Guinea 1957–1963](./britain-the-tunku-and-west-new-guinea-19571963.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 83: 77–90
+- [N. Tarling](./nicholas-tarling.md) (2010). [Britain, the Tunku and West New Guinea 1957–1963](./britain-the-tunku-and-west-new-guinea-19571963.md). *JMBRAS* 83: 77–90
 
 ## References
 

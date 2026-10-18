@@ -86,7 +86,7 @@ The overall record remains limited in scope: the skeletal material is fragmentar
 - [Harrower G](./harrower-g.md) (1933). [Skeletal remains from the Kuala Selinsing excavations, Perak, Malay Peninsula](./skeletal-remains-from-the-kuala-selinsing-excavations-perak-.md). *JMBRAS* 11(2): 190–210
 - [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1953). [The stone age in Malaya. Monograph No. 1](./the-stone-age-in-malaya-monograph-no-1.md). *JMBRAS* 26(2): 1–90
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1932). [The prehistory of Malaya](./the-prehistory-of-malaya.md). *JMBRAS* 10: 1–5
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [Slab-graves and iron implements](./slab-graves-and-iron-implements.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 19: 93–98
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [Slab-graves and iron implements](./slab-graves-and-iron-implements.md). *JMBRAS* 19: 93–98
 
 ## References
 

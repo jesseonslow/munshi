@@ -30,7 +30,7 @@ Employed as a <i>munshi</i> or language teacher for most of his life, Abdullah 
 
 ## Contents
 
-- Foreword by [Cheah Boon Kheng](./cheah-boon-kheng.md)
+- Foreword by Cheah Boon Kheng
 - Abbreviations
 - Preface
 - Introduction

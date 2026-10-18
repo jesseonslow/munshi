@@ -81,7 +81,7 @@ More recent contributions, such as Noel Rees's 1990 "Tall Tales," offer a ground
 - [J. Dunmore](./j-dunmore.md) (1973). [French visitors to Trengganu in the 18th century, . Dunmore](./french-visitors-to-trengganu-in-the-18th-century-dunmore.md). *JMBRAS* 46: 145–160
 - [Hoops, A.L](./al-hoops.md). Berkluat – a Trengganu custom. SB 85
 - [N. Rees](./n-rees.md) (1990). [Tall tales from Trengganu. I](./tall-tales-from-trengganu-i.md). *JMBRAS* 63: 77–84 and MB 63(2)
-- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) et al. (1953). [The Cambridge University Expedition to parts of the Malay Peninsula, 1899–1900: personal accounts. W.W. Skeat and F.F. Laidlaw. {Introd. C.A. Gibson-Hill](./the-cambridge-university-expedition-to-parts-of-the-malay-pe.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 26(4): 1–174
+- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) et al. (1953). [The Cambridge University Expedition to parts of the Malay Peninsula, 1899–1900: personal accounts. W.W. Skeat and F.F. Laidlaw. {Introd. C.A. Gibson-Hill](./the-cambridge-university-expedition-to-parts-of-the-malay-pe.md). *JMBRAS* 26(4): 1–174
 
 ### History
 

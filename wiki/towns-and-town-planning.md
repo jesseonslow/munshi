@@ -80,11 +80,11 @@ A notable gap in the literature remains the absence of a comprehensive urban his
 - [Lee Boon Thong](./lee-boon-thong.md) (2006). [Petaling Jaya: The early development and growth of Malaysia’s first New Town](./petaling-jaya-the-early-development-and-growth-of-malaysias-.md). *JMBRAS* 79(2): 1–22
 - Mohamed Abdul Mohit. Repeal of Rent Control Act — effect on Penang shophouses. MB
 - 79(1)
-- Noordin Hussin. Dutch [Melaka](./melaka.md) and English Penang. MB 75(2)
+- Noordin Hussin. Dutch Melaka and English Penang. MB 75(2)
 - [Mai Lin Tjoa-Bonatz](./mai-lin-tjoa-bonatz.md) (1998). [Ordering of housing and the urbanization process: shophouses in colonial Penang](./ordering-of-housing-and-the-urbanization-process-shophouses-.md). *JMBRAS* 71(2): 123–136
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 - [Mai Lin Tjoa-Bonatz](./mai-lin-tjoa-bonatz.md) (2000). [Penang’s historic city centre before the repeal of the Rent (Control) Act](./penangs-historic-city-centre-before-the-repeal-of-the-rent-c.md). *JMBRAS* 73(2): 53–69
-- [R. Weebers](./r-weebers.md) (2017). [Tanah Rata and the development of the Cameron Highlands, 1925–2030](./tanah-rata-and-the-development-of-the-cameron-highlands-1925.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 90: 101–111
+- [R. Weebers](./r-weebers.md) (2017). [Tanah Rata and the development of the Cameron Highlands, 1925–2030](./tanah-rata-and-the-development-of-the-cameron-highlands-1925.md). *JMBRAS* 90: 101–111
 
 ## References
 

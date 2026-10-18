@@ -95,7 +95,7 @@ The Society's literature on birds reveals a clear trajectory from broad faunal i
 - [F.N. Chasen](./fn-chasen.md) and [C.B. Kloss](./cb-kloss.md) (1928). [Birds from Mt. Benom, Pahang, the Kledang Hills, Perak, and the islands of Penang, Tioman and Aor. F.N. Chasen and C.B. Kloss. Records of the Raffles Museum, No. 34](./birds-from-mt-benom-pahang-the-kledang-hills-perak-and-the-i.md). *JMBRAS* 6(3): 70–75
 - [F.N. Chasen](./fn-chasen.md) and [C.B. Kloss](./cb-kloss.md) (1928). [On a collection of birds from the Anamba Islands, South China Sea](./on-a-collection-of-birds-from-the-anamba-islands-south-china.md). *JMBRAS* 6(3): 43–63
 - [A.H. Everett](./alfred-hart-everett.md) (1889). [A list of the birds of the Bornean group of islands](./a-list-of-the-birds-of-the-bornean-group-of-islands.md). *JSBRAS* 20: 91–212
-- [Anon](./anon-and-unidentifiable-initials.md). [Haughton, H. The _berik-berik_ or _baberik_ of Malacca.  SB 15](./mbras-reprint-15.md). *JSBRAS* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Haughton, H. The _berik-berik_ or _baberik_ of Malacca.  SB 15. *JSBRAS* 15
 - Kelsall, H.J. _Henicurus ruficapillus_ Temm. in Pahang. SB 24
 - [H.J. Kelsall](./hj-kelsall.md) (1891). [Description of a new species of jungle fowl said to come from Borneo](./description-of-a-new-species-of-jungle-fowl-said-to-come-fro.md). *JSBRAS* 24: 167–168
 - [Kelsall, H.J](./hj-kelsall.md). _Nyctiornis amicta_ in Pahang. SB 24
@@ -112,7 +112,7 @@ The Society's literature on birds reveals a clear trajectory from broad faunal i
 - [C.B. Kloss](./cb-kloss.md) et al. (1920). [On a collection of birds from N.E](./on-a-collection-of-birds-from-ne.md). *JSBRAS* 81: 79–115
 - [R. B. Sharpe](./r-b-sharpe.md) (1887). [Birds from Perak](./birds-from-perak.md). *JSBRAS* 19: 125–141
 - [John-James Wilson](./john-james-wilson.md) (2021). [Colonial birding in the Thai-Malay Peninsula: Birds from the Selangor Museum now in World Museum, Liverpool](./colonial-birding-in-the-thai-malay-peninsula-birds-from-the-.md). *JMBRAS* 94(2): 121–139
-- [L. Wray](./l-wray.md) (1890). [Journal of a collecting expedition to the mountain of Batang Padang, Perak](./journal-of-a-collecting-expedition-to-the-mountain-of-batang.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 21: 123–165
+- [L. Wray](./l-wray.md) (1890). [Journal of a collecting expedition to the mountain of Batang Padang, Perak](./journal-of-a-collecting-expedition-to-the-mountain-of-batang.md). *JSBRAS* 21: 123–165
 ### Description
 
 - Anon. Habits of the Drongo. SB 35
@@ -128,7 +128,7 @@ The Society's literature on birds reveals a clear trajectory from broad faunal i
 - [Hamilton A.W](./hamilton-aw.md) (1922). [Burong olok-olok (jester bird) is the brown gannet](./burong-olok-olok-jester-bird-is-the-brown-gannet.md). *JSBRAS* 86: 260
 - [Hamilton, A.W](./hamilton-aw.md). Custom and chanticleer. MB 1(1)
 - [Hamilton A.W](./hamilton-aw.md) (1925). [Some Malayan birds and insects](./some-malayan-birds-and-insects.md). *JMBRAS* 3(3): 31–32
-- Anon. [Haughton, H.T. _Beriberik or baberik_](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Haughton, H.T. _Beriberik or baberik_. *Reprint* 15
 - [H.R. Kelham](./henry-robert-kelham.md) (1883). [Ornithological notes made in the Straits Settlements and the western states of the Malay Peninsula](./ornithological-notes-made-in-the-straits-settlements-and-the.md). *JSBRAS* 12: 171–205
 - [C.B. Kloss](./cb-kloss.md) (1926). [Two neglected bird names: Eucichla guajana (P.L.S. Mull.) and Chloropsis cochinchinensis (GM.) Records of the Raffles Museum, No. 17](./two-neglected-bird-names-eucichla-guajana-pls-mull-and-chlor.md). *JMBRAS* 4: 161–163
 - [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md) (1976). [Tom Harrisson, ornithologist](./tom-harrisson-ornithologist.md). *JMBRAS* 49: 143–144

@@ -92,7 +92,7 @@ The Society's literature on mammals reveals a trajectory from rapid taxonomic de
 - [J.C. Moulton](./john-coney-moulton.md) (1912). [Mammals taken on the Batu Lawi expedition](./mammals-taken-on-the-batu-lawi-expedition.md). *JSBRAS* 63: 72–73
 - [J. Caldecott](./j-caldecott.md) and [P. Pfeffer](./p-pfeffer.md) (1986). [The bearded pig in East Kalimantan and Sarawak](./the-bearded-pig-in-east-kalimantan-and-sarawak.md). *JMBRAS* 59(2): 81–100
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1894). [On the dispersal of seeds by mammals](./on-the-dispersal-of-seeds-by-mammals.md). *JSBRAS* 25: 11–32
-- [C.B. Kloss](./cb-kloss.md) and [H.C. Robinson](./herbert-christopher-robinson.md) (1916). [Preliminary diagnoses of some new species and subspecies of mammals and birds obtained in Korinchi, West Sumatra, Feb-June 1914](./preliminary-diagnoses-of-some-new-species-and-subspecies-of-.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 73: 269–278
+- [C.B. Kloss](./cb-kloss.md) and [H.C. Robinson](./herbert-christopher-robinson.md) (1916). [Preliminary diagnoses of some new species and subspecies of mammals and birds obtained in Korinchi, West Sumatra, Feb-June 1914](./preliminary-diagnoses-of-some-new-species-and-subspecies-of-.md). *JSBRAS* 73: 269–278
 
 ## References
 

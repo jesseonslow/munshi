@@ -52,9 +52,9 @@ The Society's literature also illuminates the long history of personalised relat
 - [Loh Wei Leng](./loh-wei-leng.md) (2023). [Centring the Periphery: New Forays in Malaysian Economic History. biblio](./centring-the-periphery-new-forays-in-malaysian-economic-hist.md). *JMBRAS* 96(2): 89–102
 - [Phillips, D](./d-phillips.md). Reassessment of Borneo history. MB 89(2)
 - [Por Heong Hong](./por-heong-hong.md) (2017). [Family narratives and abandoned monuments of the May 13 riot in the Sungai Buloh leprosarium](./family-narratives-and-abandoned-monuments-of-the-may-13-riot.md). *JMBRAS* 90(2): 35–54
-- [Razaleigh Hamzah](./razaleigh-hamzah.md), T. Malaysia and non-fulfilment of agreements with Sabah and [Sarawak](./sarawak.md). MB 87(1)
+- [Razaleigh Hamzah](./razaleigh-hamzah.md), T. Malaysia and non-fulfilment of agreements with Sabah and Sarawak. MB 87(1)
 - [W.R. Roff](./william-r-roff.md) (2012). [Public art, nationalism and national unification in Malaya/Malaysia](./public-art-nationalism-and-national-unification-in-malayamal.md). *JMBRAS* 85: 99–100
-- [Danny Wong Tze-ken](./danny-wong-tze-ken.md) (2023). [History in the Malaysian Public Sphere](./history-in-the-malaysian-public-sphere.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 96: 1–19
+- [Danny Wong Tze-ken](./danny-wong-tze-ken.md) (2023). [History in the Malaysian Public Sphere](./history-in-the-malaysian-public-sphere.md). *JMBRAS* 96: 1–19
 
 ## Politics and government
 

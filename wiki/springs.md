@@ -56,7 +56,7 @@ Machado's brief field note of 1900 extended the geographical scope of the docume
 ## MBRAS Sources
 
 - [W. Bott](./w-bott.md) (1891). [The thermal springs of Selangor and Malacca](./the-thermal-springs-of-selangor-and-malacca.md). *JSBRAS* 24: 43–62
-- [A.D. Machado](./ad-machado.md) (1900). [The hot springs of Ulu Jelai](./the-hot-springs-of-ulu-jelai.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 33: 263–264
+- [A.D. Machado](./ad-machado.md) (1900). [The hot springs of Ulu Jelai](./the-hot-springs-of-ulu-jelai.md). *JSBRAS* 33: 263–264
 
 ## References
 

@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41559733
 
 # A note on Calamaria gimletti Bouleng
 
-A brief taxonomic note by G. Hope Sworder documenting the fourth known specimen of *Calamaria gimletti* Boulenger, collected at [Fraser's Hill](./frasers-hill.md), [F.M.S.](./federated-[malay](./malay.md)-states.md) (p. 336).
+A brief taxonomic note by G. Hope Sworder documenting the fourth known specimen of *Calamaria gimletti* Boulenger, collected at [Fraser's Hill](./frasers-hill.md), [F.M.S.](./federated-malay-states.md) (p. 336).
 
 ## Summary
 

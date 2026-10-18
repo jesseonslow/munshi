@@ -88,7 +88,7 @@ By the 1980s and 1990s, the focus had moved toward institutional history and arc
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 - [S.M. Middlebrook](./sm-middlebrook.md) (1939). [Ceremonial opening of a new Chinese temple at Kandang, Malacca, in December, 1938](./ceremonial-opening-of-a-new-chinese-temple-at-kandang-malacc.md). *JMBRAS* 17: 98–106
 - [K. Sim](./k-sim.md) (1950). [The “white tiger” in Penang](./the-white-tiger-in-penang.md). *JMBRAS* 23: 142–144
-- [M.C. Subhadradis Diskul](./mc-subhadradis-diskul.md) (1980). [Chedi at Wat Keo, Chaiya, Suratthani](./chedi-at-wat-keo-chaiya-suratthani.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 53(2): 1–4
+- [M.C. Subhadradis Diskul](./mc-subhadradis-diskul.md) (1980). [Chedi at Wat Keo, Chaiya, Suratthani](./chedi-at-wat-keo-chaiya-suratthani.md). *JMBRAS* 53(2): 1–4
 
 ## References
 

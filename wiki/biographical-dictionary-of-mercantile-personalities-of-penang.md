@@ -53,7 +53,7 @@ Dr. Geoffrey Wade, <i>author of</i> Southeast Asia in the Ming Shi-lu: an open
 - Contributors (biodata)
 - Bibliography
 - Author Index (entries)
-- [Index](./index.md) of Names
+- Index of Names
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

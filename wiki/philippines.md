@@ -87,7 +87,7 @@ Gibson-Hill's 1956 note, though brief, illustrates the Society's continuing inte
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1956). [Magindano](./magindano.md). *JMBRAS* 29: 184
 - [Tom Harrisson](./tom-harrisson.md) and [J. Rennell](./j-rennell.md) (1966). [The unpublished Rennell Ms: a Borneo-Philippine journey, 1762–1763. J. Rennell. . Harrisson](./the-unpublished-rennell-ms-a-borneo-philippine-journey-17621.md). *JMBRAS* 39: 92–136
 - [N. Tarling](./nicholas-tarling.md) (1965). [Consul Farren and the Philippines](./consul-farren-and-the-philippines.md). *JMBRAS* 38(2): 258–273
-- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1970). [The Philippine claim to Sabah](./the-philippine-claim-to-sabah.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 43: 161–170
+- [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1970). [The Philippine claim to Sabah](./the-philippine-claim-to-sabah.md). *JMBRAS* 43: 161–170
 
 ## References
 

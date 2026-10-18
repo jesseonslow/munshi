@@ -67,7 +67,7 @@ The two texts are complementary rather than contradictory: Ghazali provides the 
 
 - [Muhammad Ghazali](./muhammad-ghazali.md) (1933). [Court language and etiquette of the Malays](./court-language-and-etiquette-of-the-malays.md). *JMBRAS* 11(2): 273–287
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
-- [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1950). [Malay manners and etiquette](./malay-manners-and-etiquette.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 23(3): 43–74
+- [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1950). [Malay manners and etiquette](./malay-manners-and-etiquette.md). *JMBRAS* 23(3): 43–74
 
 ## References
 

@@ -97,14 +97,14 @@ For Indonesian antiquities, see [Archeology: China, Indonesia, Thailand](./archa
 ### Commerce
 
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1950). [The Indonesian trading boats reaching Singapore](./the-indonesian-trading-boats-reaching-singapore.md). *JMBRAS* 23: 108–138
-- [Hall K.R](./hall-kr.md) (1981). [Trade and statecraft in the western archipelago at the dawn of the European age](./trade-and-statecraft-in-the-western-archipelago-at-the-dawn-.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 54: 21–47
+- [Hall K.R](./hall-kr.md) (1981). [Trade and statecraft in the western archipelago at the dawn of the European age](./trade-and-statecraft-in-the-western-archipelago-at-the-dawn-.md). *JMBRAS* 54: 21–47
 
 ### Culture and society
 
 - Anon. BKI Publications 1887. SB 19
 - [P. Daniel](./p-daniel.md) (1941). [A descriptive catalogue of the books relating to Malaysia in the Raffles Museum & Library, Singapore](./a-descriptive-catalogue-of-the-books-relating-to-malaysia-in.md). *JMBRAS* 19(3): 1–125
 - [C. Hooykaas](./c-hooykaas.md) (1975). [A Balinese contribution to Malay literature](./a-balinese-contribution-to-malay-literature.md). *JMBRAS* 48(2): 112–115
-- [Anon](./anon-and-unidentifiable-initials.md). [Knight, A. Sacred fire (from volcanoes)](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Knight, A. Sacred fire (from volcanoes). *Reprint* 15
 - [Ermita Soenarto](./ermita-soenarto.md) (2005). [From saints to superheroes: The Wali Songo myth in contemporary Indonesia’s popular genres](./from-saints-to-superheroes-the-wali-songo-myth-in-contempora.md). *JMBRAS* 78(2): 33–82
 - [R. Van Beuningen van Helsdingen](./r-van-beuningen-van-helsdingen.md) (1913). [The Javanese theatre: Wayang Purwa and Wayang Gedog](./the-javanese-theatre-wayang-purwa-and-wayang-gedog.md). *JSBRAS* 65: 19–28
 - [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1950). [The Savaeans and possible Egyptian influences in Indonesia](./the-savaeans-and-possible-egyptian-influences-in-indonesia.md). *JMBRAS* 23(3): 36–42

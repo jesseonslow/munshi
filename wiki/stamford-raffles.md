@@ -95,7 +95,7 @@ The Society's own archival record reflects the long-running programme of publish
 - [R. Jordaan](./r-jordaan.md) and [P.B.R. Carey](./pbr-carey.md) (2017). [Thomas Stamford Raffles’ Masonic career in Java: a new perspective on the British interregnum (1811–1816](./thomas-stamford-raffles-masonic-career-in-java-a-new-perspec.md). *JMBRAS* 90(2): 1–34
 - [P.B.R. Carey](./pbr-carey.md) and [R. Jordaan](./r-jordaan.md) (2018). [The masonic system of time-reckoning in Java and the evelation of Thomas Stamford Raffles as sovereign prince of the Rose Croix](./the-masonic-system-of-time-reckoning-in-java-and-the-evelati.md). *JMBRAS* 91: 89–91
 - [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (1930). [Delegation to Java: presentation of Sir Stamford Raffles’ bust to the Royal Batavian Society of Arts and Sciences](./delegation-to-java-presentation-of-sir-stamford-raffles-bust.md). *JMBRAS* 8(2): 289–306
-- Anon. [Maxwell, W.E. The founding of Singapore. Malay letters](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. The founding of Singapore. Malay letters. *Reprint* 15
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
 - [Ng Paul Seen](./ng-paul-seen.md). Marking Singapore’s sesquicentenary in 1969. MB 92(2)
 - [H.A. O'Brien](./henry-arthur-obrien.md) (1891). [An old minute by Sir Stamford Raffles](./an-old-minute-by-sir-stamford-raffles.md). *JSBRAS* 24: 1–12
@@ -110,7 +110,7 @@ The Society's own archival record reflects the long-running programme of publish
 - Solomon, F. Raffles commemorative exhibition at Singapore National Museum 1994. MB 67(1)
 - [C.H. Wake](./ch-wake.md) (1975). [Raffles and the Rajas: the founding of Singapore in Malayan and British colonial history](./raffles-and-the-rajas-the-founding-of-singapore-in-malayan-a.md). *JMBRAS* 48: 47–73
 - [H.R.C. Wright](./hrc-wright.md) (1953). [The freedom of labour under Raffles’ administration in Java, 1811–16](./the-freedom-of-labour-under-raffles-administration-in-java-1.md). *JMBRAS* 26: 104–112
-- [Wright, H.R.C](./hrc-wright.md). Raffles and the [Mackenzie Land Tenure Commission](./mackenzie-land-tenure-commission.md) in Java. MB 28(1)
+- [Wright, H.R.C](./hrc-wright.md). Raffles and the Mackenzie Land Tenure Commission in Java. MB 28(1)
 - [N.H. Wright](./nh-wright.md) (2016). [The career of Francis James Bernard: nepotism and patronage in early Singapore](./the-career-of-francis-james-bernard-nepotism-and-patronage-i.md). *JMBRAS* 89(2): 25–44
 - [C.E. Wurtzburg](./ce-wurtzburg.md) (1947). [The birthday of Sir Stamford Raffles](./the-birthday-of-sir-stamford-raffles.md). *JMBRAS* 20: 187
 - [C.E. Wurtzburg](./ce-wurtzburg.md) (1949). [Raffles and the massacre at Palembang](./raffles-and-the-massacre-at-palembang.md). *JMBRAS* 22: 38–52

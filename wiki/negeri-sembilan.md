@@ -124,7 +124,7 @@ The 1954 edition and translation of the Sungai Ujong customary law text by Winst
 - Lister, M. [Malay law in Negri Sembilan](./malay-law-in-negri-sembilan.md). MB 22
 - Lister, M. Pantang larang in Negri Sembilan. SB 23
 - [Maznah Mohamed](./maznah-mohamed.md) (2016). [The customary tenure enactment and matrilineal land rights in Negeri Sembilan](./the-customary-tenure-enactment-and-matrilineal-land-rights-i.md). *JMBRAS* 89: 15–33
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. The Menangkabau Code](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. The Menangkabau Code. *Reprint* 15
 - [George L. Peet](./george-l-peet.md) (2017). [A Journal in the Federal Capital](./a-journal-in-the-federal-capital.md). ** : 180
 - Peletz, M.G. Adat and Islam in Rembau. MB 54(3)
 - [Sheehan, J.J](./jj-sheehan.md). Adat Kuala Pilah. MB 14(3)
@@ -134,7 +134,7 @@ The 1954 edition and translation of the Sungai Ujong customary law text by Winst
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1932). [Mother-right among Khasis and Malays](./mother-right-among-khasis-and-malays.md). *JMBRAS* 10: 9–13
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1934). [Negri Sembilan: the history, polity and beliefs of the nine states](./negri-sembilan-the-history-polity-and-beliefs-of-the-nine-st.md). *JMBRAS* 12(3): 35–111
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1953). [An old Minangkabau legal digest from Perak](./an-old-minangkabau-legal-digest-from-perak.md). *JMBRAS* 26: 1–13
-- [P.E. de Josselin de Jong](./pe-de-josselin-de-jong.md) and [R.O. Winstedt](./richard-olaf-winstedt.md) (1954). [A digest of customary law from Sungai Ujong. R.O. Winstedt and P.E. de Josselin de Jong](./a-digest-of-customary-law-from-sungai-ujong-ro-winstedt-and-.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 27(3): 1–71
+- [P.E. de Josselin de Jong](./pe-de-josselin-de-jong.md) and [R.O. Winstedt](./richard-olaf-winstedt.md) (1954). [A digest of customary law from Sungai Ujong. R.O. Winstedt and P.E. de Josselin de Jong](./a-digest-of-customary-law-from-sungai-ujong-ro-winstedt-and-.md). *JMBRAS* 27(3): 1–71
 
 
 ### Description

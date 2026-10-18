@@ -104,7 +104,7 @@ Throughout this body of literature, several recurring themes emerge: the persist
 
 ## MBRAS Sources
 
-- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). [Currency, Negri Sembilan](./currency-negri-sembilan.md). *JSBRAS* 18: 356–357
+- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). Currency, Negri Sembilan. *JSBRAS* 18: 356–357
 - [J.A.S. Bucknill](./jas-bucknill.md) (1922). [Remarks upon certain currency notes, coins and tokens emanating from Malaya during and after the war](./remarks-upon-certain-currency-notes-coins-and-tokens-emanati.md). *JSBRAS* 85: 124–134
 - [J.A.S. Bucknill](./jas-bucknill.md) (1923). [Observations upon some coins obtained in Malaya and particularly from Trengganu, Kelantan and southern Siam](./observations-upon-some-coins-obtained-in-malaya-and-particul.md). *JMBRAS* 1: 194–217
 - [J.A.S. Bucknill](./jas-bucknill.md) (1925). [A note on some coins struck for use in Tarim, Southern Arabia. Il](./a-note-on-some-coins-struck-for-use-in-tarim-southern-arabia.md). *JMBRAS* 3: 1–4

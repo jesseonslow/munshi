@@ -60,7 +60,7 @@ The gap between these two publications also marks a broader shift in the Society
 
 ## MBRAS Sources
 
-- [C. Hose](./c-hose.md) (1905). [Various methods of computing the time for planting among the races of Borneo](./various-methods-of-computing-the-time-for-planting-among-the.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 42: 1–5
+- [C. Hose](./c-hose.md) (1905). [Various methods of computing the time for planting among the races of Borneo](./various-methods-of-computing-the-time-for-planting-among-the.md). *JSBRAS* 42: 1–5
 - [Mohammed Ilyas](./mohamed-ilyas.md). [Astronomical determination of Islamic times](./astronomical-determination-of-islamic-times.md). *JMBRAS* 51(1)
 - Mohammed Ilyas. Visibility of the new moon: predictability. *JMBRAS* 51(2)
 - Muhamed Sayid, Haji. Muhammadan calendar. *JMBRAS* 1(2)

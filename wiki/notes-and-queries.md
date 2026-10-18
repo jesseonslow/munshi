@@ -52,12 +52,12 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
   - **Natural History**
     9. Sumatran Mawar
     10. [Turtles](./turtles.md)
-    11. [Breeding Pearls](./breeding-pearls.md) and Bacteria in Rice
-    12. Are [Cockatoos](./cockatoos.md) Carnivorous?
-    13. The [Octopus](./octopus.md)&lt;
+    11. Breeding Pearls and Bacteria in Rice
+    12. Are Cockatoos Carnivorous?
+    13. The Octopus&lt;
     14. Tiger Traps
     15. Man Eaters
-    16. [Tigers](./tigers.md) eating [Frogs](./frogs.md)
+    16. Tigers eating Frogs
     17. [Charms](./charms.md)
   - **Malay Folklore**
     18. Signs and Omens
@@ -76,11 +76,11 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
     1. Perak and Penang in 1829
     2. Visit of Lord William Bentinck to Penang in 1828
     3. The Dutch in Perak
-    4. Ancient [Chinese](./chinese.md) Colony in North Borneo
+    4. Ancient Chinese Colony in North Borneo
   - **Language**
-    5. Management of [Elephants](./elephants.md)
-    6. The [Menangkabau](./menangkabau.md) Code
-  - **[Folklore](./folklore.md)**
+    5. Management of Elephants
+    6. The Menangkabau Code
+  - **Folklore**
     7. Legends of Petrified Ships
     8. The Berik Berik of Biberik
     9. Malacca Legends of Nakhoda Ragam
@@ -89,51 +89,51 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
     12. Legend of Toh Kuala Bidor
     13. Gelegak nasi
     14. Serawa langut
-    15. [Magic](./magic.md) Circle
+    15. Magic Circle
     16. Legend of Kubang Aji
     17. Legend of Pulau Tunggal
     18. Sang Kelembai
-    19. Origin of [Orchids](./orchids.md)
+    19. Origin of Orchids
   - **Social Customs**
     20. The Malay Howdah
     21. Fighting Dress of the Malays
-    22. Malay [Superstitions](./superstitions.md)
-  - **[Games](./games.md) and [Amusements](./amusements.md)**
+    22. Malay Superstitions
+  - **Games and Amusements**
     23. "Chai Mui" (Hokkien "Hoah-koon")
     24. Daun Tiga ‘lei
   - **Miscellaneous**
     25. Armenian inscription
-    26. [Land Tenure](./land-tenure.md) in North Borneo
+    26. Land Tenure in North Borneo
     27. Rate of Speed of Elephant
 - N &amp; Q 3
   - **Botany**
     1. The Lagundi
     2. The Ipoh Tree
   - **History**
-    4. The [Stone Age](./stone-age.md) in Perak
+    4. The Stone Age in Perak
     5. Letter of the King of Achin to King James I
     6. [Rembau](./rembau.md)
     7. Sang Kelambu
     8. The title "Sang"
   - **Language**
     9. Malay Words of Portuguese Origin
-    10. [Malay Titles](./malay-titles.md) in Ulu Perak
+    10. Malay Titles in Ulu Perak
     11. Malay in Cornell University
   - **Biography**
     12. T J Newbold
-  - **[Natural History](./natural-history.md)**
+  - **Natural History**
     13. Death from Snake Bites
     14. The Bite of the Python
   - **Social Customs**
     14. Birth Ceremonies in Perak
-    15. Sacred [Fire](./fire.md)
+    15. Sacred Fire
     16. Pelas Negri
     17. Legend of Toh Panglima
   - **Miscellaneous**
-    18. [Index](./index.md) of Asiatic Journals
-    19. The [Borneo](./borneo.md) [Coal](./coal.md) Fields
-    20. Malayan [Antiquities](./antiquities.md)
-    21. Rock-Pictures in [New Guinea](./new-guinea.md)
+    18. Index of Asiatic Journals
+    19. The Borneo Coal Fields
+    20. Malayan Antiquities
+    21. Rock-Pictures in New Guinea
     22. Astronomy
 - N &amp; Q 4
   - **Botany**
@@ -152,11 +152,11 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
   - **History**
     12. English Trade with Perak
     13. [The Founding of Singapore](./the-founding-of-singapore.md)
-    14. Seals of [Johor](./johor.md) and [Pahang](./pahang.md) in 1819
+    14. Seals of Johor and Pahang in 1819
     15. [Date of the Foundation of Singapore](./date-of-the-foundation-of-singapore.md)
   - **Biography**
-    16. The Light [Family](./family.md)
-  - **[Medicine](./medicine.md)**
+    16. The Light Family
+  - **Medicine**
     17. Senna
   - **Social Customs**
     18. Panjat
@@ -167,9 +167,9 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
     23. Ceremonies when shooting Rapids
   - **Demonology**
     24. Mantra
-    25. Belief in [Spirits](./spirits.md) and Demons
+    25. Belief in Spirits and Demons
   - **Miscellaneous**
-    26. Land Revenue System in [China](./china.md)
+    26. Land Revenue System in China
     27. The Indian Notes and Queries
 
 ## Summary

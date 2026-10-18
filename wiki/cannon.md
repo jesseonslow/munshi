@@ -70,7 +70,7 @@ The shorter notes by Coope (1947), Blagden (1941), and Gibson-Hill and Luckham (
 - [F.W. Douglas](./fw-douglas.md) (1948). [The Penang cannon, Si Rambai](./the-penang-cannon-si-rambai.md). *JMBRAS* 21: 117–118
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) and [H.A.L. Luckham](./hal-luckham.md) (1950). [The cannon at Pulau Aur](./the-cannon-at-pulau-aur.md). *JMBRAS* 23: 139–142
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1953). [Notes on the old cannon found in Malaya, and known to be of Dutch origin](./notes-on-the-old-cannon-found-in-malaya-and-known-to-be-of-d.md). *JMBRAS* 26: 145–174
-- [G.C. Woolley](./gc-woolley.md) (1947). [Malay cannon](./malay-cannon.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 20(2): 35–38
+- [G.C. Woolley](./gc-woolley.md) (1947). [Malay cannon](./malay-cannon.md). *JMBRAS* 20(2): 35–38
 
 ## References
 

@@ -79,7 +79,7 @@ The two pollination studies are complementary rather than contradictory: Brooks 
 - [Haviland G.F](./haviland-gf.md) and [H.N. Ridley](./henry-nicholas-ridley.md) (1894). [Notes on an infant maias](./notes-on-an-infant-maias.md). *JSBRAS* 26: 204–206
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1897). [Calanthe vestita Lindl. in Selangor](./calanthe-vestita-lindl-in-selangor.md). *JSBRAS* 30: 311–312
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1903). [New Malay orchids](./new-malay-orchids.md). *JSBRAS* 39: 71–87
-- [J.J. Smith](./jj-smith.md) (1912). [Orchids collected on Mr. Moulton’s expedition to Mt. Batu Lawi](./orchids-collected-on-mr-moultons-expedition-to-mt-batu-lawi.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 63: 63–70
+- [J.J. Smith](./jj-smith.md) (1912). [Orchids collected on Mr. Moulton’s expedition to Mt. Batu Lawi](./orchids-collected-on-mr-moultons-expedition-to-mt-batu-lawi.md). *JSBRAS* 63: 63–70
 
 ## References
 

@@ -58,15 +58,15 @@ The second record, [Anthony Reid](./anthony-reid.md)'s 1989 article on elephants
 
 ## MBRAS Sources
 
-- Anon. [Anon (A.J.L). Rate of speed of an elephant](./mbras-reprint-15.md). *Reprint* 15
-- [J.M. Gullick](./john-michael-gullick.md) (1986). [The elephants of Syed Zin](./the-elephants-of-syed-zin.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 59: 113–123
-- Anon. [Maxwell, W.E. Modes of sitting while driving an elephant](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Management of elephants](./mbras-reprint-15.md). *Reprint* 15
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. Malay howdah](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Anon (A.J.L). Rate of speed of an elephant. *Reprint* 15
+- [J.M. Gullick](./john-michael-gullick.md) (1986). [The elephants of Syed Zin](./the-elephants-of-syed-zin.md). *JMBRAS* 59: 113–123
+- Anon. Maxwell, W.E. Modes of sitting while driving an elephant. *Reprint* 15
+- Anon. Maxwell, W.E. Management of elephants. *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Malay howdah. *Reprint* 15
 - [Maxwell, W.G.](./sir-william-george-maxwell.md) _Mantra Gajah_. SB 45 and 49
 - [Miller, J.I](./ji-miller.md). [Elephant terms in Perak](./elephant-terms-in-perak.md). MB 5(2)
 - [Anthony Reid](./anthony-reid.md) (1989). [Elephants and Water in the Feasting of Seventeenth Century Aceh](./elephants-and-water.md). ** : 25-42
-- [Shelford, R.S](./rs-shelford.md). Fossil tooth found at Bau, [Sarawak](./sarawak.md). SB 32
+- [Shelford, R.S](./rs-shelford.md). Fossil tooth found at Bau, Sarawak. SB 32
 
 ## References
 

@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41493566
 
 # A missionary source for a biography of Munshi Abdullah
 
-[A.C. Milner](./ac-milner.md) (1980) examines the London Missionary Society [archives](./archives.md) held at the School of Oriental and African Studies, London, to recover independent contemporary evidence on the life and intellectual development of [Abdullah bin Abdul Kadir](./munshi-abdullah.md) Munshi, the founder of modern [Malay literature](./malay-[literature](./literature.md).md). Writing in the early 1820s through the 1840s, the LMS missionaries in [Melaka](./melaka.md), [Singapore](./singapore.md), and [Penang](./penang.md) left letters that corroborate, complicate, and extend the narrative Abdullah told in his own *Hikayat*, and Milner argues that these documents are essential for understanding how [European](./european.md) missionary contact shaped Abdullah's critical, individualist outlook.
+[A.C. Milner](./ac-milner.md) (1980) examines the London Missionary Society [archives](./archives.md) held at the School of Oriental and African Studies, London, to recover independent contemporary evidence on the life and intellectual development of [Abdullah bin Abdul Kadir](./munshi-abdullah.md) Munshi, the founder of modern [Malay literature](./malay-literature.md). Writing in the early 1820s through the 1840s, the LMS missionaries in [Melaka](./melaka.md), [Singapore](./singapore.md), and [Penang](./penang.md) left letters that corroborate, complicate, and extend the narrative Abdullah told in his own *Hikayat*, and Milner argues that these documents are essential for understanding how [European](./european.md) missionary contact shaped Abdullah's critical, individualist outlook.
 
 ## Summary
 

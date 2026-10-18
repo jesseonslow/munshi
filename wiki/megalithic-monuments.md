@@ -70,7 +70,7 @@ Several methodological cautions have shaped the field. Harrisson stressed that n
 - [J.N. Miksic](./jn-miksic.md) (1986). [A valley of megaliths in West Sumatra. Mahat (Schnitger’s Aoer Doeri) revisited](./a-valley-of-megaliths-in-west-sumatra-mahat-schnitgers-aoer-.md). *JMBRAS* 59: 27–32
 - [J.N. Miksic](./jn-miksic.md) (1987). [From Seri Vijaya to Melaka: Batu Tagak in historical and cultural context](./from-seri-vijaya-to-melaka-batu-tagak-in-historical-and-cult.md). *JMBRAS* 60(2): 1–42
 - [M.C. Subhadradis Diskul](./mc-subhadradis-diskul.md) (1980). [Chedi at Wat Keo, Chaiya, Suratthani](./chedi-at-wat-keo-chaiya-suratthani.md). *JMBRAS* 53(2): 1–4
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [Slab-graves and iron implements](./slab-graves-and-iron-implements.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 19: 93–98
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [Slab-graves and iron implements](./slab-graves-and-iron-implements.md). *JMBRAS* 19: 93–98
 
 ## References
 

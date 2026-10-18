@@ -116,7 +116,7 @@ The founding of Southeast Asian historiography in the United Kingdom is traced b
 
 - [C.F. Bozzolo](./cf-bozzolo.md) (2018). [Visit to Kelantan and southern Siam in 1888](./visit-to-kelantan-and-southern-siam-in-1888.md). *JMBRAS* 91: 93–150
 - [R. Braddell](./r-braddell.md) (1959). [An Essex sailor](./an-essex-sailor.md). *JMBRAS* 32: 33–66
-- Bresson, L. [Odoric of Pordenone](./odoric-of-pordenone.md). MB 70(2)
+- Bresson, L. Odoric of Pordenone. MB 70(2)
 - [A.T. Dew](./at-dew.md) (1887). [Exploring expedition from Selama, Perak, over the mountains to Pong, Patani, in November](./exploring-expedition-from-selama-perak-over-the-mountains-to.md). *JSBRAS* 19: 105–120
 - [C. Duclos-Legris](./c-duclos-legris.md) and [C.N. Parkinson](./cn-parkinson.md) (1952). [The journal of a Frenchman in Malayan waters, 1804; . C. Northcote Parkinson](./the-journal-of-a-frenchman-in-malayan-waters-1804-c-northcot.md). *JMBRAS* 25: 68–83
 - [E.G. de Eredia](./eg-de-eredia.md) and [J.V. Mills](./jv-mills.md) (1930). [Eredia’s description of Malaca, Meridional India, and Cathay; .V. Mills](./eredias-description-of-malaca-meridional-india-and-cathay-v-.md). *JMBRAS* 8: 1–288
@@ -126,20 +126,20 @@ The founding of Southeast Asian historiography in the United Kingdom is traced b
 - [Tom Harrisson](./tom-harrisson.md) and [J. Rennell](./j-rennell.md) (1966). [The unpublished Rennell Ms: a Borneo-Philippine journey, 1762–1763. J. Rennell. . Harrisson](./the-unpublished-rennell-ms-a-borneo-philippine-journey-17621.md). *JMBRAS* 39: 92–136
 - [C.B. Kloss](./cb-kloss.md) (1904). [Notes on a cruise in the Southern China Sea](./notes-on-a-cruise-in-the-southern-china-sea.md). *JSBRAS* 41: 53–80
 - [W.C. Lennon](./wc-lennon.md) (1881). [Journal of a voyage through the Straits of Malacca on an expedition to the Molucca islands under the command of Admiral Rainier with some account of those islands at the time of their falling into our hands, and likewise suggestions relative to their future better management in case of being retained in our possession](./journal-of-a-voyage-through-the-straits-of-malacca-on-an-exp.md). *JSBRAS* 7: 51–74
-- [E.U. Kratz](./eu-kratz.md) (1981). [The journey to the East: 17th and 18th century German travel books as sources of study](./the-journey-to-the-east-17th-and-18th-century-german-travel-.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 54: 65–81
+- [E.U. Kratz](./eu-kratz.md) (1981). [The journey to the East: 17th and 18th century German travel books as sources of study](./the-journey-to-the-east-17th-and-18th-century-german-travel-.md). *JMBRAS* 54: 65–81
 
 ### Historical geography
 
 - [P. Borschberg](./peter-borschberg.md) (2019). [Three early 17th-century maps by Godinho de Erédia](./three-early-17th-century-maps-by-godinho-de-erédia.md). *JMBRAS* 92(2): 1–28
 - [R. Braddell](./r-braddell.md) (1951). [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md). *JMBRAS* 24(3): 154–157
-- Gerini, D.E. [Ptolemy](./ptolemy.md)’s Geography of Eastern Asia. SB 57
+- Gerini, D.E. Ptolemy’s Geography of Eastern Asia. SB 57
 - [Tom Harrisson](./tom-harrisson.md) (1975). [Peat and the coastal plain ecosystems as controls in prehistoric and present human demography (Southeast Asia](./peat-and-the-coastal-plain-ecosystems-as-controls-in-prehist.md). *JMBRAS* 48(2): 116–118
 - [R.D. Hill](./rd-hill.md) (1971). [Materials for historical geography and economic history of Southeast Asia in nineteenth century Malayan newspapers](./materials-for-historical-geography-and-economic-history-of-s.md). *JMBRAS* 44(2): 151–198
 - [E.G. de Eredia](./eg-de-eredia.md) and [J.V. Mills](./jv-mills.md) (1930). [Eredia’s description of Malaca, Meridional India, and Cathay; .V. Mills](./eredias-description-of-malaca-meridional-india-and-cathay-v-.md). *JMBRAS* 8: 1–288
 - [J.V. Mills](./jv-mills.md) and [Godinho de Eredia](./godinho-de-eredia.md) (1997). [Eredia’s Description of Malacca](./eredias-description-of-malacca.md). ** : 347
 - [Rivers, P.J](./pj-rivers.md). Negeri below and above the wind. MB 78(2)
 - Whither Berhala?: search for an idol. MB 84(1)
-- Modern nautical terms for ancient marine practices and [navigation](./navigation.md) of the Zheng He voyages. MB 85(1)
+- Modern nautical terms for ancient marine practices and navigation of the Zheng He voyages. MB 85(1)
 
 ### History
 
@@ -158,7 +158,7 @@ The founding of Southeast Asian historiography in the United Kingdom is traced b
 - [Farid, Syed Alatas](./farid-syed-alatas.md) (2021). [Āl al-'Aṭṭās and Ḥaḍramī Arab Migration to the Malay World](./āl-al-aṭṭās-and-ḥaḍramī-arab-migration-to-the-malay-world.md). *JMBRAS* 94: 51–73
 - [B.E. Colless](./be-colless.md) (1969). [Persian merchants and missionaries in medieval Malaya](./persian-merchants-and-missionaries-in-medieval-malaya.md). *JMBRAS* 42(2): 10–47
 - [Hsu Yun-ts'iao](./hsu-yun-tsiao.md) (1976). [Notes relating to Admiral Cheng Ho’s expeditions. Il](./notes-relating-to-admiral-cheng-hos-expeditions-il.md). *JMBRAS* 49: 134–140
-- [Anon](./anon-and-unidentifiable-initials.md). [Keane, A.H. Malayan antiquities – Buddhist and Hindu influences](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Keane, A.H. Malayan antiquities – Buddhist and Hindu influences. *Reprint* 15
 - [A. Lamb](./a-lamb.md) (1964). [A visit to Siraf: an ancient port in the Persian Gulf](./a-visit-to-siraf-an-ancient-port-in-the-persian-gulf.md). *JMBRAS* 37: 1–19
 - [A. Lamb](./a-lamb.md) (1977). [Tom Harrisson and Indian influences in early Southeast Asia](./tom-harrisson-and-indian-influences-in-early-southeast-asia.md). *JMBRAS* 50: 8–13
 - [A. Lamb](./a-lamb.md) (1977). [A note on two ritual depositories from Pimai, Thailand](./a-note-on-two-ritual-depositories-from-pimai-thailand.md). *JMBRAS* 50: 68–70

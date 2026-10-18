@@ -63,7 +63,7 @@ Across the three contributions, a consistent methodological concern emerges: the
 
 - [A.L. Butler](./al-butler.md) (1901). [On the occurrence of Mus surifer, G.S. Miller, in Perak](./on-the-occurrence-of-mus-surifer-gs-miller-in-perak.md). *JSBRAS* 36: 137
 - [F.N. Chasen](./fn-chasen.md) and [C.B. Kloss](./cb-kloss.md) (1928). [On some Carnivora, Rodentia and Insectivora principally from Eastern Borneo](./on-some-carnivora-rodentia-and-insectivora-principally-from-.md). *JMBRAS* 6: 38–49
-- [C.B. Kloss](./cb-kloss.md) (1911). [Rats and plague](./rats-and-plague.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 57: 157–166
+- [C.B. Kloss](./cb-kloss.md) (1911). [Rats and plague](./rats-and-plague.md). *JSBRAS* 57: 157–166
 
 ## References
 

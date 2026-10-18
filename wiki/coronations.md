@@ -76,7 +76,7 @@ The 1936 notice by Sheehan on the installation of Tengku Kursiah as Tengku Ampua
 - [I.W. Blelloch](./iw-blelloch.md) and [H.P. Bryson](./hp-bryson.md) (1936). [Record of the ceremonial followed at the death and funeral of Yang Di-Pertuan Besar, Tuanku Muhammad, G.C.M.G., K.C.V.O., ibni al-Marhum Yam Tuan Antah, and at the proclamation of his son Tunku Abdu’l Rahman as his successor](./record-of-the-ceremonial-followed-at-the-death-and-funeral-o.md). *JMBRAS* 14(3): 272–279
 - [J.J. Sheehan](./jj-sheehan.md) (1936). [The installation of Tengku Kursiah as Tengku Ampuan, Negri Sembilan](./the-installation-of-tengku-kursiah-as-tengku-ampuan-negri-se.md). *JMBRAS* 14(3): 243–246
 - [Mat Som](./mat-som.md) and [To' Muda Orang Kaya Besar](./to-muda-orang-kaya-besar.md) (1951). [The Pancha Persada. To’ Muda Orang Kaya Besar and Mat Som](./the-pancha-persada-to-muda-orang-kaya-besar-and-mat-som.md). *JMBRAS* 24(3): 147–149
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1947). [Keramat see Karamat Kingship and enthronement in Malaya](./keramat-see-karamat-kingship-and-enthronement-in-malaya.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 20: 129–139
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1947). [Keramat see Karamat Kingship and enthronement in Malaya](./keramat-see-karamat-kingship-and-enthronement-in-malaya.md). *JMBRAS* 20: 129–139
 
 ## References
 

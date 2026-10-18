@@ -87,9 +87,9 @@ See [Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-
 
 - [Gullick, J.M.](./john-michael-gullick.md) A short history of the Society. MB 68(2)
 - [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (1930). [Delegation to Java: presentation of Sir Stamford Raffles’ bust to the Royal Batavian Society of Arts and Sciences](./delegation-to-java-presentation-of-sir-stamford-raffles-bust.md). *JMBRAS* 8(2): 289–306
-- [Khor, N.](./neil-khor-jin-keong.md) MBRAS visit to Sg Batu archaeological site, Kuala Muda, [Kedah](./kedah.md). MB 85(1)
+- [Khor, N.](./neil-khor-jin-keong.md) MBRAS visit to Sg Batu archaeological site, Kuala Muda, Kedah. MB 85(1)
 - [N. Khor Jin Keong](./neil-khor-jin-keong.md) (2013). [MBRAS visit to Bandar Seri Begawan](./mbras-visit-to-bandar-seri-begawan.md). *JMBRAS* 86(2): 89–92
-- Sheppard, M. MBRAS Council meets in [Sabah](./sabah.md). MB 57(2)
+- Sheppard, M. MBRAS Council meets in Sabah. MB 57(2)
 - [Mubin Sheppard](./mubin-sheppard.md) (1991). [Welcome to our new patron {HH Idris Shah Raja Muda of Selangor](./welcome-to-our-new-patron-hh-idris-shah-raja-muda-of-selango.md). *JMBRAS* 64(2): 1–6
 - [P.H. Kratoska](./paul-h-kratoska.md) and [Mubin Sheppard](./mubin-sheppard.md) (2022). [Dato Haji Mubin Sheppard. With a note P. Kratoska](./dato-haji-mubin-sheppard-with-a-note-p-kratoska.md). *JMBRAS* 95: 95–103
 

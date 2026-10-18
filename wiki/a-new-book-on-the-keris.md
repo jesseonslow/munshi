@@ -25,7 +25,7 @@ publication_type: review
 
 # A new book on the keris
 
-[G.C. Woolley](./gc-woolley.md), writing from [Brunei](./brunei.md) in 1938, reviews [G.B. Gardner](./gb-gardner.md)'s 1936 monograph *[Keris and other Malay Weapons](./keris-and-other-[malay](./malay.md)-weapons.md)* (Progressive Publishing Co., [Singapore](./singapore.md)), offering a detailed critique grounded in first-hand Brunei and North [Borneo](./borneo.md) ethnographic observation. Woolley's central contribution is a series of corrections and regional terminological supplements drawn from a [Brunei](./brunei.md) informant, challenging Gardner's classifications, illustrations, and nomenclature while defending the [keris](./keris.md) as a distinct weapon type defined by its characteristic blade-to-guard widening.
+[G.C. Woolley](./gc-woolley.md), writing from [Brunei](./brunei.md) in 1938, reviews [G.B. Gardner](./gb-gardner.md)'s 1936 monograph *[Keris and other Malay Weapons](./keris-and-other-malay-weapons.md)* (Progressive Publishing Co., [Singapore](./singapore.md)), offering a detailed critique grounded in first-hand Brunei and North [Borneo](./borneo.md) ethnographic observation. Woolley's central contribution is a series of corrections and regional terminological supplements drawn from a [Brunei](./brunei.md) informant, challenging Gardner's classifications, illustrations, and nomenclature while defending the [keris](./keris.md) as a distinct weapon type defined by its characteristic blade-to-guard widening.
 
 ## Summary
 

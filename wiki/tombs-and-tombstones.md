@@ -105,7 +105,7 @@ The most recent contribution, Shariffuddin and Ibrahim's 1974 re-examination of 
 - [T.F. Carey](./tf-carey.md) (1933). [Two early Muslim tombs at Brunei](./two-early-muslim-tombs-at-brunei.md). *JMBRAS* 11(2): 183
 - [J.G. de Casparis](./jg-de-casparis.md) (1980). [Ahmat Majanu’s tombstone at Pengkalan Kempas and its Kawi inscription,](./ahmat-majanus-tombstone-at-pengkalan-kempas-and-its-kawi-ins.md). *JMBRAS* 53: 1–22
 - [D. Ch'ng](./d-chng.md) and [M.W. Mintz](./mw-mintz.md) (1987). [Some old Penang tombstones: a sequel](./some-old-penang-tombstones-a-sequel.md). *JMBRAS* 60: 75–80
-- Anon. [Hale, A. Sang Kalembai](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Hale, A. Sang Kalembai. *Reprint* 15
 - [G.G. Hough](./gg-hough.md) (1940). [A Pre-Islamic element in the Malay grave](./a-pre-islamic-element-in-the-malay-grave.md). *JMBRAS* 18(2): 46–48
 - [W. Linehan](./w-linehan.md) (1934). [Marhum Muda Pahang](./marhum-muda-pahang.md). *JMBRAS* 12(2): 171–172
 - [W. Linehan](./w-linehan.md) (1926). [Tomb-stones of Mahmud Shah I of Pahang](./tomb-stones-of-mahmud-shah-i-of-pahang.md). *JMBRAS* 4(2): 188–192
@@ -126,7 +126,7 @@ The most recent contribution, Shariffuddin and Ibrahim's 1974 re-examination of 
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1932). [Muslim tombstones in Raffles Museum](./muslim-tombstones-in-raffles-museum.md). *JMBRAS* 10: 6–8
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [Slab-graves and iron implements](./slab-graves-and-iron-implements.md). *JMBRAS* 19: 93–98
 - [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1922). [The grave-stone of Sultan Shah of Malacca](./the-grave-stone-of-sultan-shah-of-malacca.md). *JSBRAS* 86: 368–388
-- [Zakaria Ali](./zakaria-ali.md) (1995). [Note on a pair of batu aceh in Rembau](./note-on-a-pair-of-batu-aceh-in-rembau.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 68: 81–89
+- [Zakaria Ali](./zakaria-ali.md) (1995). [Note on a pair of batu aceh in Rembau](./note-on-a-pair-of-batu-aceh-in-rembau.md). *JMBRAS* 68: 81–89
 
 ## References
 

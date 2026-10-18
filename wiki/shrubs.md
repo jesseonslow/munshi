@@ -43,7 +43,7 @@ Ridley's note on *Lasianthus barbellatus*, by contrast, is a brief taxonomic ann
 ## MBRAS Sources
 
 - [I.H. Burkill](./ih-burkill.md) (1917). [Plethiandra sahebii, a new Melastomacea from Sarawak, described](./plethiandra-sahebii-a-new-melastomacea-from-sarawak-describe.md). *JSBRAS* 77: 265–269
-- [H.N. Ridley](./henry-nicholas-ridley.md) (1917). [Lasianthus barbellatus, a new species from Pulau Tiuman, Pahang](./lasianthus-barbellatus-a-new-species-from-pulau-tiuman-pahan.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 77: 187
+- [H.N. Ridley](./henry-nicholas-ridley.md) (1917). [Lasianthus barbellatus, a new species from Pulau Tiuman, Pahang](./lasianthus-barbellatus-a-new-species-from-pulau-tiuman-pahan.md). *JSBRAS* 77: 187
 
 ## References
 

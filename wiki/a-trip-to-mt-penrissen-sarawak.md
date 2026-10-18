@@ -51,7 +51,7 @@ Shelford's definitive historical takeaway is that the vertebrate poverty of Moun
 ## Context
 
 - Shelford was a naturalist operating within the Sarawak Government's colonial administrative framework; the expedition was facilitated by official correspondence (the Resident's "surat") and relied on indigenous labour negotiated through native chiefs (Orang Kaya, Pengara), reflecting the typical colonial pattern of scientific collection embedded in indirect rule (pp. 2–4).
-- The article draws on the taxonomic expertise of several external specialists—Mr. Ridley for phanerogams, Bishop Hose for [ferns](./ferns.md), and F. Brotherus for bryophytes—illustrating the collaborative, networked model of colonial [natural history](./natural-[history](./history.md).md) in which field collectors in Sarawak depended on metropolitan and regional authorities for formal identification (pp. 8, 25–26).
+- The article draws on the taxonomic expertise of several external specialists—Mr. Ridley for phanerogams, Bishop Hose for [ferns](./ferns.md), and F. Brotherus for bryophytes—illustrating the collaborative, networked model of colonial [natural history](./natural-history.md) in which field collectors in Sarawak depended on metropolitan and regional authorities for formal identification (pp. 8, 25–26).
 
 ## References
 <!-- Grounded occurrences and citations -->

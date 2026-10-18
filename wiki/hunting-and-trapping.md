@@ -54,7 +54,7 @@ Woolley's 1936 article on Murut hunting customs occupies a middle position betwe
 
 - [R.N. Bland](./rn-bland.md) (1905). [Hunting invocations](./hunting-invocations.md). *JSBRAS* 42: 19–22
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1955). [Jerat tempurong](./jerat-tempurong.md). *JMBRAS* 28: 172–173
-- [G.C. Woolley](./gc-woolley.md) (1936). [Some Murut hunting customs](./some-murut-hunting-customs.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 14(3): 307–313
+- [G.C. Woolley](./gc-woolley.md) (1936). [Some Murut hunting customs](./some-murut-hunting-customs.md). *JMBRAS* 14(3): 307–313
 
 ## References
 

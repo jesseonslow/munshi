@@ -63,7 +63,7 @@ The records indicate that the study of herbaceous plants in the region during th
 
 ## MBRAS Sources
 
-- Ridley, H.N. Petrosavia in [Perak](./perak.md). SB 24
+- Ridley, H.N. Petrosavia in Perak. SB 24
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1905). [The aroids of Borneo](./the-aroids-of-borneo.md). *JSBRAS* 44: 169–188
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1905). [The Gesneraceae of the Malay Peninsula](./the-gesneraceae-of-the-malay-peninsula.md). *JSBRAS* 44: 1–92
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1922). [New and rare Malayan plants](./new-or-rare-malayan-plants.md). *JSBRAS* 86: 202–311

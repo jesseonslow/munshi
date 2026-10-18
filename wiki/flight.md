@@ -37,7 +37,7 @@ The Society's literature on animal flight is represented by a single substantial
 
 ## MBRAS Sources
 
-- [E. Banks](./e-banks.md) (1930). [The relation of weight to wing area in the flight of animals](./the-relation-of-weight-to-wing-area-in-the-flight-of-animals.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 8(2): 334–360
+- [E. Banks](./e-banks.md) (1930). [The relation of weight to wing area in the flight of animals](./the-relation-of-weight-to-wing-area-in-the-flight-of-animals.md). *JMBRAS* 8(2): 334–360
 
 ## References
 

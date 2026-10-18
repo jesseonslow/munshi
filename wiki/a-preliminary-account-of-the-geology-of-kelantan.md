@@ -49,7 +49,7 @@ Savage's definitive contribution is the establishment of a coherent structural f
 ## Context
 
 - Savage was a geologist working within the colonial administrative apparatus of Kelantan in the 1920s; the article's structure (systematic treatment of rock series, economic-geological appendix on mining) reflects the standard format of colonial geological [surveys](./surveys.md) intended to inform resource exploitation and infrastructure planning (e.g., the railway trace is repeatedly used as a reference line for outcrop locations).
-- The article draws on earlier colonial-era publications (Graham 1908, Stanley Low 1921, [Swettenham](./swettenham.md), Waterstrad) and on Scrivenor's memoir on Ulu Pahang, positioning Kelantan's geology within the broader Peninsular framework established by the Geological Survey of the [Straits Settlements](./straits-settlements.md) and [Federated Malay States](./federated-[malay](./malay.md)-states.md).
+- The article draws on earlier colonial-era publications (Graham 1908, Stanley Low 1921, [Swettenham](./swettenham.md), Waterstrad) and on Scrivenor's memoir on Ulu Pahang, positioning Kelantan's geology within the broader Peninsular framework established by the Geological Survey of the [Straits Settlements](./straits-settlements.md) and [Federated Malay States](./federated-malay-states.md).
 
 ## References
 <!-- Grounded occurrences and citations -->

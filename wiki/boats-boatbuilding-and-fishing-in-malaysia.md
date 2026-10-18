@@ -30,31 +30,31 @@ This unique volume comes with numerous photographs and diagrams showing the vari
 
 ## Contents
 
-- Abbot, W.L. (1907) **[Bark Canoes among the Jakuns and Dyaks](./bark-canoes-among-the-jakuns-and-dyaks.md)** JSBRAS 49:109-110
-- Dalton, H. Goring (1926) **[Some Malay Boats and Their Uses](./some-malay-boats-and-their-uses.md)** JMBRAS 4(2): 1192-197
-- Gibson-Hill, C.A. (1941) **A Note on rhe [Christmas Island](./christmas-island.md) Canoe (Kolek)** JMBRAS 19(1): 125-130
-- [Ishak bin Ahmad](./ishak-bin-ahmad.md) (1941) **Malay Fishermen's Supersitions** JMBRAS 19(1): 131-136
-- Gibson-Hill, C.A. (1949) **[Cargo Boats of the East Coast of Malaya](./cargo-boats-of-the-east-coast-of-malaya.md)** JMBRAS 22(3): 106-125
-- Gibson-Hill, C.A. (1950a) **[The Indonesian Trading Boats reaching Singapore](./the-indonesian-trading-boats-reaching-singapore.md)** JMBRAS 23(1): 108-138
-- Gibson-Hill, C.A. (1950b) **[The Racing Jong](./the-racing-jong.md)** JMBRAS 23(10): 144-148
-- [Gopinath, K](./k-gopinath.md). (1950) **[The Malayan Purse Seine (Pukat Jerut) Fishery](./the-malayan-purse-seine-pukat-jerut-fishery.md)** JMBRAS 23(3): 75-96
-- Gibson-Hill, Dr. C.A. (1950c) **[The Fishing Boats Operated from Singapore Island](./the-fishing-boats-operated-from-singapore-island.md)** JMBRAS 23(3): 148-170
-- Gibson-Hill, C.A. (1951) **[A Note on the Small Boats of the Rhio and Lingga Archipelago](./a-note-on-the-small-boats-of-the-rhio-and-lingga-archipelago.md)** JMBRAS 24(1):121-132
-- Gibson-Hill, C.A. (1952a) **[Tongkang and Lighter Matters](./tongkang-and-lighter-matters.md)** JMBRAS 25(1) 84-110
-- Gibson-Hill, C.A. (1952b) **Further Notes on the Old Boat Foubd at Pontian in Southern [Pahang](./pahang.md)** JMBRAS 25(1): 111-133
-- Gibson-Hill, C.A. (1952c) **The [Orang Laut](./orang-laut.md) if Singapore River and the Sampan Panjang** JMBRAS 25(1): 161-174
-- Gibson-Hill, C.A. (1952d) **[A Possible Origin of the Jong Stories](./a-possible-origin-of-the-jong-stories.md)** JMBRAS 25(1): 177-178
-- Gibson-Hill, C.A. (1953) **[The Origin of the Trengganu Perahu Pinas](./the-origin-of-the-trengganu-perahu-pinas.md)** JMBRAS 26(1):206-210
-- [Fitch, F.H](./fh-fitch.md). (1953) **Dusun boats an the Segana Riverm North [Borneo](./borneo.md)** JMBRAS 26(1): 211-212
-- [Burdon, T.W](./tw-burdon.md). (1954) **The Fishing Methods of Singapore** JMBRAS 27(2): 5-76
-- [Parry, M.L](./ml-parry.md). (1954) **The Fishing Methods of Trengganu and [Kelantan](./kelantan.md)** JMBRAS 27(2): 78-144
+- Abbot, W.L. (1907) **Bark Canoes among the Jakuns and Dyaks** JSBRAS 49:109-110
+- Dalton, H. Goring (1926) **Some Malay Boats and Their Uses** JMBRAS 4(2): 1192-197
+- Gibson-Hill, C.A. (1941) **A Note on rhe Christmas Island Canoe (Kolek)** JMBRAS 19(1): 125-130
+- Ishak bin Ahmad (1941) **Malay Fishermen's Supersitions** JMBRAS 19(1): 131-136
+- Gibson-Hill, C.A. (1949) **Cargo Boats of the East Coast of Malaya** JMBRAS 22(3): 106-125
+- Gibson-Hill, C.A. (1950a) **The Indonesian Trading Boats reaching Singapore** JMBRAS 23(1): 108-138
+- Gibson-Hill, C.A. (1950b) **The Racing Jong** JMBRAS 23(10): 144-148
+- Gopinath, K. (1950) **The Malayan Purse Seine (Pukat Jerut) Fishery** JMBRAS 23(3): 75-96
+- Gibson-Hill, Dr. C.A. (1950c) **The Fishing Boats Operated from Singapore Island** JMBRAS 23(3): 148-170
+- Gibson-Hill, C.A. (1951) **A Note on the Small Boats of the Rhio and Lingga Archipelago** JMBRAS 24(1):121-132
+- Gibson-Hill, C.A. (1952a) **Tongkang and Lighter Matters** JMBRAS 25(1) 84-110
+- Gibson-Hill, C.A. (1952b) **Further Notes on the Old Boat Foubd at Pontian in Southern Pahang** JMBRAS 25(1): 111-133
+- Gibson-Hill, C.A. (1952c) **The Orang Laut if Singapore River and the Sampan Panjang** JMBRAS 25(1): 161-174
+- Gibson-Hill, C.A. (1952d) **A Possible Origin of the Jong Stories** JMBRAS 25(1): 177-178
+- Gibson-Hill, C.A. (1953) **The Origin of the Trengganu Perahu Pinas** JMBRAS 26(1):206-210
+- Fitch, F.H. (1953) **Dusun boats an the Segana Riverm North Borneo** JMBRAS 26(1): 211-212
+- Burdon, T.W. (1954) **The Fishing Methods of Singapore** JMBRAS 27(2): 5-76
+- Parry, M.L. (1954) **The Fishing Methods of Trengganu and Kelantan** JMBRAS 27(2): 78-144
 - Gibson-Hill, C.A. (1954) **The Boats of Local Origin Employed in the Malayan Fishing Industry** JMBRAS 27(2): 145-174
-- [Alfred, E.R](./er-alfred.md). (1986) **[The Pulau Brani Jong](./the-pulau-brani-jong.md)** JMBRAS 59(2): 133-138
-- Aldred, E.R. (1987) **[Boats of Singapore](./boats-of-singapore.md)** [JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) 60(2): 99-114
-- Longuet, Rohani **Update on Boats and Boat Building in Estuary of the [Trengganu](./terengganu.md) River, 1972-2005**
+- Alfred, E.R. (1986) **The Pulau Brani Jong** JMBRAS 59(2): 133-138
+- Aldred, E.R. (1987) **Boats of Singapore** JMBRAS 60(2): 99-114
+- Longuet, Rohani **Update on Boats and Boat Building in Estuary of the Trengganu River, 1972-2005**
 - Photographs from Gibson-Hill (1949 and 1952)
-- Appendix I: Glossary of Malay, Kadazan &amp; [Chinese](./chinese.md) Words
-- Appendix II: Malay Names of Salt-water [Fish](./fish.md)
+- Appendix I: Glossary of Malay, Kadazan &amp; Chinese Words
+- Appendix II: Malay Names of Salt-water Fish
 - References
 - [Index](./index.md)
 

@@ -25,7 +25,7 @@ publication_type: journal_article
 
 # A visit to some islands off the east coast of Johore and Pahang
 
-H. Goring Dalton's 1928 travelogue recounts an eleven-day voyage in May 1918 to a chain of [islands](./islands.md) off the east coasts of [Johore](./johor.md) and [Pahang](./pahang.md), undertaken for the purpose of collecting shells, coral, and [butterflies](./butterflies.md). The article serves as both a personal narrative of maritime exploration and a [natural history](./natural-[history](./history.md).md) survey of [islands](./islands.md) that remained largely unknown to mainland residents due to the violence of the north-east monsoon.
+H. Goring Dalton's 1928 travelogue recounts an eleven-day voyage in May 1918 to a chain of [islands](./islands.md) off the east coasts of [Johore](./johor.md) and [Pahang](./pahang.md), undertaken for the purpose of collecting shells, coral, and [butterflies](./butterflies.md). The article serves as both a personal narrative of maritime exploration and a [natural history](./natural-history.md) survey of [islands](./islands.md) that remained largely unknown to mainland residents due to the violence of the north-east monsoon.
 
 ## Summary
 

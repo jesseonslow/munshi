@@ -88,9 +88,9 @@ By the 1980s, the focus had shifted decisively towards conservation and landscap
 - Oliver, Prof. S. Ipoh tree juice. SB 8
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1901). [Garu and Chandan](./garu-and-chandan.md). *JSBRAS* 35: 73–82
 - Oliver, Prof. S. On the flowering of the Barringtonia racemosa. SB 41
-- Anon. [Scortecchini, B. (‘B.S.’) The Lagundi (lenggundi) Vitex trifoliate](./mbras-reprint-15.md). *Reprint* 15
-- [L. Wray](./l-wray.md) (1883). [Gutta-producing trees](./gutta-producing-trees.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 12: 207–221
-- [Anon](./anon-and-unidentifiable-initials.md). [Wray, L. The ipoh tree](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Scortecchini, B. (‘B.S.’) The Lagundi (lenggundi) Vitex trifoliate. *Reprint* 15
+- [L. Wray](./l-wray.md) (1883). [Gutta-producing trees](./gutta-producing-trees.md). *JSBRAS* 12: 207–221
+- [Anon](./anon-and-unidentifiable-initials.md). Wray, L. The ipoh tree. *Reprint* 15
 
 ## References
 

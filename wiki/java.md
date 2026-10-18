@@ -93,10 +93,10 @@ The publication history of early nineteenth-century colonial literature on Java 
 - Hose, G.F. Ruins of Boro Bodur. SB 6
 - [R. Jordaan](./r-jordaan.md) and [P.B.R. Carey](./pbr-carey.md) (2017). [Thomas Stamford Raffles’ Masonic career in Java: a new perspective on the British interregnum (1811–1816](./thomas-stamford-raffles-masonic-career-in-java-a-new-perspec.md). *JMBRAS* 90(2): 1–34
 - [P.B.R. Carey](./pbr-carey.md) and [R. Jordaan](./r-jordaan.md) (2018). [The masonic system of time-reckoning in Java and the evelation of Thomas Stamford Raffles as sovereign prince of the Rose Croix](./the-masonic-system-of-time-reckoning-in-java-and-the-evelati.md). *JMBRAS* 91: 89–91
-- [Anon](./anon-and-unidentifiable-initials.md). [Keane, A.H. Malayan antiquities – Bronzes in Java](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Keane, A.H. Malayan antiquities – Bronzes in Java. *Reprint* 15
 - [R.A. Kerkhoven](./ra-kerkhoven.md) (1883). [A tiger hunt in Java](./a-tiger-hunt-in-java.md). *JSBRAS* 12: 269–281
 - [A.M. Skinner](./allan-maclean-skinner.md) (1883). [The Java system](./the-java-system.md). *JSBRAS* 11: 155–166
-- [Wright, H.R.C](./hrc-wright.md). Raffles and the [Mackenzie Land Tenure Commission](./mackenzie-land-tenure-commission.md). MB 28(1)
+- [Wright, H.R.C](./hrc-wright.md). Raffles and the Mackenzie Land Tenure Commission. MB 28(1)
 
 ## References
 

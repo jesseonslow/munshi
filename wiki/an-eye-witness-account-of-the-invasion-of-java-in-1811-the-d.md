@@ -30,7 +30,7 @@ source_path: ../sources/bibliography.md
 
 # An eye-witness account of the invasion of Java in 1811 — the diary of Lt. W.G.A. Fielding
 
-Edited by [C. Skinner](./cyril-skinner.md) and published in 1971, this document presents the diary of Lieutenant [W.G.A. Fielding](./wga-fielding.md), offering a granular, ground-level view of the British [East India Company](./east-[india](./india.md)-company.md)'s 1811 invasion of [Java](./java.md). The text chronicles the expedition's journey from Bengal to the decisive Battle of Meester Cornelis, emphasizing the logistical complexities and tactical realities faced by the invading forces.
+Edited by [C. Skinner](./cyril-skinner.md) and published in 1971, this document presents the diary of Lieutenant [W.G.A. Fielding](./wga-fielding.md), offering a granular, ground-level view of the British [East India Company](./east-india-company.md)'s 1811 invasion of [Java](./java.md). The text chronicles the expedition's journey from Bengal to the decisive Battle of Meester Cornelis, emphasizing the logistical complexities and tactical realities faced by the invading forces.
 
 ## Summary
 

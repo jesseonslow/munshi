@@ -91,7 +91,7 @@ A notable tension runs through the literature between the colonial scientific pr
 - [Hanitsch R](./hanitsch-r.md) (1900). [An expedition to Mount Kina Balu, British North Borneo](./an-expedition-to-mount-kina-balu-british-north-borneo.md). *JSBRAS* 34: 49–88
 - [D.F.A. Hervey](./dudley-francis-amelius-hervey.md) (1879). [Atrip to Gunong Blumut](./atrip-to-gunong-blumut.md). *JSBRAS* 3: 85–115
 - Kelsall, H.J. Trip to Bukit Hitam. SB 23
-- [Leech, H.W.C](./hwc-leech.md). Ascent of Bujang [Malacca](./melaka.md). SB 2
+- [Leech, H.W.C](./hwc-leech.md). Ascent of Bujang Malacca. SB 2
 - [W. Linehan](./w-linehan.md) (1951). [Ancient tin ingots in the Perak Museum](./ancient-tin-ingots-in-the-perak-museum.md). *JMBRAS* 24(3): 69–72
 - [R.M. Little](./rm-little.md) (1887). [Report on a journey from Tuaran to Kiau and ascent of Kinabalu Mountain](./report-on-a-journey-from-tuaran-to-kiau-and-ascent-of-kinaba.md). *JSBRAS* 19: 1–25
 - [Marshall, H.B](./hb-marshall.md). Position of Gunong Say. SB 78
@@ -110,7 +110,7 @@ A notable tension runs through the literature between the colonial scientific pr
 - [J.E. Tenison Woods](./je-tenison-woods.md) (2020). [Physical geography of the Malayan Peninsula (1884](./physical-geography-of-the-malayan-peninsula-1884.md). *JMBRAS* 93: 137–142
 - [J. Waterstradt](./j-waterstradt.md) (1902). [Kelantan and my trip to Gunong Tahan](./kelantan-and-my-trip-to-gunong-tahan.md). *JSBRAS* 37: 1–27
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1940). [Alexander the Great and the Mount Meru and Chula legends](./alexander-the-great-and-the-mount-meru-and-chula-legends.md). *JMBRAS* 18(2): 153
-- [L. Wray](./l-wray.md) (1890). [Journal of a collecting expedition to the mountain of Batang Padang, Perak](./journal-of-a-collecting-expedition-to-the-mountain-of-batang.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 21: 123–165
+- [L. Wray](./l-wray.md) (1890). [Journal of a collecting expedition to the mountain of Batang Padang, Perak](./journal-of-a-collecting-expedition-to-the-mountain-of-batang.md). *JSBRAS* 21: 123–165
 
 ## References
 

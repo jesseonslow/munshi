@@ -41,14 +41,14 @@ This modest volume represents the [MBRAS](./malaysian-branch-of-the-royal-asiati
 - Foreword
 - **Selesilah (Book of the Descent of the Rajas of Brunei)** by Hugh Low. *JSBRAS* **5**(June 1880)
 - **The Genealogy of the Royal Family of Brunei** by W.H. Treacher. *JSBRAS* **15**(June 1885)
-- **[A Brunei Code](./a-brunei-code.md)** by [R.O. Winstedt](./richard-olaf-winstedt.md). *JMBRAS* **1**(1923)
-- **[A Sketch of the History of Brunei](./a-sketch-of-the-history-of-brunei.md)** by H.R. Hughes-Hallett. *JMBRAS* **18**(2) August 1940
+- **A Brunei Code** by R.O. Winstedt. *JMBRAS* **1**(1923)
+- **A Sketch of the History of Brunei** by H.R. Hughes-Hallett. *JMBRAS* **18**(2) August 1940
 - **Silsilah Raja-Raja Brunei** by P.L. Amin Sweeney. *JMBRAS* **41**(2) December 1968
-- **Observations on the Brunei Political System, 1883-1885** by [Dr. Peter Leys](./peter-leys.md), edited by [R.M. Pringle](./rm-pringle.md). *JMBRAS* **41**(2) December 1968
-- **The Ending of Brunei Rule in [Sabah](./sabah.md) 1878-1902** by [I.D. Black](./id-black.md). *JMBRAS* **41**(2) December 1968
-- **‘Batu Tarsilah’ Genealogical Tablet of the Sultan of Brunei** by P.M. Shariffuddin and [Abd. Latif Hj. Ibrahim](./abdul-latif-bin-haji-ibrahim.md). *JMBRAS* **47**(1) July 1974
+- **Observations on the Brunei Political System, 1883-1885** by Dr. Peter Leys, edited by R.M. Pringle. *JMBRAS* **41**(2) December 1968
+- **The Ending of Brunei Rule in Sabah 1878-1902** by I.D. Black. *JMBRAS* **41**(2) December 1968
+- **‘Batu Tarsilah’ Genealogical Tablet of the Sultan of Brunei** by P.M. Shariffuddin and Abd. Latif Hj. Ibrahim. *JMBRAS* **47**(1) July 1974
 - **Batu Tarsilah, A Short Comment** by Amin Sweeney. *JMBRAS* **47**(2) December 1974
-- **Tomb of "The King of Brunei" in Nanking** by [Tun Mohamed Suffian Hashim](./mohamed-suffian-hashim.md). *JMBRAS* **56**(2) December 1983
+- **Tomb of "The King of Brunei" in Nanking** by Tun Mohamed Suffian Hashim. *JMBRAS* **56**(2) December 1983
 - **Visit of the ‘King of Brunei’ to the Emperor Yung Lo of China: Contemporary and Ancient Accounts from Peoples Daily, Beijing**, 25 December 1983 *JMBRAS* **57**(1) June 1984
 
 ## Summary

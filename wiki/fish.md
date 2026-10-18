@@ -67,7 +67,7 @@ The short museum records by Smedley, such as his 1926 note on a large specimen o
 - [N. Smedley](./n-smedley.md) (1926). [On a large specimen of the beaked ray Rhinobatis thouini (Lacep.). Records of the Raffles Museum, No. 24](./on-a-large-specimen-of-the-beaked-ray-rhinobatis-thouini-lac.md). *JMBRAS* 4(2): 261–262
 - [Smedley, N](./n-smedley.md). Chiloscyllium indicum (Gmel.). MB 4(1) and 5(2)
 - [N. Smedley](./n-smedley.md) (1928). [Some reptiles and amphibia from the Anamba Islands. Records of the Raffles Museum, No. 35](./some-reptiles-and-amphibia-from-the-anamba-islands-records-o.md). *JMBRAS* 6(3): 76–77
-- [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1952). [Malay names of freshwater fishes](./malay-names-of-freshwater-fishes.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 25: 62–67
+- [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1952). [Malay names of freshwater fishes](./malay-names-of-freshwater-fishes.md). *JMBRAS* 25: 62–67
 
 ## References
 

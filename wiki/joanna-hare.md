@@ -46,7 +46,7 @@ The documentation of Joanna Hare is confined to a single primary source—the 18
 
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1952). [Documents relating to John Clunies Ross, Alexander Hare, and the establishment of the colony on the Cocos-Keeling Islands](./documents-relating-to-john-clunies-ross-alexander-hare-and-t.md). *JMBRAS* 25(4/5): 1–306
 - [Anon](./anon-and-unidentifiable-initials.md) (2011). [The Colourful Early History of the Cocos-Keeling Islands](./the-colourful-early-history-of-the-cocos-keeling-islands.md). ** : 306
-- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1954). [Raffles, Alexander Hare & Johanna van Hare](./raffles-alexander-hare-johanna-van-hare.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 27: 224–233
+- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1954). [Raffles, Alexander Hare & Johanna van Hare](./raffles-alexander-hare-johanna-van-hare.md). *JMBRAS* 27: 224–233
 
 ## References
 

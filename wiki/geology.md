@@ -104,10 +104,10 @@ A notable historiographical contribution was Scrivenor's 1927 Sarawak paper, whi
 - [J.B. Scrivenor](./jb-scrivenor.md) (1927). [Notes on the geology of Sarawak](./notes-on-the-geology-of-sarawak.md). *JMBRAS* 5(2): 288–294
 - [J.B. Scrivenor](./jb-scrivenor.md) (1927). [The geology of Malacca, with a geological map and special reference to laterite](./the-geology-of-malacca-with-a-geological-map-and-special-ref.md). *JMBRAS* 5(2): 278–287
 - [F.H. Fitch](./fh-fitch.md) and [J.B. Scrivenor](./jb-scrivenor.md) (1949). [Geological and geographical evidence of changes in sea-level during ancient Malayan history and late prehistory. J.B. Scrivenor. {With an appendix F.H. Fitch](./geological-and-geographical-evidence-of-changes-in-sea-level.md). *JMBRAS* 22: 107–122
-- Tension Woods, J.E. [Physical geography](./physical-geography.md) of the Malay Peninsula. MB 93(1)
-- Tension Woods, J.E. The Geology of [Malaysia](./malaysia.md), Southern [China](./china.md). MB 97(2)
+- Tension Woods, J.E. Physical geography of the Malay Peninsula. MB 93(1)
+- Tension Woods, J.E. The Geology of Malaysia, Southern China. MB 97(2)
 - [E.S. Willbourn](./es-willbourn.md) (1922). [A general account of the geology of the Malay Peninsula and the surrounding countries, including Burma, the Shan States, Yunnan, Indo-China, Siam, Sumatra, Java, Borneo and other islands of the Dutch East Indies](./a-general-account-of-the-geology-of-the-malay-peninsula-and-.md). *JSBRAS* 86: 237–256
-- [E.S. Willbourn](./es-willbourn.md) (1926). [The geology and mining industries of Johore](./the-geology-and-mining-industries-of-johore.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 4(3): 288–332
+- [E.S. Willbourn](./es-willbourn.md) (1926). [The geology and mining industries of Johore](./the-geology-and-mining-industries-of-johore.md). *JMBRAS* 4(3): 288–332
 - [Willbourn, E.S](./es-willbourn.md). Geology and mining of Johor. MB 6(4)
 
 ## References

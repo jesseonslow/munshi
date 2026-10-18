@@ -104,7 +104,7 @@ More recent scholarship has extended the narrative to the pre-colonial period an
 - [William Bloomfield Douglas](./william-bloomfield-douglas.md) (1879). [“Sungai Tata” route](./geographical-notes.md). *JSBRAS* 3: 133–135
 - [W.T. Hornaday](./wt-hornaday.md) (1879). [Account of a naturalist’s visit to the territory of Selangor](./account-of-a-naturalists-visit-to-the-territory-of-selangor.md). *JSBRAS* 3: 124–131
 - [Kelsall, H.J](./hj-kelsall.md). Trip to Bukit Hitam. SB 23
-- [H.D. Noone](./hd-noone.md) (1939). [The Penarikan and Bernam land-routes](./the-penarikan-and-bernam-land-routes.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 17: 144–145
+- [H.D. Noone](./hd-noone.md) (1939). [The Penarikan and Bernam land-routes](./the-penarikan-and-bernam-land-routes.md). *JMBRAS* 17: 144–145
 - [George L. Peet](./george-l-peet.md) (2017). [A Journal in the Federal Capital](./a-journal-in-the-federal-capital.md). ** : 180
 
 ### History

@@ -27,8 +27,8 @@ The Society's [literature](./literature.md) on spirits spans the transition from
 - [Hashim N.M](./hashim-nm.md) and [G.T. MacBryan](./gt-macbryan.md) (1924). [Malayan spiritual sidelights](./malayan-spiritual-sidelights.md). *JMBRAS* 2: 84
 - [Maxwell, W.E](./sir-william-edward-maxwell.md). Abdullah Munshi’s beliefs in Spirits etc. NQ 15
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1925). [A Kelantan invocation to the Earth Spirit](./a-kelantan-invocation-to-the-earth-spirit.md). *JMBRAS* 3: 83
-- [Winstedt, R.O](./richard-olaf-winstedt.md). A [Perak](./perak.md) innovation to the langsuyar. MB 3(1)
-- [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1922). [The akuan or spirit-friends](./the-akuan-or-spirit-friends.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 86: 378–384
+- [Winstedt, R.O](./richard-olaf-winstedt.md). A Perak innovation to the langsuyar. MB 3(1)
+- [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1922). [The akuan or spirit-friends](./the-akuan-or-spirit-friends.md). *JSBRAS* 86: 378–384
 
 ## References
 

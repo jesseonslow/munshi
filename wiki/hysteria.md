@@ -42,7 +42,7 @@ The documentation of *latah*, *amok*, and their comparative analogues in the ear
 ## MBRAS Sources
 
 - [C.B. Kloss](./cb-kloss.md) (1923). [Arctic amok](./arctic-amok.md). *JMBRAS* 1: 254
-- [J. O'May](./j-omay.md) (1923). [Arctic latah](./arctic-latah.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 1(2): 381–383
+- [J. O'May](./j-omay.md) (1923). [Arctic latah](./arctic-latah.md). *JMBRAS* 1(2): 381–383
 
 ## References
 

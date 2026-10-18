@@ -78,7 +78,7 @@ The methodological range of the Society's literature on this subject is correspo
 - [G.M. Rahman](./gm-rahman.md) (2024). [Bengali Migration to the Malay Peninsula](./bengali-migration-to-the-malay-peninsula.md). *JMBRAS* 97(2): 87–109
 - [Sivachandralingam Sundara Raja](./sivachandralingam-sundara-raja.md) (2021). [Thamboosamy Pillai and the Colonial Elite of British Malaya](./thamboosamy-pillai-and-the-colonial-elite-of-british-malaya.md). *JMBRAS* 94: 101–117
 - [Wales, D.C](./dc-wales.md). and H.G.Q. Archaeological work on Indian sites in Malaya. MB 18(1) and 20(1)
-- [R.J. Wilkinson](./richard-james-wilkinson.md) (1935). [Early Indian influence in Malaysia](./early-indian-influence-in-malaysia.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 13(2): 1–16
+- [R.J. Wilkinson](./richard-james-wilkinson.md) (1935). [Early Indian influence in Malaysia](./early-indian-influence-in-malaysia.md). *JMBRAS* 13(2): 1–16
 
 ## References
 

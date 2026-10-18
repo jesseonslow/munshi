@@ -42,8 +42,8 @@ Together, these two works establish that the Alexander legend in the Malay world
 
 ## MBRAS Sources
 
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1938). [The date, authorship, contents and some new Mss. of the Malay romance of Alexander the Great](./the-date-authorship-contents-and-some-new-mss-of-the-malay-r.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 16(2): 1–23
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1940). [Alexander the Great and the Mount Meru and Chula legends](./alexander-the-great-and-the-mount-meru-and-chula-legends.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 18(2): 153
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1938). [The date, authorship, contents and some new Mss. of the Malay romance of Alexander the Great](./the-date-authorship-contents-and-some-new-mss-of-the-malay-r.md). *JMBRAS* 16(2): 1–23
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1940). [Alexander the Great and the Mount Meru and Chula legends](./alexander-the-great-and-the-mount-meru-and-chula-legends.md). *JMBRAS* 18(2): 153
 
 ## References
 

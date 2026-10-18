@@ -78,8 +78,8 @@ The historiographical record of Abdullah in the Society's journal spans from Gib
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1955). [The date of Munshi Abdullah’s first visit to Singapore](./the-date-of-munshi-abdullahs-first-visit-to-singapore.md). *JMBRAS* 28: 191–195
 - [Abdullah bin Abdul Kadir](./munshi-abdullah.md) and [A.H. Hill](./anthony-haydock-hill.md) (1950). [Munshi Abdullah’s account of the Malacca Fort. A.H. Hill](./munshi-abdullahs-account-of-the-malacca-fort-ah-hill.md). *JMBRAS* 23: 84–99
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. A’s beliefs in spirits etc](./mbras-reprint-15.md). *Reprint* 15
-- Milner, C.A. LMS [archives](./archives.md) as a biographical source on A. MB 53(1)
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. A’s beliefs in spirits etc. *Reprint* 15
+- Milner, C.A. LMS archives as a biographical source on A. MB 53(1)
 - [I. Proudfoot](./i-proudfoot.md) (2007). [Abdullah vs Siami: early Malay verdicts on British justice](./abdullah-vs-siami-early-malay-verdicts-on-british-justice.md). *JMBRAS* 80: 1–16
 - [Raimy Ché-Ross](./raimy-ché-ross.md) (2002). [Malay manuscripts in New Zealand: the ‘lost’ manuscript of the Hikayat Abdullah and other Malay manuscripts of the Thomson collection](./malay-manuscripts-in-new-zealand-the-lost-manuscript-of-the-.md). *JMBRAS* 75(2): 1–50
 - [Raimy Ché-Ross](./raimy-ché-ross.md) (2005). [The last will and testament of Munshi Abdullah bin Abdul Kadir (1797–1854](./the-last-will-and-testament-of-munshi-abdullah-bin-abdul-kad.md). *JMBRAS* 78(2): 83–111
@@ -91,7 +91,7 @@ The historiographical record of Abdullah in the Society's journal spans from Gib
 - [H.F. O'B. Traill](./hf-ob-traill.md) (1981). [Aspects of Abdullah “Munshi”](./aspects-of-abdullah-munshi.md). *JMBRAS* 54(3): 35–56
 - [H.F. O'B. Traill](./hf-ob-traill.md) (1979). [An Indian protagonist of the Malay language: Abdullah “Munshi”, his race and his mother-tongue](./an-indian-protagonist-of-the-malay-language-abdullah-munshi-.md). *JMBRAS* 52(2): 67–83
 - [H.F. O'B. Traill](./hf-ob-traill.md) (1982). [The lost manuscript of the Hikayat Abdullah “Munshi”](./the-lost-manuscript-of-the-hikayat-abdullah-munshi.md). *JMBRAS* 55(2): 126–134
-- [A. Talib Yusof](./a-talib-yusof.md) (1990). [Munshi Abdullah’s Arab teachers](./munshi-abdullahs-arab-teachers.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 63(2): 27–34
+- [A. Talib Yusof](./a-talib-yusof.md) (1990). [Munshi Abdullah’s Arab teachers](./munshi-abdullahs-arab-teachers.md). *JMBRAS* 63(2): 27–34
 
 ### Works
 

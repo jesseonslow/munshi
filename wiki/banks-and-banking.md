@@ -38,7 +38,7 @@ The principal source for this subject is [Tan Ee-Leong](./tan-ee-leong.md)'s 195
 
 ## MBRAS Sources
 
-- [Tan Ee-Leong](./tan-ee-leong.md) (1953). [The Chinese banks incorporated in Singapore and the Federation of Malaya](./the-chinese-banks-incorporated-in-singapore-and-the-federati.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 26: 113–139
+- [Tan Ee-Leong](./tan-ee-leong.md) (1953). [The Chinese banks incorporated in Singapore and the Federation of Malaya](./the-chinese-banks-incorporated-in-singapore-and-the-federati.md). *JMBRAS* 26: 113–139
 
 ## References
 

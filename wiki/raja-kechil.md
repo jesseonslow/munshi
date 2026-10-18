@@ -36,7 +36,7 @@ The historiography of Raja Kechil rests on a fortunate convergence of sources: t
 
 ## MBRAS Sources
 
-- [L.Y. Andaya](./leonard-andaya.md) (1972). [Raja Kechil and the Minangkabau conquest of Johor in 1718](./raja-kechil-and-the-minangkabau-conquest-of-johor-in-1718.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 45(2): 51–75
+- [L.Y. Andaya](./leonard-andaya.md) (1972). [Raja Kechil and the Minangkabau conquest of Johor in 1718](./raja-kechil-and-the-minangkabau-conquest-of-johor-in-1718.md). *JMBRAS* 45(2): 51–75
 
 ## References
 

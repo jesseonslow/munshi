@@ -86,10 +86,10 @@ Key debates in the literature include the question of whether the Malay house co
 - [Rudin Salinger](./rudin-salinger.md) (1997). [The making of traditional clay roof tiles or genting](./the-making-of-traditional-clay-roof-tiles-or-genting.md). *JMBRAS* 70: 101–110
 - [Mubin Sheppard](./mubin-sheppard.md) (1969). [Traditional Malay house forms in Trengganu and Kelantan](./traditional-malay-house-forms-in-trengganu-and-kelantan.md). *JMBRAS* 42(2): 1–9
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
-- Syed [Iskander](./iskander.md) Ariffin. [Magic](./magic.md) measurements explained. MB 73(1)
-- Waterson, R. [Anthropology](./anthropology.md) of architecture in Malaya. MB 65(2)
+- Syed [Iskander](./iskander.md) Ariffin. Magic measurements explained. MB 73(1)
+- Waterson, R. Anthropology of architecture in Malaya. MB 65(2)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1929). [The Malay house](./the-malay-house.md). *JMBRAS* 7(3): 459
-- [Zuraini Md Ali](./zuraini-md-ali.md) (2010). [Tan Sri Dato’ Dr Mubin Sheppard: pioneer in the conservation of historical buildings in Malaysia, 1959-1994](./tan-sri-dato-dr-mubin-sheppard-pioneer-in-the-conservation-o.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 83(2): 47–91
+- [Zuraini Md Ali](./zuraini-md-ali.md) (2010). [Tan Sri Dato’ Dr Mubin Sheppard: pioneer in the conservation of historical buildings in Malaysia, 1959-1994](./tan-sri-dato-dr-mubin-sheppard-pioneer-in-the-conservation-o.md). *JMBRAS* 83(2): 47–91
 
 ## References
 

@@ -51,7 +51,7 @@ Waterstradt's definitive historical takeaway is that the Kelantan side—specifi
 
 ## Context
 
-- This is a contemporary colonial-era travel and [natural history](./natural-[history](./history.md).md) account written by a [European](./european.md) naturalist operating in Siamese-administered Kelantan; the narrative reflects the administrative and social structures of the period, including the role of the Siamese Commissioner, the Rajah's court, and the [labour](./labour.md) systems (coolies, Sakai guides) that enabled such expeditions.
+- This is a contemporary colonial-era travel and [natural history](./natural-history.md) account written by a [European](./european.md) naturalist operating in Siamese-administered Kelantan; the narrative reflects the administrative and social structures of the period, including the role of the Siamese Commissioner, the Rajah's court, and the [labour](./labour.md) systems (coolies, Sakai guides) that enabled such expeditions.
 - The article contributes to the early biogeographical [literature](./literature.md) on the Titiwangsa range and provides one of the first detailed physical descriptions of Gunong Tahan's structure and hydrology from the Kelantan side.
 
 ## References

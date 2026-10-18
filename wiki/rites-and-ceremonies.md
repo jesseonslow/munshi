@@ -115,10 +115,10 @@ The archival record thus traces a trajectory from the colonial administrator's c
 - [T.D. Hughes](./td-hughes.md) (1938). [An account of a berhantu ceremony called “perakong” by the Orang Belait of Brunei](./an-account-of-a-berhantu-ceremony-called-perakong-by-the-ora.md). *JMBRAS* 16: 102–108
 - [F.F. Laidlaw](./ff-laidlaw.md) (1923). [Notes on the invocation of Akuan](./notes-on-the-invocation-of-akuan.md). *JMBRAS* 1(2): 376–377
 - Lederman, C. Synopses of three shamanistic performances. MB 60(2)
-- Anon. [Maxwell, W.E. Ganju](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Birth ceremonies in Perak](./mbras-reprint-15.md). *Reprint* 15
-- Anon. [Maxwell, W.E. Pelas Negri](./mbras-reprint-15.md). *Reprint* 15
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. Ceremonies when shooting rapids](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Ganju. *Reprint* 15
+- Anon. Maxwell, W.E. Birth ceremonies in Perak. *Reprint* 15
+- Anon. Maxwell, W.E. Pelas Negri. *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Ceremonies when shooting rapids. *Reprint* 15
 - [Muhammad Ja'far](./muhammad-jafar.md) (1897). [An account of the cultivation of rice in Malacca](./an-account-of-the-cultivation-of-rice-in-malacca.md). *JSBRAS* 30: 285–304
 - [B. Mulder](./b-mulder.md) and [J.Hewitt](./jhewitt.md) (1911). [Two religious ceremonies in vogue among the Milanos of Sarawak](./two-religious-ceremonies-in-vogue-among-the-milanos-of-saraw.md). *JSBRAS* 57: 171–181
 - [S. Nagata](./s-nagata.md) (2013). [The Tageh sing ritual of the Kensiw, Kedah, Malaysia](./the-tageh-sing-ritual-of-the-kensiw-kedah-malaysia.md). *JMBRAS* 86(2): 77–82
@@ -131,7 +131,7 @@ The archival record thus traces a trajectory from the colonial administrator's c
 - [Teo Teng-hong](./teo-teng-hong.md) (1951). [Chinese ceremonies at the launching of a new boat](./chinese-ceremonies-at-the-launching-of-a-new-boat.md). *JMBRAS* 24: 183–186
 - [Winstedt, R.O](./richard-olaf-winstedt.md). The Malay rice cycle. SB 75
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1917). [A rice-ceremony](./a-rice-ceremony.md). *JSBRAS* 77: 249
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1929). [The ritual of the rice-field](./the-ritual-of-the-rice-field.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 7(3): 437–447
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1929). [The ritual of the rice-field](./the-ritual-of-the-rice-field.md). *JMBRAS* 7(3): 437–447
 
 ## References
 

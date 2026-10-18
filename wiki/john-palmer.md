@@ -54,7 +54,7 @@ The principal scholarly treatment of John Palmer's role in the Anglo-Dutch conte
 ## MBRAS Sources
 
 - [N. Tarling](./nicholas-tarling.md) (1964). [The prince of merchants and the Lion city](./the-prince-of-merchants-and-the-lion-city.md). *JMBRAS* 37: 20–40
-- [C.E. Wurtzburg](./ce-wurtzburg.md) (1949). [The private letter books of John Palmer](./the-private-letter-books-of-john-palmer.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 22: 182–183
+- [C.E. Wurtzburg](./ce-wurtzburg.md) (1949). [The private letter books of John Palmer](./the-private-letter-books-of-john-palmer.md). *JMBRAS* 22: 182–183
 
 ## References
 

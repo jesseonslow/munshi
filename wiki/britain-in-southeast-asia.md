@@ -154,7 +154,7 @@ The final chapter of British imperial planning in the region was the attempt to 
 - [D.S. Ranjit Singh](./ds-ranjit-singh.md) (1998). [British proposals for a dominion of Southeast Asia, 1943–1957](./british-proposals-for-a-dominion-of-southeast-asia-19431957.md). *JMBRAS* 71: 27–40
 - [N. Tarling](./nicholas-tarling.md) (1957). [British policy in the Malay Peninsula and Archipelago, 1824–1871](./british-policy-in-the-malay-peninsula-and-archipelago-182418.md). *JMBRAS* 30(3): 1–228
 - [N. Tarling](./nicholas-tarling.md) (1965). [Consul Farren and the Philippines](./consul-farren-and-the-philippines.md). *JMBRAS* 38(2): 258–273
-- [N. Tarling](./nicholas-tarling.md) (1966). [British relations with Vietnam, 1822–1858](./british-relations-with-vietnam-18221858.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 39: 19–51
+- [N. Tarling](./nicholas-tarling.md) (1966). [British relations with Vietnam, 1822–1858](./british-relations-with-vietnam-18221858.md). *JMBRAS* 39: 19–51
 
 ## References
 

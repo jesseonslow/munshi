@@ -25,7 +25,7 @@ publication_type: note
 
 # A Murut fairy tale
 
-[G.C. Woolley](./gc-woolley.md) published "A Murut Fairy Tale" in 1947 in the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, presenting a narrative collected from Angkas bin Dabus, a Tambunan Dusun who had heard it in Keningau. The tale, known as "The Story of Baiagong and the Red-Stalked [Coconut](./coconut.md)," is a classic animal-helper story set in the Keningau district of [British North Borneo](./british-north-[borneo](./borneo.md).md), and Woolley frames it as possessing sufficient local colour to warrant publication despite its structural parallels with [folklore](./folklore.md) of other races (p. 145).
+[G.C. Woolley](./gc-woolley.md) published "A Murut Fairy Tale" in 1947 in the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, presenting a narrative collected from Angkas bin Dabus, a Tambunan Dusun who had heard it in Keningau. The tale, known as "The Story of Baiagong and the Red-Stalked [Coconut](./coconut.md)," is a classic animal-helper story set in the Keningau district of [British North Borneo](./british-north-borneo.md), and Woolley frames it as possessing sufficient local colour to warrant publication despite its structural parallels with [folklore](./folklore.md) of other races (p. 145).
 
 ## Summary
 

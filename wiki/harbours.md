@@ -64,7 +64,7 @@ The cumulative effect of these studies is to establish that the history of harbo
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1954). [Singapore: notes on the history of the old Strait, 1580–1850](./singapore-notes-on-the-history-of-the-old-strait-15801850.md). *JMBRAS* 27: 163–214
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1960). [The master attendants (harbour masters) at Singapore, 1819–67](./the-master-attendants-harbour-masters-at-singapore-181967.md). *JMBRAS* 33: 1–63
 - [Tarling, N.](./nicholas-tarling.md) Construction of Horsburgh lighthouse. MB 67(1)
-- [M.E. Wayte](./me-wayte.md) (1959). [Port Weld](./port-weld.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 32: 154–167
+- [M.E. Wayte](./me-wayte.md) (1959). [Port Weld](./port-weld.md). *JMBRAS* 32: 154–167
 
 ## References
 

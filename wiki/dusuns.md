@@ -78,7 +78,7 @@ Across this body of work, several recurring themes emerge: the problem of the "D
 - [A.L. Gossens](./al-gossens.md) (1924). [A grammar and vocabulary of the Dusun language](./a-grammar-and-vocabulary-of-the-dusun-language.md). *JMBRAS* 2(2): 87–220
 - [H.L.E. Luering](./hle-luering.md) (1897). [A vocabulary of the Dusun language of Kimanis](./a-vocabulary-of-the-dusun-language-of-kimanis.md). *JSBRAS* 30: 1–29
 - [Skinner, A.M.](./allan-maclean-skinner.md) Dusun legend of the name of Mt Kina Balu. MB 6(4)
-- [T.R. Williams](./tr-williams.md) (1960). [A Tambunan Dusun origin myth](./a-tambunan-dusun-origin-myth.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 33: 95–103
+- [T.R. Williams](./tr-williams.md) (1960). [A Tambunan Dusun origin myth](./a-tambunan-dusun-origin-myth.md). *JMBRAS* 33: 95–103
 
 ## References
 

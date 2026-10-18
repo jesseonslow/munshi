@@ -46,7 +46,7 @@ By 1854 the English mail was delivered in under thirty-four days from closure in
 
 ## MBRAS Sources
 
-- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1958). [Notes on the administration of the Singapore Post Office, 1819–67](./notes-on-the-administration-of-the-singapore-post-office-181.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 31: 145–162
+- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1958). [Notes on the administration of the Singapore Post Office, 1819–67](./notes-on-the-administration-of-the-singapore-post-office-181.md). *JMBRAS* 31: 145–162
 
 ## References
 

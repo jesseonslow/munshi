@@ -50,7 +50,7 @@ Together, these two publications establish a foundation for the scholarly record
 ## MBRAS Sources
 
 - [G Arnold](./g-arnold.md) (1958). [Nomadic Penan of the Upper Rejang (Plieran), Sarawak](./nomadic-penan-of-the-upper-rejang-plieran-sarawak.md). *JMBRAS* 31: 40–82
-- [R. Needham](./r-needham.md) (1954). [Batu Belah & Long Terawan: kinship terms & death names](./batu-belah-long-terawan-kinship-terms-death-names.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 27: 215–217
+- [R. Needham](./r-needham.md) (1954). [Batu Belah & Long Terawan: kinship terms & death names](./batu-belah-long-terawan-kinship-terms-death-names.md). *JMBRAS* 27: 215–217
 
 ## References
 

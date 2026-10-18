@@ -79,7 +79,7 @@ The historiographical shift became evident in the 1960s and 1970s. [Cheng Siok-h
 - [J.C. Jackson](./jc-jackson.md) (1972). [Rice cultivation in West Malaysia: relationship between culture history, customary practices and recent developments](./rice-cultivation-in-west-malaysia-relationship-between-cultu.md). *JMBRAS* 45(2): 76–96
 - [Muhammad Ja'far](./muhammad-jafar.md) (1897). [An account of the cultivation of rice in Malacca](./an-account-of-the-cultivation-of-rice-in-malacca.md). *JSBRAS* 30: 285–304
 - [J.C. Jackson](./jc-jackson.md) and [D.E. Short](./de-short.md) (1971). [The origins of an irrigation policy in Malaya: a review of developments prior to the establishment of the Drainage and Irrigation Department](./the-origins-of-an-irrigation-policy-in-malaya-a-review-of-de.md). *JMBRAS* 44: 78–103
-- [L. Wray](./l-wray.md) (1887). [Report on the padi-borer](./report-on-the-padi-borer.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 19: 73–82
+- [L. Wray](./l-wray.md) (1887). [Report on the padi-borer](./report-on-the-padi-borer.md). *JSBRAS* 19: 73–82
 
 ## References
 

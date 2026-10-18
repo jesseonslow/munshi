@@ -31,7 +31,7 @@ publication_type: note
 
 # A list of the butterflies of Borneo, and Nymphalinae
 
-This is an errata notice correcting typographical and factual errors in [R.S. Shelford](./rs-shelford.md)'s "[A list of the butterflies of Borneo](./a-list-of-the-[butterflies](./butterflies.md)-of-[borneo](./borneo.md).md), and Nymphalinae," published in [JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) Vol. 45 (1906), pp. 89–136.
+This is an errata notice correcting typographical and factual errors in [R.S. Shelford](./rs-shelford.md)'s "[A list of the butterflies of Borneo](./a-list-of-the-butterflies-of-borneo.md), and Nymphalinae," published in [JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) Vol. 45 (1906), pp. 89–136.
 
 ## Summary
 

@@ -100,7 +100,7 @@ A persistent thread across the entire literature is the documentation of introdu
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1908). [The labiates of the Malay Peninsula](./the-labiates-of-the-malay-peninsula.md). *JSBRAS* 50: 105–107
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1909). [Fruit of Burbidgea](./fruit-of-burbidgea.md). *JSBRAS* 53: 175–176
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1912). [Some plants collected on Mr. Moulton’s expedition to Batu Lawi](./some-plants-collected-on-mr-moultons-expedition-to-batu-lawi.md). *JSBRAS* 63: 59–60
-- [B.C. Stone](./bc-stone.md) (1980). [The vegetation and plant communities of Pulau Balambangan, Sabah, East Malaysia](./the-vegetation-and-plant-communities-of-pulau-balambangan-sa.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 53: 68–89
+- [B.C. Stone](./bc-stone.md) (1980). [The vegetation and plant communities of Pulau Balambangan, Sabah, East Malaysia](./the-vegetation-and-plant-communities-of-pulau-balambangan-sa.md). *JMBRAS* 53: 68–89
 
 ## References
 

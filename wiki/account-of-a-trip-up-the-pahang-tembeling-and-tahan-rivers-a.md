@@ -28,7 +28,7 @@ publication_type: journal_article
 
 # Account of a trip up the Pahang, Tembeling, and Tahan rivers, and an attempt to reach Gunong Tahan
 
-[H.J. Kelsall](./hj-kelsall.md) and [H.N. Ridley](./henry-nicholas-ridley.md) published this account in 1894, documenting a two-month expedition up the [Pahang](./pahang.md), Tembeling, and Tahan rivers in the [Malay](./malay.md) Peninsula, culminating in a failed attempt to reach the summit of Gunong Tahan. The article serves as both a travel narrative and a [natural history](./natural-[history](./history.md).md) survey, combining detailed observations of fauna, flora, and indigenous peoples with a frank assessment of the logistical challenges that defeated the expedition's primary objective.
+[H.J. Kelsall](./hj-kelsall.md) and [H.N. Ridley](./henry-nicholas-ridley.md) published this account in 1894, documenting a two-month expedition up the [Pahang](./pahang.md), Tembeling, and Tahan rivers in the [Malay](./malay.md) Peninsula, culminating in a failed attempt to reach the summit of Gunong Tahan. The article serves as both a travel narrative and a [natural history](./natural-history.md) survey, combining detailed observations of fauna, flora, and indigenous peoples with a frank assessment of the logistical challenges that defeated the expedition's primary objective.
 
 ## Summary
 

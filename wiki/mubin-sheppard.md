@@ -73,7 +73,7 @@ Sheppard's own memoir, *Taman Budiman: Memoirs of an Unorthodox Civil Servant* (
 - [H.S. Barlow](./henry-sackville-barlow.md) (1995). [Bibliography of Tan Sri Dato Dr Haji Mubin Sheppard](./bibliography-of-tan-sri-dato-dr-haji-mubin-sheppard.md). *JMBRAS* 68(2): 59–66
 - [J.M. Gullick](./john-michael-gullick.md) (1995). [Mubin Sheppard. Obituary](./mubin-sheppard-obituary.md). *JMBRAS* 68(2): 1–6
 - [Beatrice Chong](./beatrice-chong.md) and [Wong Siew Kuon](./wong-siew-kuon.md) (1999). [The Prize Winning Sheppard Memorial Prize Historical Essays 1998](./the-prize-winning-sheppard-memorial-prize-historical-essays-1998.md). ** : 109
-- [Zuraini Md Ali](./zuraini-md-ali.md) (2010). [Tan Sri Dato’ Dr Mubin Sheppard: pioneer in the conservation of historical buildings in Malaysia, 1959-1994](./tan-sri-dato-dr-mubin-sheppard-pioneer-in-the-conservation-o.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 83(2): 47–91
+- [Zuraini Md Ali](./zuraini-md-ali.md) (2010). [Tan Sri Dato’ Dr Mubin Sheppard: pioneer in the conservation of historical buildings in Malaysia, 1959-1994](./tan-sri-dato-dr-mubin-sheppard-pioneer-in-the-conservation-o.md). *JMBRAS* 83(2): 47–91
 
 ## Bibliography
 - (1938) [The Trengganu ‘rodat’](./the-trengganu-rodat.md). *JMBRAS* 16(1): 109–114

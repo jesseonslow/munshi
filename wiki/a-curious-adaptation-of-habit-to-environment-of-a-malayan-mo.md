@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41561244
 
 # A curious adaptation of habit to environment of a Malayan mosquito
 
-This short note by [C. Strickland](./c-strickland.md), Travelling Medical Entomologist of the [F.M.S.](./federated-[malay](./malay.md)-states.md), records an unusual oviposition behaviour observed in *Chaetomyia (Leicesteria) flava* at the Gap on the [Selangor](./selangor.md)-[Pahang](./pahang.md) boundary (2,800 ft).
+This short note by [C. Strickland](./c-strickland.md), Travelling Medical Entomologist of the [F.M.S.](./federated-malay-states.md), records an unusual oviposition behaviour observed in *Chaetomyia (Leicesteria) flava* at the Gap on the [Selangor](./selangor.md)-[Pahang](./pahang.md) boundary (2,800 ft).
 
 ## Summary
 

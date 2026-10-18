@@ -40,7 +40,7 @@ The primary scholarly treatment of vegetarianism in the Malayan context is Marjo
 
 ## MBRAS Sources
 
-- [M. Topley](./m-topley.md) (1954). [Chinese women’s vegetarian houses in Singapore](./chinese-womens-vegetarian-houses-in-singapore.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 27: 51–67
+- [M. Topley](./m-topley.md) (1954). [Chinese women’s vegetarian houses in Singapore](./chinese-womens-vegetarian-houses-in-singapore.md). *JMBRAS* 27: 51–67
 
 ## References
 

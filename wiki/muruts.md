@@ -67,7 +67,7 @@ The historiographical trajectory is thus from administrative linguistics through
 - [R. Needham](./r-needham.md) (1955). [A note on some Murut kinship terms](./a-note-on-some-murut-kinship-terms.md). *JMBRAS* 28: 159–161
 - Woolley, G.C. Introduction to Baboneau’s vocabulary (v.s). SB 86
 - [Woolley, G.C](./gc-woolley.md). Two Murut pantun. MB 5(2)
-- [G.C. Woolley](./gc-woolley.md) (1936). [Some Murut hunting customs](./some-murut-hunting-customs.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 14(3): 307–313
+- [G.C. Woolley](./gc-woolley.md) (1936). [Some Murut hunting customs](./some-murut-hunting-customs.md). *JMBRAS* 14(3): 307–313
 
 ## References
 

@@ -45,7 +45,7 @@ The most extensive account of Alimuddin's reign prior to de la Costa's article w
 
 ## MBRAS Sources
 
-- [H. de la Costa](./h-de-la-costa.md) (1965). [Muhammad Alimuddin I, Sultan of Sulu, 1735–1773](./muhammad-alimuddin-i-sultan-of-sulu-17351773.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 38: 43–76
+- [H. de la Costa](./h-de-la-costa.md) (1965). [Muhammad Alimuddin I, Sultan of Sulu, 1735–1773](./muhammad-alimuddin-i-sultan-of-sulu-17351773.md). *JMBRAS* 38: 43–76
 
 ## References
 

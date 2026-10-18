@@ -65,7 +65,7 @@ The body of work documented in the Society's journal thus traces a clear evoluti
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 - [B. Luyt](./brendan-luyt.md) (2019). [Producing Malaya : the photography of Carl A. Gibson-Hill](./producing-malaya-the-photography-of-carl-a-gibson-hill.md). *JMBRAS* 92: 1–20
 - [B. Luyt](./brendan-luyt.md) (2022). [An Excerpt from Carl Gibson-Hill: Boats, Birds, Photography, and History in LateColonial Malaya. With a note P. Kratoska](./an-excerpt-from-carl-gibson-hill-boats-birds-photography-and.md). *JMBRAS* 95: 89–94
-- [Por Heong Hong](./por-heong-hong.md) (2023). [Constructing Colonial Benevolence: Portraits of Persons with Leprosy in British Malaya](./constructing-colonial-benevolence-portraits-of-persons-with-.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 96: 99–120
+- [Por Heong Hong](./por-heong-hong.md) (2023). [Constructing Colonial Benevolence: Portraits of Persons with Leprosy in British Malaya](./constructing-colonial-benevolence-portraits-of-persons-with-.md). *JMBRAS* 96: 99–120
 - [Warren, J.F](./jf-warren.md). Photographs of the Singapore rickshaw coolie in the early 19th century. MB
 
 ## References

@@ -38,7 +38,7 @@ The Society's [literature](./literature.md) on cocoa is anchored in [Amarjit Kau
 
 ## MBRAS Sources
 
-- [Amarjit Kaur](./amarjit-kaur.md) (1995). [The origins of cocoa cultivation in Malaysia](./the-origins-of-cocoa-cultivation-in-malaysia.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 68: 67–80
+- [Amarjit Kaur](./amarjit-kaur.md) (1995). [The origins of cocoa cultivation in Malaysia](./the-origins-of-cocoa-cultivation-in-malaysia.md). *JMBRAS* 68: 67–80
 
 ## References
 

@@ -77,9 +77,9 @@ The literature reveals a shift in priorities over time: Coope's 1936 study is fu
 
 ## MBRAS Sources
 
-- [A.E. Coope](./ae-coope.md) (1936). [The kangchu system in Johore](./the-kangchu-system-in-johore.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 14(3): 247–263
+- [A.E. Coope](./ae-coope.md) (1936). [The kangchu system in Johore](./the-kangchu-system-in-johore.md). *JMBRAS* 14(3): 247–263
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1979). [A History of Johore](./a-history-of-johore.md). ** : 240
-- [Trocki, C.A](./ca-trocki.md). Johor [archives](./archives.md) on _kangchu_ system. MB 48(1)
+- [Trocki, C.A](./ca-trocki.md). Johor archives on _kangchu_ system. MB 48(1)
 - Origin of _kangchu_ system, 1740–1860. MB 49(2)
 
 ## References

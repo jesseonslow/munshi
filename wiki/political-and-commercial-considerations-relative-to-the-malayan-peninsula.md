@@ -44,9 +44,9 @@ As the [MBRAS](./malaysian-branch-of-the-royal-asiatic-society.md) volume is a f
 	1. Translation of a Letter from the Rajah of Tavei or Tavoy to the Rajah of Quedah at Pulo Pinang
 	1. Memorandum of a Conference between the Honorable the Governor and the Messengers from the Raja of Ligore, on Saturday the 3rd of April 1824
 	1. Quedah Treaty
-	1. [Perak](./perak.md) Treaty
-	1. [Selangor](./selangor.md) Treaty
-	1. [Johore](./johor.md) Treaty
+	1. Perak Treaty
+	1. Selangor Treaty
+	1. Johore Treaty
 	1. Aboriginal Inhabitants of the Malayan Peninsula, and particularly of the Negroes called Semang
 	1. Description of the Island of Junk Ceylon
 	1. Extract of a Letter addressed by the late Mr James Scott to the Governor General, relative to Junk Ceylon

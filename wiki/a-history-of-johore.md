@@ -31,7 +31,7 @@ source_corrupt: true
 
 ## Contents
 
-- Preface by [Dr. Khasnor Johan](./khasnor-johan.md)
+- Preface by Dr. Khasnor Johan
 - Author's Preface Introduction
 - Part I
   1. Ancient Johor

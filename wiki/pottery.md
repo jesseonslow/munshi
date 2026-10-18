@@ -78,7 +78,7 @@ Across these contributions, several recurring themes emerge: the tension between
 - [H.D. Noone](./hd-noone.md) (1941). [A find of pottery sherds on a beach near Sepang, Selangor](./a-find-of-pottery-sherds-on-a-beach-near-sepang-selangor.md). *JMBRAS* 19(2): 217–218
 - [O’Connor, S.J](./sj-oconnor.md). Metal moulds for making Buddhist clay stupas. MB 48(2)
 - [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [The stamped wares from Johore Lama](./the-stamped-wares-from-johore-lama.md). *JMBRAS* 29: 194–195
-- [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [Pottery cones from Kodiang, Kedah](./pottery-cones-from-kodiang-kedah.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 29: 189–194
+- [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [Pottery cones from Kodiang, Kedah](./pottery-cones-from-kodiang-kedah.md). *JMBRAS* 29: 189–194
 
 ## References
 

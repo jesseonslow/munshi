@@ -46,8 +46,8 @@ Gibson-Hill was a man out of sync with his times. His professional life took pla
 1. The Life of Carl A. Gibson-Hill
 2. Writing History, and the Heritage of Malaya
 3. Ornithology
-4. The [Malayan Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md)
-5. Sea Bird Photography and Popular [Natural History](./natural-history.md)
+4. The Malayan Branch of the Royal Asiatic Society
+5. Sea Bird Photography and Popular Natural History
 6. Photography in Malaya
 7. The Boats of Malaya
 8. Conclusion

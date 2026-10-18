@@ -123,7 +123,7 @@ The economic and political history of the nineteenth century was addressed by Gu
 - [M. Sullivan](./m-sullivan.md) (1958). [Excavations in Kedah and Province Wellesley, 1957](./excavations-in-kedah-and-province-wellesley-1957.md). *JMBRAS* 31: 188–219
 - [F.E. Treloar](./francis-edward-treloar.md) (1968). [Chemical analysis of some metal objects from Chandi Bukit Batu Pahat, Kedah: suggested origin and date](./chemical-analysis-of-some-metal-objects-from-chandi-bukit-ba.md). *JMBRAS* 41: 193–198
 - [G.J. Fabris](./gj-fabris.md) and [F.E. Treloar](./francis-edward-treloar.md) (1975). [Evidence for the contemporary existence of two Kedah sites](./evidence-for-the-contemporary-existence-of-two-kedah-sites.md). *JMBRAS* 48: 74–77
-- [Wang Gungwu](./wang-gungwu.md) (1958). [The University of Malaya Archaeological Society’s survey of Central Kedah in May 1958](./the-university-of-malaya-archaeological-societys-survey-of-c.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 31: 220–223
+- [Wang Gungwu](./wang-gungwu.md) (1958). [The University of Malaya Archaeological Society’s survey of Central Kedah in May 1958](./the-university-of-malaya-archaeological-societys-survey-of-c.md). *JMBRAS* 31: 220–223
 
 ### Description and travel
 
@@ -155,9 +155,9 @@ The economic and political history of the nineteenth century was addressed by Gu
 - [A.J. Sturrock](./aj-sturrock.md) (1916). [Hikayat Marong Maha Wangsa; or Kedah Annals. .J. Sturrock](./hikayat-marong-maha-wangsa-or-kedah-annals-j-sturrock.md). *JSBRAS* 72: 37–123
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1920). [History of Kedah](./history-of-kedah.md). *JSBRAS* 81: 29–35 and MB 14(3)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1938). [The Kedah Annals](./the-kedah-annals.md). *JMBRAS* 16(2): 31–35
-- Winstedt, R.O. Did [Pasai](./pasai.md) rule Kedah in the 14th century? MB 18(2)
+- Winstedt, R.O. Did Pasai rule Kedah in the 14th century? MB 18(2)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1947). [Notes on Malay subjects](./notes-on-malay-subjects.md). *JMBRAS* 20: 140–142
-- Wu Xiao An. Sino-Malay trade relations in Penang, Kedah and N [Sumatra](./sumatra.md). MB 70(2)
+- Wu Xiao An. Sino-Malay trade relations in Penang, Kedah and N Sumatra. MB 70(2)
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 
 ## References

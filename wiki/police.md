@@ -73,7 +73,7 @@ Taken together, these records document a police institution that was never stati
 - [A.H. Dickinson](./ah-dickinson.md) (1941). [The history of the creation of the Malacca police](./the-history-of-the-creation-of-the-malacca-police.md). *JMBRAS* 19(2): 251–283
 - [J.M. Gullick](./john-michael-gullick.md) (1978). [Syers and the Selangor Police 1875  - 1897](./syers-and-the-selangor-police-18751897.md). ** : 57
 - [J.M. Gullick](./john-michael-gullick.md) (1993). [Glimpses of Selangor 1860 - 1898](./glimpses-of-selangor-1860-1898.md). ** : 247
-- [J.R. Logan](./james-richardson-logan.md) (1885). [Plan for a volunteer force in the Muda districts, Province Wellesley, submitted to government by the late J.R. Logan in 1867](./plan-for-a-volunteer-force-in-the-muda-districts-province-we.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 16: 173–200
+- [J.R. Logan](./james-richardson-logan.md) (1885). [Plan for a volunteer force in the Muda districts, Province Wellesley, submitted to government by the late J.R. Logan in 1867](./plan-for-a-volunteer-force-in-the-muda-districts-province-we.md). *JSBRAS* 16: 173–200
 - [Anon](./anon-and-unidentifiable-initials.md) (2015). [Glimpses of Penang's Past](./glimpses-of-penangs-past.md). ** : 325
 - [Morrah, P](./p-morrah.md). History of the Malayan police. MB 36(2)
 

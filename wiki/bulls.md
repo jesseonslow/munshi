@@ -57,7 +57,7 @@ Muhammad Taib Osman's 1964 text on the rules of the Kelantan bull-fight represen
 - [C.C. Brown](./cc-brown.md) (1928). [Kelantan bull-fighting](./kelantan-bull-fighting.md). *JMBRAS* 6: 74–83
 - [A.H. Hill](./anthony-haydock-hill.md) (1952). [Some Kelantan games and entertainments](./some-kelantan-games-and-entertainments.md). *JMBRAS* 25: 20–34
 - [Muhammad Taib Osman](./muhammad-taib-osman.md) (1964). [A text on the rules of the Kelantan bull-fight](./a-text-on-the-rules-of-the-kelantan-bull-fight.md). *JMBRAS* 37(2): 1–10
-- [A. Rentse](./a-rentse.md) (1931). [Kelantan names for bullocks according to their colour](./kelantan-names-for-bullocks-according-to-their-colour.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 9: 143–145
+- [A. Rentse](./a-rentse.md) (1931). [Kelantan names for bullocks according to their colour](./kelantan-names-for-bullocks-according-to-their-colour.md). *JMBRAS* 9: 143–145
 
 ## References
 

@@ -84,7 +84,7 @@ More recent scholarship has turned to cultural expression and indigenous textual
 - [C.O. Blagden](./co-blagden.md) (1930). [Minangkabau custom – Malacca](./minangkabau-custom-malacca.md). *JMBRAS* 8(2): 307–313
 - [Raimy Ché-Ross](./raimy-ché-ross.md) (2003). [Syair Peri Tuan Raffles pergi ke Minangkabau: a Malay account of Raffles’ second expedition to the Sumatran highlands in 1818](./syair-peri-tuan-raffles-pergi-ke-minangkabau-a-malay-account.md). *JMBRAS* 76(2): 25–80
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1934). [Negri Sembilan: the history, polity and beliefs of the nine states](./negri-sembilan-the-history-polity-and-beliefs-of-the-nine-st.md). *JMBRAS* 12(3): 35–111
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1953). [An old Minangkabau legal digest from Perak](./an-old-minangkabau-legal-digest-from-perak.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 26: 1–13
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1953). [An old Minangkabau legal digest from Perak](./an-old-minangkabau-legal-digest-from-perak.md). *JMBRAS* 26: 1–13
 
 ## References
 

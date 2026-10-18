@@ -38,7 +38,7 @@ Dr Radin Fernando was born in [Sri Lanka](./sri-lanka.md) where he began his aca
 - Introduction
   1. Story 1: Murder Most Foul
   1. Story 2: A Misadventure
-  1. Story 3: Allure of [Silver](./silver.md)
+  1. Story 3: Allure of Silver
   1. Story 4: Angry Young Slaves
   1. Story 5: Deranged Slave
   1. Story 6: Mistaken Identity

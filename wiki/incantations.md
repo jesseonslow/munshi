@@ -64,9 +64,9 @@ The records also reveal a shift in the Society's editorial priorities. Laidlaw's
 ## MBRAS Sources
 
 - [W.B. Clarke](./wb-clarke.md) (1925). [The incantation and sacrifice of the Pawang Ma’yang](./the-incantation-and-sacrifice-of-the-pawang-mayang.md). *JMBRAS* 3(3): 106
-- [F.F. Laidlaw](./ff-laidlaw.md) (1923). [Notes on the invocation of Akuan](./notes-on-the-invocation-of-akuan.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 1(2): 376–377
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. _Mantra_](./mbras-reprint-15.md). *Reprint* 15
-- [Winstedt, R.O](./richard-olaf-winstedt.md). A [Perak](./perak.md) invocation of the _Langsuyar_. MB 3(1)
+- [F.F. Laidlaw](./ff-laidlaw.md) (1923). [Notes on the invocation of Akuan](./notes-on-the-invocation-of-akuan.md). *JMBRAS* 1(2): 376–377
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. _Mantra_. *Reprint* 15
+- [Winstedt, R.O](./richard-olaf-winstedt.md). A Perak invocation of the _Langsuyar_. MB 3(1)
 
 ## References
 

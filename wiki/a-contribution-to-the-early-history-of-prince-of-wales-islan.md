@@ -25,7 +25,7 @@ publication_type: journal_article
 
 # A contribution to the early history of Prince of Wales Island
 
-[F.G. Stevens](./fg-stevens.md) published this article in 1929, examining the administrative and physical development of Prince of Wales' Island ([Penang](./penang.md)) from [Francis Light](./francis-light.md)'s landing in 1786 through the transfer of the [Straits Settlements](./straits-settlements.md) government to [Singapore](./singapore.md) in 1826. Stevens argues that [Penang](./penang.md)'s perceived "failure" was not a matter of geography or [commerce](./commerce.md) but an administrative failure rooted in the [East India Company](./east-[india](./india.md)-company.md)'s parsimonious support of Light and his successors, which produced a reckless land alienation policy and a chronically inadequate revenue base.
+[F.G. Stevens](./fg-stevens.md) published this article in 1929, examining the administrative and physical development of Prince of Wales' Island ([Penang](./penang.md)) from [Francis Light](./francis-light.md)'s landing in 1786 through the transfer of the [Straits Settlements](./straits-settlements.md) government to [Singapore](./singapore.md) in 1826. Stevens argues that [Penang](./penang.md)'s perceived "failure" was not a matter of geography or [commerce](./commerce.md) but an administrative failure rooted in the [East India Company](./east-india-company.md)'s parsimonious support of Light and his successors, which produced a reckless land alienation policy and a chronically inadequate revenue base.
 
 ## Summary
 

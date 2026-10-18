@@ -90,7 +90,7 @@ The historiographical trajectory is one from description to explanation, from th
 - [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (1952). [Some Malay and aboriginal charms and methods of measuring weapons](./some-malay-and-aboriginal-charms-and-methods-of-measuring-we.md). *JMBRAS* 25: 56–61
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1912). [Three early keris](./three-early-keris.md). *JSBRAS* 62: 22–23
 - [G.C. Woolley](./gc-woolley.md) (1938). [Keris measurements](./keris-measurements.md). *JMBRAS* 16(2): 44–46
-- [G.C. Woolley](./gc-woolley.md) (1938). [Origin of the Malay keris](./origin-of-the-malay-keris.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 16(2): 36–39
+- [G.C. Woolley](./gc-woolley.md) (1938). [Origin of the Malay keris](./origin-of-the-malay-keris.md). *JMBRAS* 16(2): 36–39
 
 ## References
 

@@ -34,7 +34,7 @@ The available record on the Dutch in Borneo is drawn almost entirely from Britis
 
 ## MBRAS Sources
 
-- [N. Tarling](./nicholas-tarling.md) (1965). [Consul Farren and the Philippines](./consul-farren-and-the-philippines.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 38(2): 258–273
+- [N. Tarling](./nicholas-tarling.md) (1965). [Consul Farren and the Philippines](./consul-farren-and-the-philippines.md). *JMBRAS* 38(2): 258–273
 
 ## References
 

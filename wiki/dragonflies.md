@@ -57,7 +57,7 @@ The Society's [literature](./literature.md) on dragonflies and damselflies refle
 - [F.F. Laidlaw](./ff-laidlaw.md) (1922). [Some notes on oriental dragonflies: the genus Macromia](./some-notes-on-oriental-dragonflies-the-genus-macromia.md). *JSBRAS* 85: 218–229
 - [F.F. Laidlaw](./ff-laidlaw.md) (1923). [On a new and interesting dragonfly (Odonata) from Gunong Tahan](./on-a-new-and-interesting-dragonfly-odonata-from-gunong-tahan.md). *JMBRAS* 1: 231–232
 - [F.F. Laidlaw](./ff-laidlaw.md) (1926). [Spolia mentawensia: dragonflies (Odonata](./spolia-mentawensia-dragonflies-odonata.md). *JMBRAS* 4(2): 214–233
-- [F.F. Laidlaw](./ff-laidlaw.md) (1924). [A survey of the dragonfly fauna of the Malay Peninsula, with notes on that of neighbouring countries. Part II](./a-survey-of-the-dragonfly-fauna-of-the-malay-peninsula-with-.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 2(3): 296–308
+- [F.F. Laidlaw](./ff-laidlaw.md) (1924). [A survey of the dragonfly fauna of the Malay Peninsula, with notes on that of neighbouring countries. Part II](./a-survey-of-the-dragonfly-fauna-of-the-malay-peninsula-with-.md). *JMBRAS* 2(3): 296–308
 
 ## References
 

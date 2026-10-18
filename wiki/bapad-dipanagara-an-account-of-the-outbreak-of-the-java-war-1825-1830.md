@@ -39,16 +39,16 @@ Dr Peter Carey MBE, MA, PhD, FRHistS was born in Rangoon in 1948. Despite a chil
   1. The Authorship of the Manuscript
   1. The Viewpoint of the Author
   1. The Other Javanese Historical Accounts
-  1. The [European](./european.md) Source
+  1. The European Source
   1. Orthography and Transliteration
   1. The Dating Systems
-  1. Dipanagara and the [Java](./java.md) War: An Historical Sketch
+  1. Dipanagara and the Java War: An Historical Sketch
   1. Synopsis of the Text
 - Text and English Translation
 - Indonesian Malay Translation
 - Historical Notes and Commentary
 - English Glossary of Javanese Words
-- Indonesian [Malay](./malay.md) Glossary
+- Indonesian Malay Glossary
 - Bibliography
 - [Index](./index.md)
 - Maps

@@ -38,7 +38,7 @@ Coolhaas's 1965 article fills a gap in the administrative history of Dutch Malac
 
 ## MBRAS Sources
 
-- [W.Ph. Coolhaas](./wph-coolhaas.md) (1965). [Malacca under Jan van Riebeeck](./malacca-under-jan-van-riebeeck.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 38(2): 173–182
+- [W.Ph. Coolhaas](./wph-coolhaas.md) (1965). [Malacca under Jan van Riebeeck](./malacca-under-jan-van-riebeeck.md). *JMBRAS* 38(2): 173–182
 
 ## References
 

@@ -63,7 +63,7 @@ Future research in this area would benefit from the documentation of festival fo
 ## MBRAS Sources
 
 - [Hamilton, A.W](./hamilton-aw.md). The Boria. SB 82
-- [Haughton, H.T](./haughton-ht.md). [Boria](./boria.md). SB 30
+- [Haughton, H.T](./haughton-ht.md). Boria. SB 30
 - [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (1949). [Malay festivals, and some aspects of Malay religious life](./malay-festivals-and-some-aspects-of-malay-religious-life.md). *JMBRAS* 22: 94–106
 - [Anon](./anon-and-unidentifiable-initials.md) (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
 

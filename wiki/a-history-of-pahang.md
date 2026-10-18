@@ -28,28 +28,28 @@ During the Japanese Occupation, Linehan was interned in [Singapore](./singapore.
 
 ## Contents
 
-- Preface by [Khoo Kay Kim](./khoo-kay-kim.md)
-- Introduction by [W. Linehan](./w-linehan.md)
+- Preface by Khoo Kay Kim
+- Introduction by W. Linehan
 - Chapters
-  1. I. Prehistoric [Pahang](./pahang.md) and the Aboriginal Tribes
+  1. I. Prehistoric Pahang and the Aboriginal Tribes
   1. II. The Pre-Malaccan People
-  1. III. The [Malacca](./melaka.md) Rulers of Pahang to 1590 A.D.
+  1. III. The Malacca Rulers of Pahang to 1590 A.D.
   1. IV. Sultan Abdul-Ghafur
-  1. V. [Pahang](./pahang.md) the Province of the Bendaharas (Period 1699-1806)
+  1. V. Pahang the Province of the Bendaharas (Period 1699-1806)
   1. VI. The Rule of Bendahara Ali (1806-1857)
   1. VII. The Civil War (1857-1863)
-  1. VIII. The [Selangor](./selangor.md) War
-  1. IX. Engku Muda Mansur. The Missions of [Swettenham](./swettenham.md) and [Clifford](./sir-hugh-charles-clifford.md). (1874-1887)
+  1. VIII. The Selangor War
+  1. IX. Engku Muda Mansur. The Missions of Swettenham and Clifford. (1874-1887)
   1. X. The British Agency
   1. XI. Early Years of the Protectorate (1888-1891)
   1. XII. Revolt of the Orang Kaya of Semantan
 - Appendices
   1. I. The Descent of the Early Sultans
-  1. II. The [Family](./family.md) of the Bendaharas and Modern Sultans
+  1. II. The Family of the Bendaharas and Modern Sultans
   1. III. The Principal Chiefs
   1. IV. Selected Papers of Maharaja Perba
-  1. V. Ancient [Graves](./graves.md)
-  1. VI. [Antiquities](./antiquities.md)
+  1. V. Ancient Graves
+  1. VI. Antiquities
   1. VII. Extracts from Castanheda
 - Plates
 - Maps

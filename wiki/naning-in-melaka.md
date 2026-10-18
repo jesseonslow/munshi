@@ -32,15 +32,15 @@ J.E.M. Cave was born in July 1913. He studied Modern History at Brasenose Colleg
 
 - List of Dato’ Penghulu Naning Sri Raja Merah
 - **Book One: The History**
-  1. Early Times and [the Malacca Sultanate](./the-malacca-sultanate.md)
+  1. Early Times and the Malacca Sultanate
   1. The Portuguese Era
-  1. The [Dutch East India Company](./dutch-east-india-company.md)
+  1. The Dutch East India Company
   1. The Establishment of British Rule
   1. Land and Revenue Questions
   1. The Question of Jurisdiction
   1. The War
   1. The Post-War Settlement
-  1. The English [East India Company](./east-india-company.md)’s Administration
+  1. The English East India Company’s Administration
   1. The India Office
   1. The Early Year under the Colonial Office
   1. The Winds of Change
@@ -52,7 +52,7 @@ J.E.M. Cave was born in July 1913. He studied Modern History at Brasenose Colleg
   1. The Literary Approach
   1. Village Authority: the Family, Clan and its Inheritance
   1. Marriage and Marital Possessions
-  1. Dissolution of [Marriage](./marriage.md)
+  1. Dissolution of Marriage
   1. Clan Membership and Adoption
   1. The Hierarchy, its Jurisdiction and the Gap between Customary and Statute Law
   1. The Naning Community

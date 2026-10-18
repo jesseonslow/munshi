@@ -47,7 +47,7 @@ The largest single body of documentation concerns woven and plaited artefacts, w
 
 Woolley's 1932 follow-up article documented actual functional objects—sitting mats, carrying baskets, tobacco pouches, and [hats](./hats.md)—photographed in situ, with emphasis on regional variation in form, material, and pattern nomenclature across the Pensiangan, Keningau, Tenom, Upper Padas, and Bokan districts [[3]](#ref-3). He noted that the *Tabir* sitting mat was no longer used by Keningau or Tenom plain [Muruts](./muruts.md), indicating a documented decline in a once-widespread practice [[3, p. 23]](#ref-3). Pattern names showed significant dialectal variation: the "hook" motif was called *Pinansit* in Pensiangan, *Nongkoitan* or *Linokuitan* in Kwijau, and *Pinangko* in another variant [[3, pp. 24–25]](#ref-3).
 
-J. C. Swayne's 1933 article on [Rejang baskets from Sarawak](./rejang-baskets-from-[sarawak](./sarawak.md).md) extended this documentation to the Seduan and Kenauit peoples of the Rejang River, tracing the full production cycle from raw material preparation through weaving to finishing [[4]](#ref-4). Swayne explicitly challenged Dr. Otis Mason's suggestion that time had obliterated all symbolic content in Malayan basketry, pointing to Woolley's earlier work as evidence that meaning persisted [[4, p. 183]](#ref-4). He provided a complete catalogue of pattern names for one illustrated basket, drawing on referents as varied as [fish](./fish.md), bird ticks, bamboo shoots, rotan fishing hooks, pillar tombs, and belt toggles [[4, p. 183]](#ref-4).
+J. C. Swayne's 1933 article on [Rejang baskets from Sarawak](./rejang-baskets-from-sarawak.md) extended this documentation to the Seduan and Kenauit peoples of the Rejang River, tracing the full production cycle from raw material preparation through weaving to finishing [[4]](#ref-4). Swayne explicitly challenged Dr. Otis Mason's suggestion that time had obliterated all symbolic content in Malayan basketry, pointing to Woolley's earlier work as evidence that meaning persisted [[4, p. 183]](#ref-4). He provided a complete catalogue of pattern names for one illustrated basket, drawing on referents as varied as [fish](./fish.md), bird ticks, bamboo shoots, rotan fishing hooks, pillar tombs, and belt toggles [[4, p. 183]](#ref-4).
 
 [C. A. Gibson-Hill](./carl-alexander-gibson-hill.md)'s 1951 catalogue of [Malay hats and dish covers](./malay-hats-and-dish-covers.md) addressed a different problem: documentation under conditions of rapid cultural change [[5]](#ref-5). He framed the article explicitly as a record of what remained, acknowledging that the account "would have been far more interesting" had it been compiled seventy to eighty years earlier, before the replacement of traditional rotan fibres with cheap crochet cotton and before the isolation of riverine communities was broken by trade networks [[5, p. 128]](#ref-5). The historical problem he identified was twofold: material substitution had altered the quality and character of the work, and a small number of production centres—principally [Trengganu](./terengganu.md) on the east coast and the Kuala Sungei Bahru area in [Malacca](./melaka.md) on the west—had come to dominate the market, their products spreading at low prices and displacing local variants [[5, pp. 128]](#ref-5). [Gibson-Hill](./carl-alexander-gibson-hill.md) documented approximately nine hat types and ten dish-cover types still in current use across the peninsula, noting the consistent gendered division of [labour](./labour.md): [hats](./hats.md) were normally sewn by men, dish-covers plaited by women [[5, p. 131]](#ref-5).
 
@@ -81,10 +81,10 @@ The corpus also reveals persistent debates. The question of Indian versus indige
 
 ### Pictorial
 
-- [B. Barnard](./b-barnard.md) (2021). [A Penang Portfolio](./a-[penang](./penang.md)-portfolio.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 94: 145–158
+- [B. Barnard](./b-barnard.md) (2021). [A Penang Portfolio](./a-penang-portfolio.md). *JMBRAS* 94: 145–158
 - [J.S. Bastin](./john-bastin.md) and [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1958). [Five early watercolour sketches of Penang & Malacca. J. Bastin and C.A. Gibson-Hill](./five-early-watercolour-sketches-of-penang-malacca-j-bastin-a.md). *JMBRAS* 31: 163–171
 - [P.B.R. Carey](./pbr-carey.md) (1982). [Raden Saleh, Dipanagara and the painting of the capture of Dipanagara at Magelang (28 March 1830](./raden-saleh-dipanagara-and-the-painting-of-the-capture-of-di.md). *JMBRAS* 55: 1–25
-- [H.F. Pearson](./hf-pearson.md) (1953). [Singapore from the sea, June 1823: notes on a recently discovered sketch attributed to Lt. Philip Jackson](./singapore-from-the-sea-june-1823-notes-on-a-recently-discove.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 26: 43–55
+- [H.F. Pearson](./hf-pearson.md) (1953). [Singapore from the sea, June 1823: notes on a recently discovered sketch attributed to Lt. Philip Jackson](./singapore-from-the-sea-june-1823-notes-on-a-recently-discove.md). *JMBRAS* 26: 43–55
 
 ### Sculpture and artefacts
 
@@ -96,7 +96,7 @@ The corpus also reveals persistent debates. The question of Indian versus indige
 - [Tom Harrisson](./tom-harrisson.md) (1973). [Stone sculptures from south-west Borneo (Kalimantan Barat](./stone-sculptures-from-south-west-borneo-kalimantan-barat.md). *JMBRAS* 46(2): 179–184
 - [E. Edwards](./e-edwards.md) et al. (1980). [Analysis of gold artefacts from the Kota Cina site, near Medan, Sumatra (with appendices). A. Manning, E](./analysis-of-gold-artefacts-from-the-kota-cina-site-near-meda.md). *JMBRAS* 53(2): 102–116
 - [O’Connor, S.J](./sj-oconnor.md). Satingphra sculpture: dating. MB 39(1)
-- [S.J. O'Connor](./sj-oconnor.md) (1968). [The Takuapa Vishnu: a further note](./the-takuapa-[vishnu](./vishnu.md)-a-further-note.md). *JMBRAS* 41: 205–207
+- [S.J. O'Connor](./sj-oconnor.md) (1968). [The Takuapa Vishnu: a further note](./the-takuapa-vishnu-a-further-note.md). *JMBRAS* 41: 205–207
 - [S.J. O'Connor](./sj-oconnor.md) (1982). [Ancient sculptures from Tambon Na San, Nakhon Si Thammarat Province, Peninsular Thailand](./ancient-sculptures-from-tambon-na-san-nakhon-si-thammarat-pr.md). *JMBRAS* 55(2): 60–61
 - [Mubin Sheppard](./mubin-sheppard.md) (1994). [Malay woodcarving and the new pulpit in the National Mosque](./malay-woodcarving-and-the-new-pulpit-in-the-national-mosque.md). *JMBRAS* 67: 95–97
 - [W.W. Skeat](./walter-william-skeat.md) (1949). [The Malay boat-shaped puan](./the-malay-boat-shaped-puan.md). *JMBRAS* 22: 180–181
@@ -104,7 +104,7 @@ The corpus also reveals persistent debates. The question of Indian versus indige
 - [M.C. Subhadradis Diskul](./mc-subhadradis-diskul.md) (1980). [Chedi at Wat Keo, Chaiya, Suratthani](./chedi-at-wat-keo-chaiya-suratthani.md). *JMBRAS* 53(2): 1–4
 - [J.C. Swayne](./jc-swayne.md) (1933). [Rejang baskets from Sarawak](./rejang-baskets-from-sarawak.md). *JMBRAS* 11(2): 185–189
 - [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1949). [The Sambas finds in relation to the problems of Indo-Malaysian art development](./the-sambas-finds-in-relation-to-the-problems-of-indo-malaysi.md). *JMBRAS* 22(4): 23–32
-- [Wales, H.G.Q](./horace-geoffrey-quaritch-wales.md). The Takuapa [Vishnu](./vishnu.md). MB 40(1)
+- [Wales, H.G.Q](./horace-geoffrey-quaritch-wales.md). The Takuapa Vishnu. MB 40(1)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [The Sundang and other Malaysian art motifs](./the-sundang-and-other-malaysian-art-motifs.md). *JMBRAS* 19(2): 238–241
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1917). [Foliated pattern in Malay carving and woodwork](./foliated-pattern-in-malay-carving-and-woodwork.md). *JSBRAS* 76: 73
 - [G.C. Woolley](./gc-woolley.md) (1932). [Murut basketwork](./murut-basketwork.md). *JMBRAS* 10: 23–29

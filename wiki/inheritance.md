@@ -61,7 +61,7 @@ Earlier contributions to the Society's literature include Taylor's own "Malay Fa
 ## MBRAS Sources
 
 - [E.N. Taylor](./en-taylor.md) (1948). [Inheritance in Negri Sembilan](./inheritance-in-negri-sembilan.md). *JMBRAS* 21(2): 41–130
-- [E.N. Taylor](./en-taylor.md) (1949). [Divorce and inheritance: Corrigenda](./divorce-and-inheritance-corrigenda.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 22: 194
+- [E.N. Taylor](./en-taylor.md) (1949). [Divorce and inheritance: Corrigenda](./divorce-and-inheritance-corrigenda.md). *JMBRAS* 22: 194
 
 ## References
 

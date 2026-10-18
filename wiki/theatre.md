@@ -55,7 +55,7 @@ A performance on the official birthday of a deity begins with a prologue: a than
 
 ## MBRAS Sources
 
-- Sheppard, M. Manora in [Kelantan](./kelantan.md). MB 46(1)
+- Sheppard, M. Manora in Kelantan. MB 46(1)
 - [Tan Sooi Beng](./tan-sooi-beng.md) (1984). [An introduction to the Chinese glove puppet theatre](./an-introduction-to-the-chinese-glove-puppet-theatre.md). *JMBRAS* 57: 40–56
 
 ## References

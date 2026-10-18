@@ -65,9 +65,9 @@ From the 1960s onward, the focus shifted toward textual criticism and material c
 - [H. Overbeck](./h-overbeck.md) (1926). [Malay manuscripts in Germany](./malay-manuscripts-in-germany.md). *JMBRAS* 4(2): 233–259
 - [Ph. S. van Ronkel](./ph-s-van-ronkel.md) (1922). [A Tamil Malay manuscript](./a-tamil-malay-manuscript.md). *JSBRAS* 85: 29–35
 - [W.G. Shellabear](./william-girdlestone-shellabear.md) (1898). [An account of some of the oldest Malay Mss. now extant](./an-account-of-some-of-the-oldest-malay-mss-now-extant.md). *JSBRAS* 31: 107–151
-- [Tol, R](./r-tol.md). Husin bin Ismail, [Bugis](./bugis.md) scribe. MB 93(1)
+- [Tol, R](./r-tol.md). Husin bin Ismail, Bugis scribe. MB 93(1)
 - [H.F. O'B. Traill](./hf-ob-traill.md) (1982). [The lost manuscript of the Hikayat Abdullah “Munshi”](./the-lost-manuscript-of-the-hikayat-abdullah-munshi.md). *JMBRAS* 55(2): 126–134
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1938). [The date, authorship, contents and some new Mss. of the Malay romance of Alexander the Great](./the-date-authorship-contents-and-some-new-mss-of-the-malay-r.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 16(2): 1–23
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1938). [The date, authorship, contents and some new Mss. of the Malay romance of Alexander the Great](./the-date-authorship-contents-and-some-new-mss-of-the-malay-r.md). *JMBRAS* 16(2): 1–23
 - [Winstedt, R.O](./richard-olaf-winstedt.md). Malay Manuscripts in London, Brussels and the Hague. SB 82
 
 ## References

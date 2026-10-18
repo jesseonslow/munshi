@@ -64,7 +64,7 @@ Several records in the Society's collection—Alfred's 1966 annotated bibliograp
 - [Ishak bin Ahmad](./ishak-bin-ahmad.md) (1941). [Malay fishermen’s superstitions](./malay-fishermens-superstitions.md). *JMBRAS* 19: 131–136
 - [T.W. Burdon](./tw-burdon.md) et al. (1954). [Papers on Malayan fishing methods. T.W. Burdon and M.L. Parry. Monographs on Malay subjects, No 2](./papers-on-malayan-fishing-methods-tw-burdon-and-ml-parry-mon.md). *JMBRAS* 27(2): 1–180
 - [Mubin Sheppard](./mubin-sheppard.md) (1995). [A note on the fishing industry in Kelantan, 1933](./a-note-on-the-fishing-industry-in-kelantan-1933.md). *JMBRAS* 68(2): 7–8
-- [G. Sivalingam](./g-sivalingam.md) (1986). [The fishing economy of Malaysia 1955–1975](./the-fishing-economy-of-malaysia-19551975.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 59(2): 51–80
+- [G. Sivalingam](./g-sivalingam.md) (1986). [The fishing economy of Malaysia 1955–1975](./the-fishing-economy-of-malaysia-19551975.md). *JMBRAS* 59(2): 51–80
 
 ## References
 

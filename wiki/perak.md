@@ -108,9 +108,9 @@ The mid-twentieth century saw a turn toward historiographical reconstruction. Gu
 ### History
 
 - [Abdul Karim bin Bagoo](./abdul-karim-bin-bagoo.md) (1962). [The origin and development of the Malay States Guides](./the-origin-and-development-of-the-malay-states-guides.md). *JMBRAS* 35: 51–94
-- [Abdurrazzaq Lubis](./abdur-razzaq-lubis.md). Raja Bilah and the [Mandailings](./mandailings.md). Monograph 35
+- [Abdurrazzaq Lubis](./abdur-razzaq-lubis.md). Raja Bilah and the Mandailings. Monograph 35
 - [E.W. Birch](./ew-birch.md) (1910). [The taking over from Siam of part of Reman or Rahman](./the-taking-over-from-siam-of-part-of-reman-or-rahman.md). *JSBRAS* 54: 147–155
-- [Butcher, J.G](./jg-butcher.md). The anti-[gambling](./gambling.md) petition in Perak, 1905. MB 56(1)
+- [Butcher, J.G](./jg-butcher.md). The anti-gambling petition in Perak, 1905. MB 56(1)
 - [A. Ceridwen](./a-ceridwen.md) (2001). [The Silsilah Raja-Raja Perak, a historical and literary investigation into the political significance of a Malay court genealogy](./the-silsilah-raja-raja-perak-a-historical-and-literary-inves.md). *JMBRAS* 74(2): 23–129
 - [W. Cheah](./w-cheah.md) (1991). [Letters from exile: correspondence of Sultan Abdullah from Seychelles and Mauritius](./letters-from-exile-correspondence-of-sultan-abdullah-from-se.md). *JMBRAS* 64: 33–74
 - Murder of J.W.W. Birch. MB 71(1)
@@ -129,17 +129,17 @@ The mid-twentieth century saw a turn toward historiographical reconstruction. Gu
 - [Kratoska, P.H.](./paul-h-kratoska.md) Selangor and Perak in 1942. MB 88(1)
 - H. Low and [E. Sadka](./e-sadka.md) (1954). [The journal of Sir Hugh Low, 1877. . Sadka](./the-journal-of-sir-hugh-low-1877-sadka.md). *JMBRAS* 27(4): 1–108
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) and [H.A.L. Luckham](./hal-luckham.md) (1950). [The cannon at Pulau Aur](./the-cannon-at-pulau-aur.md). *JMBRAS* 23: 139–142
-- Anon. [Maxwell, W.E. Dutch in Perak](./mbras-reprint-15.md). *Reprint* 15 and SB 10
-- Anon. [Maxwell, W.E. Perak and Penang in 1829](./mbras-reprint-15.md). *Reprint* 15 and SB 15
-- Anon. [Maxwell, W.E. English in Perak in mid 19th century](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Dutch in Perak. *Reprint* 15 and SB 10
+- Anon. Maxwell, W.E. Perak and Penang in 1829. *Reprint* 15 and SB 15
+- Anon. Maxwell, W.E. English in Perak in mid 19th century. *Reprint* 15
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1878). [Notes on two Perak manuscripts](./notes-on-two-perak-manuscripts.md). *JSBRAS* 2: 183–193
 - [R.O. Winstedt](./richard-olaf-winstedt.md) and [R.J. Wilkinson](./richard-james-wilkinson.md) (1974). [A History of Perak](./a-history-of-perak.md). ** : 226
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1882). [A journey on foot to the Patani frontier in 1876; being a journal kept an expedition undertaken to capture Datoh Maharaja Lela of Perak](./a-journey-on-foot-to-the-patani-frontier-in-1876-being-a-jou.md). *JSBRAS* 9: 1–67
 - [R.O. Winstedt](./richard-olaf-winstedt.md) and [R.J. Wilkinson](./richard-james-wilkinson.md) (1974). [A History of Perak](./a-history-of-perak.md). ** : 226
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. Perak and Penang in 1829](./mbras-reprint-15.md). *Reprint* 15 and SB 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Perak and Penang in 1829. *Reprint* 15 and SB 15
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1883). [Dutch occupation of the Dindings, etc](./dutch-occupation-of-the-dindings-etc.md). *JSBRAS* 11: 169–170
 - [E.M. Merewether](./em-merewether.md) (1891). [Outline of the history of the Dindings from the 17th century to the present time](./outline-of-the-history-of-the-dindings-from-the-17th-century.md). *JSBRAS* 23: 35–47
-- Mohamed Hashim bin Sam Abdul Latiff. Identity of [Ngah Jabor](./mohamed-jabor-bin-bardot.md). MB 53(2)
+- Mohamed Hashim bin Sam Abdul Latiff. Identity of Ngah Jabor. MB 53(2)
 - [George L. Peet](./george-l-peet.md) (2017). [A Journal in the Federal Capital](./a-journal-in-the-federal-capital.md). ** : 180
 - [Pek Wee Chuen](./pek-wee-chuen.md) (2021). [The Kong-Moon System in Larut: Chinese Social Relationships in Nineteenth-Century Perak](./the-kong-moon-system-in-larut-chinese-social-relationships-i.md). *JMBRAS* 94: 25–50
 - [Patrick Sullivan](./patrick-sullivan.md) (1982). [Social Relations of Dependence in a Malay State: 19th Century Perak](./social-relations-of-dependence-in-a-malay-state-19th-century-perak.md). ** : 102
@@ -151,8 +151,8 @@ The mid-twentieth century saw a turn toward historiographical reconstruction. Gu
 
 ### Antiquities
 
-- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). [Currency, Negri Sembilan](./currency-negri-sembilan.md). *JSBRAS* 18: 356–357
-- Anon. [Hale, A. Stone age in Perak](./mbras-reprint-15.md). *Reprint* 15
+- [R.N. Bland](./rn-bland.md) and [Hale A](./hale-a.md) (1886). Currency, Negri Sembilan. *JSBRAS* 18: 356–357
+- Anon. Hale, A. Stone age in Perak. *Reprint* 15
 - [Hale, A](./hale-a.md). [Harrower, G](./harrower-g.md). Skeletal remains from the Kuala Selinsing excavations in Perak. MB 11(2)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [The Perak site of the Sailendra empire](./the-perak-site-of-the-sailendra-empire.md). *JMBRAS* 19(2): 242
 
@@ -180,7 +180,7 @@ The mid-twentieth century saw a turn toward historiographical reconstruction. Gu
 ### Rulers and chiefs
 
 - [Anon](./anon-and-unidentifiable-initials.md) (1907). [List of graveyards of the late Sultans of Perak](./list-of-graveyards-of-the-late-sultans-of-perak.md). *JSBRAS* 48: 97–106
-- Anon. [Maxwell, W.E. Titles and offices in Perak](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. Titles and offices in Perak. *Reprint* 15
 - [R.O. Winstedt](./richard-olaf-winstedt.md) and [R.J. Wilkinson](./richard-james-wilkinson.md) (1974). [A History of Perak](./a-history-of-perak.md). ** : 226
 - [Mat Som](./mat-som.md) and [To' Muda Orang Kaya Besar](./to-muda-orang-kaya-besar.md) (1951). [The Pancha Persada. To’ Muda Orang Kaya Besar and Mat Som](./the-pancha-persada-to-muda-orang-kaya-besar-and-mat-som.md). *JMBRAS* 24(3): 147–149
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1918). [Some Perak pedigrees](./some-perak-pedigrees.md). *JSBRAS* 79: 55–62

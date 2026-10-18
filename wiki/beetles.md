@@ -60,15 +60,15 @@ Throughout this period, the Society's journal served as the primary channel for 
 - [Bishop, C.F](./cf-bishop.md). _Asphidomorpha miliara_. SB 33
 - [Hale A](./hale-a.md) (1890). [Coconut beetles](./coconut-beetles.md). *JSBRAS* 22: 429
 - [W. Horn](./w-horn.md) (1908). [Two new species of Cicindela (Tiger beetles) from Borneo](./two-new-species-of-cicindela-tiger-beetles-from-borneo.md). *JSBRAS* 50: 99–102
-- [H.N. Ridley](./henry-nicholas-ridley.md) (1901). [Rambong beetle](./rambong-beetle.md). *JSBRAS* 36: 138–139
+- [H.N. Ridley](./henry-nicholas-ridley.md) (1901). Rambong beetle. *JSBRAS* 36: 138–139
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1902). [Malay tiger-beetles](./malay-tiger-beetles.md). *JSBRAS* 38: 129–131
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1889). [Report on the destruction of coco-nut palms by beetles](./report-on-the-destruction-of-coco-nut-palms-by-beetles.md). *JSBRAS* 20: 1–11
 - [R.S. Shelford](./rs-shelford.md) (1906). [{Note on the life-history of the Cicindelid beetle, Collyris emarginatus, Dej.](./note-on-the-life-history-of-the-cicindelid-beetle-collyris-e.md). *JSBRAS* 45: 283–284
-- [R. Kleine](./r-kleine.md) (1923). [New Brenthidae from the Raffles Museum, with remarks on the Brenthid fauna of the Malay Peninsula](./new-brenthidae-from-the-raffles-museum-with-remarks-on-the-b.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 1(2): 271–281
+- [R. Kleine](./r-kleine.md) (1923). [New Brenthidae from the Raffles Museum, with remarks on the Brenthid fauna of the Malay Peninsula](./new-brenthidae-from-the-raffles-museum-with-remarks-on-the-b.md). *JMBRAS* 1(2): 271–281
 
 ## References
 
-1. <span id="ref-1"></span> H.N. Ridley (1901). [Rambong beetle](./rambong-beetle.md) *JSBRAS* 36: 138–139. <a href="https://www.jstor.org/stable/41560972" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
+1. <span id="ref-1"></span> H.N. Ridley (1901). Rambong beetle *JSBRAS* 36: 138–139. <a href="https://www.jstor.org/stable/41560972" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
 2. <span id="ref-2"></span> H.N. Ridley (1902). [Malay tiger-beetles](./malay-tiger-beetles.md) *JSBRAS* 38: 129–131. <a href="https://www.jstor.org/stable/41560520" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
 3. <span id="ref-3"></span> H.N. Ridley (1889). [Report on the destruction of coco-nut palms by beetles](./report-on-the-destruction-of-coco-nut-palms-by-beetles.md) *JSBRAS* 20: 1–11.
 4. <span id="ref-4"></span> R. Kleine (1923). [New Brenthidae from the Raffles Museum, with remarks on the Brenthid fauna of the Malay Peninsula](./new-brenthidae-from-the-raffles-museum-with-remarks-on-the-b.md) *JMBRAS* 1(2): 271–281. <a href="https://www.jstor.org/stable/41585388" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>

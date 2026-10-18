@@ -58,8 +58,8 @@ A further dimension emerges from the broader scholarly ecosystem in which these 
 - [O’Sullivan, L](./l-osullivan.md). The Anglo-Chinese College and the early Singapore Institution. MB 61(2)
 - [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1990). [Tertiary education in Malaya: policy and practice, 1905–1962](./tertiary-education-in-malaya-policy-and-practice-19051962.md). *JMBRAS* 63: 1–14
 - [Wang Gungwu](./wang-gungwu.md) (1958). [The University of Malaya Archaeological Society’s survey of Central Kedah in May 1958](./the-university-of-malaya-archaeological-societys-survey-of-c.md). *JMBRAS* 31: 220–223
-- [H.E. Wilson](./he-wilson.md) (1972). [An abortive plan for an Anglo-Chinese College in Singapore](./an-abortive-plan-for-an-anglo-chinese-college-in-singapore.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 45(2): 97–109
-- Wing Choo Ming. Indonesian [Peranakan](./peranakan.md) literature: UKM collection. MB 51(1)
+- [H.E. Wilson](./he-wilson.md) (1972). [An abortive plan for an Anglo-Chinese College in Singapore](./an-abortive-plan-for-an-anglo-chinese-college-in-singapore.md). *JMBRAS* 45(2): 97–109
+- Wing Choo Ming. Indonesian Peranakan literature: UKM collection. MB 51(1)
 
 ## References
 

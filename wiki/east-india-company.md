@@ -70,7 +70,7 @@ The archival base for this body of literature remains the India Office Records a
 - [Anon](./anon-and-unidentifiable-initials.md). Letter of introduction to East India Company Agent, 1614. SB 54
 - [R.S. Morel](./rs-morel.md) (2017). [Words of majesty: a brief history of royal correspondence between England and Asia, 1600–1858](./words-of-majesty-a-brief-history-of-royal-correspondence-bet.md). *JMBRAS* 90: 1–27
 - [F. Andrew Smith](./f-andrew-smith.md) (2023). [Mercantile Life in Early 19th Century Southeast Asia: The Ross Brothers](./mercantile-life-in-early-19th-century-southeast-asia-the-ros.md). *JMBRAS* 96(2): 49–72
-- [Tan Yeok-Seong](./tan-yeok-seong.md) (1949). [The incense burner from the Sambas treasures](./the-incense-burner-from-the-sambas-treasures.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 22(4): 19–22
+- [Tan Yeok-Seong](./tan-yeok-seong.md) (1949). [The incense burner from the Sambas treasures](./the-incense-burner-from-the-sambas-treasures.md). *JMBRAS* 22(4): 19–22
 
 ## References
 

@@ -65,9 +65,9 @@ The geographic scope of the records is limited to Singapore and Perak, with the 
 ## MBRAS Sources
 
 - [N.B. Dennys](./nicholas-belfield-dennys.md) (1882). [Flowering banana](./flowering-banana.md). *JSBRAS* 9: 163
-- [Anon](./anon-and-unidentifiable-initials.md). [Maxwell, W.E. Ketiar](./mbras-reprint-15.md). *Reprint* 15
+- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Ketiar. *Reprint* 15
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1909). [Fruit of Burbidgea](./fruit-of-burbidgea.md). *JSBRAS* 53: 175–176
-- [L. Wray](./l-wray.md) (1887). [Summary of the report on the pomeloe moth](./summary-of-the-report-on-the-pomeloe-moth.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 19: 83–86
+- [L. Wray](./l-wray.md) (1887). [Summary of the report on the pomeloe moth](./summary-of-the-report-on-the-pomeloe-moth.md). *JSBRAS* 19: 83–86
 
 ## References
 

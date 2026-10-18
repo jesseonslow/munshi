@@ -53,7 +53,7 @@ Laidlaw's survey establishes a working taxonomy for the Zygoptera of the Malaysi
 
 ## Context
 
-- Laidlaw was a British entomologist working in the colonial scientific establishment; his specimens derive from collectors operating under the administrative infrastructure of British [Malaya](./malaya.md) (e.g., Waterstradt, Chasen, Annandale), and the paper reflects the museum-based, collection-driven methodology typical of early twentieth-century colonial [natural history](./natural-[history](./history.md).md).
+- Laidlaw was a British entomologist working in the colonial scientific establishment; his specimens derive from collectors operating under the administrative infrastructure of British [Malaya](./malaya.md) (e.g., Waterstradt, Chasen, Annandale), and the paper reflects the museum-based, collection-driven methodology typical of early twentieth-century colonial [natural history](./natural-history.md).
 - The study draws primarily on the British Museum (Natural History) collections and the [Raffles](./stamford-raffles.md) Museum, [Singapore](./singapore.md), with field material from the Peninsula, Borneo, and Sumatra. Its historiographical contribution lies in providing one of the first comprehensive, regionally bounded treatments of Malaysian damselflies, establishing generic and species-group concepts still referenced in subsequent odonate [literature](./literature.md).
 
 ## References

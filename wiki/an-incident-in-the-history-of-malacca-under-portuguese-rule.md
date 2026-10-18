@@ -25,7 +25,7 @@ publication_type: reprint
 
 # An incident in the history of Malacca under Portuguese rule
 
-B. S. Mee's 1928 contribution to the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* is a reprint of a passage from the 1664 English translation (by Sir Peter Wyche) of Jacinto Freire de Andrade's Portuguese biography of Dom John de Castro, the Fourth Vice-Roy of [India](./india.md) (1542–1548). The passage recounts a naval crisis at [Portuguese Malacca](./portuguese-[malacca](./melaka.md).md) in the 1540s, in which a night raid by the King of Achem, a subsequent fleet engagement off Queda ([Kedah](./kedah.md)), and a deceptive diplomatic overture by a confederation of [Malay](./malay.md) rulers were all resolved in favour of the Portuguese garrison.
+B. S. Mee's 1928 contribution to the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* is a reprint of a passage from the 1664 English translation (by Sir Peter Wyche) of Jacinto Freire de Andrade's Portuguese biography of Dom John de Castro, the Fourth Vice-Roy of [India](./india.md) (1542–1548). The passage recounts a naval crisis at [Portuguese Malacca](./portuguese-malacca.md) in the 1540s, in which a night raid by the King of Achem, a subsequent fleet engagement off Queda ([Kedah](./kedah.md)), and a deceptive diplomatic overture by a confederation of [Malay](./malay.md) rulers were all resolved in favour of the Portuguese garrison.
 
 ## Summary
 

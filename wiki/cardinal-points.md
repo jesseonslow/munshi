@@ -65,8 +65,8 @@ The Javanese influence documented by Rentse in the medicine men's vocabulary of 
 - [Douglas, F.W](./fw-douglas.md). Points of the compass in Brunei Malay. SB 85
 - [Hamilton, A.W](./hamilton-aw.md). Points of the compass in Kedah. SB 86
 - [J.L. Humphreys](./jl-humphreys.md) (1926). [note on the north and south points of the compass in Kedah and Trengganu](./note-on-the-north-and-south-points-of-the-compass-in-kedah-a.md). *JMBRAS* 4: 133–135
-- [Moulton, J.C.](./john-coney-moulton.md) Points of the compass in [Brunei](./brunei.md) Malay. SB 83
-- [A. Rentse](./a-rentse.md) (1933). [The points of the compass in Kelantan](./the-points-of-the-compass-in-kelantan.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 11(2): 252
+- [Moulton, J.C.](./john-coney-moulton.md) Points of the compass in Brunei Malay. SB 83
+- [A. Rentse](./a-rentse.md) (1933). [The points of the compass in Kelantan](./the-points-of-the-compass-in-kelantan.md). *JMBRAS* 11(2): 252
 
 ## References
 

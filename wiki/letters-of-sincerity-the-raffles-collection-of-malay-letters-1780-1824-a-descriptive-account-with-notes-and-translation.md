@@ -42,24 +42,24 @@ Ahmat Adam was born in [Melaka](./melaka.md) on 24 March 1941 and is one of Mala
 - Note on Orthography
 - Introduction
 1. PART I Letters from the Malay Peninsula
-	- I. The [Kedah](./kedah.md) Letters
-	- II. The [Penang](./penang.md) Letters
-	- III. The [Perak](./perak.md) Letter
-	- IV. The Pedas and [Rembau](./rembau.md) Letters
+	- I. The Kedah Letters
+	- II. The Penang Letters
+	- III. The Perak Letter
+	- IV. The Pedas and Rembau Letters
 1. PART II Letters from the Johor-Riau-Lingga Kingdom
-	- V. The [Johor](./johor.md) and [Singapore](./singapore.md) Letters
+	- V. The Johor and Singapore Letters
 	- VI. The Riau Letters
 	- VII. The Lingga Letters
-1. PART III: Letters from [Sumatra](./sumatra.md)
+1. PART III: Letters from Sumatra
 	- VIII. The Siak Letters
 	- IX. The Jambi Letter
-	- X. The [Palembang](./palembang.md) Letters
-	- XI. The [Aceh](./aceh.md) Letter
+	- X. The Palembang Letters
+	- XI. The Aceh Letter
 1. PART IV: Letters from Kalimantan
 	- XII. The Pontianak Letters
 	- XIII. The Sambas Letter
 	- XIV. The Banjarmasin Letter
-1. PART V: Letters from [Java](./java.md)
+1. PART V: Letters from Java
 	- XV. The Banten Letters
 	- XVI. The Cirebon Letters
 	- XVII. Haji Mohali's Letter

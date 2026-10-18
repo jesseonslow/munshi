@@ -51,7 +51,7 @@ Winstedt's definitive contribution is the establishment of this Batavian manuscr
 
 ## Context
 
-- Winstedt (C.M.G., D.Litt.) was a senior colonial administrator in the [Straits Settlements](./straits-settlements.md) and a leading scholar of [Malay literature](./malay-[literature](./literature.md).md); his editorial role here is that of a philologist making a manuscript accessible to the English-speaking scholarly community, with the English summary serving as a guide to the Jawi text rather than as an independent historical argument.
+- Winstedt (C.M.G., D.Litt.) was a senior colonial administrator in the [Straits Settlements](./straits-settlements.md) and a leading scholar of [Malay literature](./malay-literature.md); his editorial role here is that of a philologist making a manuscript accessible to the English-speaking scholarly community, with the English summary serving as a guide to the Jawi text rather than as an independent historical argument.
 - The primary archival source is the Batavian Society (Bataviaasch Genootschap) manuscript collection, specifically the von de Wall collection; Winstedt cross-references the *Tuhfat al-Nafis* and Wilkinson's 1931 [JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) article on the early Bugis period.
 
 ## References

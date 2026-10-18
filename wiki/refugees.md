@@ -49,7 +49,7 @@ The records available to the Society's literature thus document a trajectory fro
 ## MBRAS Sources
 
 - [Dorothy Thatcher](./dorothy-thatcher.md) and [Robert Cross](./robert-cross.md) (1993). [Refugee from the Japanese](./refugee-from-the-japanese.md). ** : 184
-- [R. Nakamura](./r-nakamura.md) (2020). [Food and ethnic identity in the Cham refugee community in Malaysia](./food-and-ethnic-identity-in-the-cham-refugee-community-in-ma.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 93(2): 153–64
+- [R. Nakamura](./r-nakamura.md) (2020). [Food and ethnic identity in the Cham refugee community in Malaysia](./food-and-ethnic-identity-in-the-cham-refugee-community-in-ma.md). *JMBRAS* 93(2): 153–64
 
 ## References
 

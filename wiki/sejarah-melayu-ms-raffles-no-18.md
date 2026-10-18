@@ -32,7 +32,7 @@ This is a New Rumi Edition of the <i>Sejarah Melayu</i> which has been transli
 1. Sejarah Melayu: Masalah versi-versi yang lain
 1. An Outline of the Malay Annals contained in Raffles MS. No. 18. (Reprinted from JMBRAS Vol. 16. Pt. 3. December 1938)
 1. The Date, Author and Identity of the Original Draft of the Malay Annal
-1. The Preface of The [Malay Annals](./malay-annals.md) (Ibid 1938)
+1. The Preface of The Malay Annals (Ibid 1938)
 1. Teks/Text of Raffles MS No. 18.
 
 Transcribed from the original Jawi manuscript into New Romanised Malay script

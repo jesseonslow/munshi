@@ -76,7 +76,7 @@ The records also reveal a consistent pattern of firsts and rarities: the first r
 - [Hanitsch R](./hanitsch-r.md) (1902). [On the parthogenetic breeding of Eurycnema herculanea, Charpentier](./on-the-parthogenetic-breeding-of-eurycnema-herculanea-charpe.md). *JSBRAS* 38: 35–38
 - [Moulton, J.C.](./john-coney-moulton.md) List of Bornean Cicadidae. SB 57
 - [D.H. Murphy](./dh-murphy.md) (1965). [Tullbergia (Stenaphorura) gibsoni n. sp. (Collembola, Onychiuridae) from grass land soils in Singapore](./tullbergia-stenaphorura-gibsoni-n-sp-collembola-onychiuridae.md). *JMBRAS* 38(2): 22–25
-- [Haviland G.F](./haviland-gf.md) and [H.N. Ridley](./henry-nicholas-ridley.md) (1894). [Notes on an infant maias](./notes-on-an-infant-maias.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 26: 204–206
+- [Haviland G.F](./haviland-gf.md) and [H.N. Ridley](./henry-nicholas-ridley.md) (1894). [Notes on an infant maias](./notes-on-an-infant-maias.md). *JSBRAS* 26: 204–206
 
 ## References
 

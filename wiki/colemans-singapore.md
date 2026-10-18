@@ -32,7 +32,7 @@ George Drumgoole Coleman (1795 – 1844) arrived in [Singapore](./singapore.md) 
 
 1. Introduction
 1. Coleman’s early life
-1. Coleman in Calcutta and [Batavia](./jakarta.md)
+1. Coleman in Calcutta and Batavia
 1. Coleman returns to Singapore
 1. Coleman the Surveyor
 1. No. 3 Coleman Street

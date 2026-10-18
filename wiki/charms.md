@@ -75,9 +75,9 @@ Across the full span of the record, no single comprehensive treatment of charms 
 - [G.T. MacBryan](./gt-macbryan.md) and [Muhammad Yusof Shibli](./muhammad-yusof-shibli.md) (1947). [Two Brunei charms. Tr G.T. MacBryan and Mohd. Yusof Shibli](./two-brunei-charms-tr-gt-macbryan-and-mohd-yusof-shibli.md). *JMBRAS* 20(2): 48–59
 - [Maxwell, W.G.](./sir-william-george-maxwell.md) _Mantra gajah_. SB 45 and 49
 - [A. Rentse](./a-rentse.md) (1931). [Malay charms, Kelantan](./malay-charms-kelantan.md). *JMBRAS* 9: 146–157
-- [Topley, M](./m-topley.md). Paper charms and prayer sheets in [Chinese](./chinese.md) worship. MB 26(1)
+- [Topley, M](./m-topley.md). Paper charms and prayer sheets in Chinese worship. MB 26(1)
 - [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (1952). [Some Malay and aboriginal charms and methods of measuring weapons](./some-malay-and-aboriginal-charms-and-methods-of-measuring-we.md). *JMBRAS* 25: 56–61
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1922). [A Malay pantheist charm](./a-malay-pantheist-charm.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 86: 261–267
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1922). [A Malay pantheist charm](./a-malay-pantheist-charm.md). *JSBRAS* 86: 261–267
 
 ## References
 

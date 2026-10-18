@@ -99,12 +99,12 @@ More recent work has continued to challenge established narratives. Reece's 2008
 ### Antiquities
 
 - [Harrisson B](./harrisson-b.md) and [Tom Harrisson](./tom-harrisson.md) (1968). [Magala – a series of Neolithic and Metal Age burial grottos at Sekaloh, Niah, Sarawak](./magala-a-series-of-neolithic-and-metal-age-burial-grottos-at.md). *JMBRAS* 41(2): 148–175
-- [J.C. Moulton](./john-coney-moulton.md) (1922). [Hindu image from Sarawak](./hindu-image-from-sarawak.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 85: 210–211
+- [J.C. Moulton](./john-coney-moulton.md) (1922). [Hindu image from Sarawak](./hindu-image-from-sarawak.md). *JSBRAS* 85: 210–211
 - [Shelford, R.S](./rs-shelford.md). Fossil tooth from Bau, Upper Sarawak. SB 32
 
 ### Description and travel
 
-- Brooke, C.J. A trip to the source of the Sarawak River and Bengkarum [mountains](./mountains.md). SB 60
+- Brooke, C.J. A trip to the source of the Sarawak River and Bengkarum mountains. SB 60
 - [N. Denison](./n-denison.md) (1882). [Journal (from 29th April to 25th May, 1872) when on a trip from Sarawak to Meri, on the north-west coast of Borneo in the Brunei territory](./journal-from-29th-april-to-25th-may-1872-when-on-a-trip-from.md). *JSBRAS* 10: 173–188
 - [B. Mulder](./b-mulder.md) and [J.Hewitt](./jhewitt.md) (1911). [Two religious ceremonies in vogue among the Milanos of Sarawak](./two-religious-ceremonies-in-vogue-among-the-milanos-of-saraw.md). *JSBRAS* 57: 171–181
 - Hewitt, J. [Head pressing amongst the Milanos of Sarawak](./head-pressing-amongst-the-milanos-of-sarawak.md). SB 60

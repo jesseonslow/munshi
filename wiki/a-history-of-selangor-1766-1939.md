@@ -40,7 +40,7 @@ John Michael Gullick was born in February 1916 into an affluent Bristol [family]
   1. Civil War and British Intervention
   1. Selangor after the War
   1. A Modern Structure
-  1. The Development of [Agriculture](./agriculture.md)
+  1. The Development of Agriculture
   1. State Capital
   1. A troubled Dynasty
   1. Into the Twentieth Century
@@ -48,7 +48,7 @@ John Michael Gullick was born in February 1916 into an affluent Bristol [family]
 - Appendices
   1. Rulers and Residents of Selangor
   1. The government of Selangor in the 19th century
-  1. [Malay](./malay.md) vernacular and Islamic [Education](./education.md)
+  1. Malay vernacular and Islamic Education
 - Glossary
 - Sources and Bibliography
 - [Index](./index.md)

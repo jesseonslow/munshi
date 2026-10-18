@@ -16,7 +16,7 @@ type: person
 generated: true
 ---
 
-Alfred Russel Wallace (1823–1913) was a Victorian naturalist and commercial collector whose eight-year expedition through the [Malay](./malay.md) Archipelago (1854–1862) yielded 125,660 [natural history](./natural-[history](./history.md).md) specimens, a body of work that has long been attributed to him as a solitary figure of scientific genius [[1]](#ref-1). Recent scholarship, however, has substantially revised this portrait, revealing Wallace as a quintessential Victorian collector-naturalist operating within the economic and social conditions of mid-nineteenth-century colonial [Southeast Asia](./southeast-asia.md), whose celebrated collection was assembled with the indispensable [labour](./labour.md) of a vast network of local people, hired assistants, and [European](./european.md) collaborators [[1]](#ref-1). His work in the region—spanning [Sarawak](./sarawak.md), the [Moluccas](./moluccas.md), [New Guinea](./new-guinea.md), and [Borneo](./borneo.md)—placed him at the centre of a complex web of collecting, identification, and publication that linked Welsh industrialists, Cambridge naturalists, and [Malay](./malay.md) island communities in a shared enterprise of [natural history](./natural-history.md) [[2]](#ref-2), [[3]](#ref-3), [[1]](#ref-1).
+Alfred Russel Wallace (1823–1913) was a Victorian naturalist and commercial collector whose eight-year expedition through the [Malay](./malay.md) Archipelago (1854–1862) yielded 125,660 [natural history](./natural-history.md) specimens, a body of work that has long been attributed to him as a solitary figure of scientific genius [[1]](#ref-1). Recent scholarship, however, has substantially revised this portrait, revealing Wallace as a quintessential Victorian collector-naturalist operating within the economic and social conditions of mid-nineteenth-century colonial [Southeast Asia](./southeast-asia.md), whose celebrated collection was assembled with the indispensable [labour](./labour.md) of a vast network of local people, hired assistants, and [European](./european.md) collaborators [[1]](#ref-1). His work in the region—spanning [Sarawak](./sarawak.md), the [Moluccas](./moluccas.md), [New Guinea](./new-guinea.md), and [Borneo](./borneo.md)—placed him at the centre of a complex web of collecting, identification, and publication that linked Welsh industrialists, Cambridge naturalists, and [Malay](./malay.md) island communities in a shared enterprise of [natural history](./natural-history.md) [[2]](#ref-2), [[3]](#ref-3), [[1]](#ref-1).
 
 ## Early Career and the Welsh Connection
 
@@ -54,10 +54,10 @@ Van Wyhe's 2018 synthesis brings these threads together, arguing that the persis
 
 ## MBRAS Sources
 
-- [M. Laverty](./m-laverty.md) (2013). [Three men and a bird – Motley, Dillwyn, Strickland, and Copsychus stricklandii – and an introduction to Bornean nature for Alfred Russel Wallace](./three-men-and-a-bird-motley-dillwyn-strickland-and-copsychus.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 86: 113–119
+- [M. Laverty](./m-laverty.md) (2013). [Three men and a bird – Motley, Dillwyn, Strickland, and Copsychus stricklandii – and an introduction to Bornean nature for Alfred Russel Wallace](./three-men-and-a-bird-motley-dillwyn-strickland-and-copsychus.md). *JMBRAS* 86: 113–119
 - [L.C. Rookmaaker](./lc-rookmaaker.md) and [John van Wyhe](./john-van-wyhe.md) (2012). [In Alfred Russel Wallace’s shadow: his forgotten assistant: Charles Allen (1839–1892](./in-alfred-russel-wallaces-shadow-his-forgotten-assistant-cha.md). *JMBRAS* 85(2): 17–54
 - [John van Wyhe](./john-van-wyhe.md) and [Gerrell M. Drawhorn](./gerrell-m-drawhorn.md) (2015). [‘I am Ali Wallace‘: The Malay Assistant of Alfred Russel Wallace](./i-am-ali-wallace.md). *JMBRAS* 88: 3-31
-- [John van Wyhe](./john-van-wyhe.md) (2018). [Wallace’s help: the many people who aided A. R. Wallace in the Malay archipelago](./wallaces-help-the-many-people-who-aided-a-r-wallace-in-the-m.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 91: 41–68
+- [John van Wyhe](./john-van-wyhe.md) (2018). [Wallace’s help: the many people who aided A. R. Wallace in the Malay archipelago](./wallaces-help-the-many-people-who-aided-a-r-wallace-in-the-m.md). *JMBRAS* 91: 41–68
 
 ## References
 

@@ -53,7 +53,7 @@ A recurring theme across the records is the difficulty of attribution and dating
 - [W.L. Abbott](./wl-abbott.md) (1904). [Human images among the Orang Mantong](./human-images-among-the-orang-mantong.md). *JSBRAS* 41: 128–129
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1955). [Six wooden images in the Cheng Hong Teng, Malacca](./six-wooden-images-in-the-cheng-hong-teng-malacca.md). *JMBRAS* 28: 173–179
 - [Tom Harrisson](./tom-harrisson.md) (1973). [Stone sculptures from south-west Borneo (Kalimantan Barat](./stone-sculptures-from-south-west-borneo-kalimantan-barat.md). *JMBRAS* 46(2): 179–184
-- [J.C. Moulton](./john-coney-moulton.md) (1922). [Hindu image from Sarawak](./hindu-image-from-sarawak.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 85: 210–211
+- [J.C. Moulton](./john-coney-moulton.md) (1922). [Hindu image from Sarawak](./hindu-image-from-sarawak.md). *JSBRAS* 85: 210–211
 
 ## References
 

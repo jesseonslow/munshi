@@ -147,12 +147,12 @@ For ethnographic study of [Orang Asli](./orang-asli.md), see [Orang Asli](./oran
 - [R. Needham](./r-needham.md) (1955). [A note on some Murut kinship terms](./a-note-on-some-murut-kinship-terms.md). *JMBRAS* 28: 159–161
 - [Needham, R](./r-needham.md). Ethnic classification: Kajang and Bahau considered. MB 28(1)
 - [R.S. Shelford](./rs-shelford.md) (1905). [An illustrated catalogue of the ethnographical collection of the Sarawak Museum](./an-illustrated-catalogue-of-the-ethnographical-collection-of.md). *JSBRAS* 43: 1–67
-- [Danny Wong Tze-ken](./danny-wong-tze-ken.md) (2022). [Three Skulls from Sabah in the Pitt Rivers Museum](./three-skulls-from-sabah-in-the-pitt-rivers-museum.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 95: 35–50
+- [Danny Wong Tze-ken](./danny-wong-tze-ken.md) (2022). [Three Skulls from Sabah in the Pitt Rivers Museum](./three-skulls-from-sabah-in-the-pitt-rivers-museum.md). *JMBRAS* 95: 35–50
 
 ### Fiji, Formosa, and Indo-China
 
 - [J. Dodd](./j-dodd.md) (1885). [A glimpse at the manners and customs of the Hill tribes of North Formosa](./a-glimpse-at-the-manners-and-customs-of-the-hill-tribes-of-n.md). *JSBRAS* 15: 69–78
-- Anon. Nationalities of the [Indo-China](./indo-china.md) region (_Burma Quarterly_). SB 16
+- Anon. Nationalities of the Indo-China region (_Burma Quarterly_). SB 16
 - [Thurston](./thurston.md) (1881). [Note {Fijians](./note-fijians.md). *JSBRAS* 8: 168–169
 
 
@@ -178,7 +178,7 @@ For ethnographic study of [Orang Asli](./orang-asli.md), see [Orang Asli](./oran
 
 ### Thailand
 
-- [Archaimbault, C](./c-archaimbault.md). Sam Sam of [Kedah](./kedah.md) and [Perlis](./perlis.md). MB 30(1)
+- [Archaimbault, C](./c-archaimbault.md). Sam Sam of Kedah and Perlis. MB 30(1)
 
 ## References
 

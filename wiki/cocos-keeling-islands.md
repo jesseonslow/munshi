@@ -58,7 +58,7 @@ The civilian eyewitness account of the 1914 battle, a three-page typescript date
 - [C. Clunies Ross](./c-clunies-ross.md) (2025). [Keeling Cocos Islands and the Destruction of the German Raider Emden in 1914. Facsimile reprint. With a note P. Kratoska](./keeling-cocos-islands-and-the-destruction-of-the-german-raid.md). *JMBRAS* 98: 91–98
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1947). [Notes on the Cocos-Keeling Islands](./notes-on-the-cocos-keeling-islands.md). *JMBRAS* 20(2): 140–202
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1948). [The island of North Keeling](./the-island-of-north-keeling.md). *JMBRAS* 21: 68–103
-- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1952). [Documents relating to John Clunies Ross, Alexander Hare, and the establishment of the colony on the Cocos-Keeling Islands](./documents-relating-to-john-clunies-ross-alexander-hare-and-t.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 25(4/5): 1–306
+- [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1952). [Documents relating to John Clunies Ross, Alexander Hare, and the establishment of the colony on the Cocos-Keeling Islands](./documents-relating-to-john-clunies-ross-alexander-hare-and-t.md). *JMBRAS* 25(4/5): 1–306
 - [Anon](./anon-and-unidentifiable-initials.md) (2011). [The Colourful Early History of the Cocos-Keeling Islands](./the-colourful-early-history-of-the-cocos-keeling-islands.md). ** : 306
 
 ## References

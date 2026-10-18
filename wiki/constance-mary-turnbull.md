@@ -41,7 +41,7 @@ Turnbull was a popular and helpful colleague who took a very modest view of her 
 
 ## MBRAS Sources
 
-- [J.M. Gullick](./john-michael-gullick.md) (2008). [Professor Mary Turnbull. Obituary](./professor-mary-turnbull-obituary.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 81(2): 99–101
+- [J.M. Gullick](./john-michael-gullick.md) (2008). [Professor Mary Turnbull. Obituary](./professor-mary-turnbull-obituary.md). *JMBRAS* 81(2): 99–101
 
 ## Bibliography
 - (1957) [Governor Blundell and Sir Benson Maxwell: a conflict of personalities](./governor-blundell-and-sir-benson-maxwell-a-conflict-of-perso.md). *JMBRAS* 30(1): 134–163

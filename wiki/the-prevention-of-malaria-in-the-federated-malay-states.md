@@ -38,7 +38,7 @@ Sir Malcolm Watson (1873 — 1955) was born in Cathcart, a neighbourhood of Glas
 
 - Introduction
 - Town of Klang from 1900 to 1909
-- Port [Swettenham](./swettenham.md) from 1900 to 1909
+- Port Swettenham from 1900 to 1909
 - Results of Drainage of Klang Town and Port Swetteham, 1901 to 1909
 - The Story of a Coast Road
 - Kapar Drainage Scheme
@@ -60,8 +60,8 @@ Sir Malcolm Watson (1873 — 1955) was born in Cathcart, a neighbourhood of Glas
 - The Reappearance of Malaria
 - Screening
 - On Drainage
-- On [Mosquitoes](./mosquitoes.md)
-- The Malaria of [Kuala Lumpur](./kuala-lumpur.md)
+- On Mosquitoes
+- The Malaria of Kuala Lumpur
 - Anti-Malarial Work in Singapore
 - On Statistics
 - Results

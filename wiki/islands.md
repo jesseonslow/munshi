@@ -72,7 +72,7 @@ W.E. Maxwell's 1887 account of [Pulau Langkawi](./pulau-langkawi.md), written fr
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1887). [Pulau Langkawi](./pulau-langkawi.md). *JSBRAS* 19: 27–33
 - [E.M. Merewether](./em-merewether.md) (1891). [Outline of the history of the Dindings from the 17th century to the present time](./outline-of-the-history-of-the-dindings-from-the-17th-century.md). *JSBRAS* 23: 35–47
 - [J.V. Mills](./jv-mills.md) (1934). [Polepon](./polepon.md). *JMBRAS* 12(2): 175–181
-- [J.B. Scrivenor](./jb-scrivenor.md) and [E.S. Willbourn](./es-willbourn.md) (1923). [The geology of the Langkawi Islands: with a geological sketch map](./the-geology-of-the-langkawi-islands-with-a-geological-sketch.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 1(2): 338–347
+- [J.B. Scrivenor](./jb-scrivenor.md) and [E.S. Willbourn](./es-willbourn.md) (1923). [The geology of the Langkawi Islands: with a geological sketch map](./the-geology-of-the-langkawi-islands-with-a-geological-sketch.md). *JMBRAS* 1(2): 338–347
 
 ## References
 

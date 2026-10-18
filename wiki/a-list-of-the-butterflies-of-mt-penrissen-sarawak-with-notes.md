@@ -47,7 +47,7 @@ The most extended theoretical passage concerns Lycaenid underside wing-pattern e
 
 ### Conclusion
 
-Shelford's definitive takeaway is that Mount Penrissen, despite its lower overall butterfly abundance, [harbours](./harbours.md) a taxonomically distinct fauna that cannot be predicted from the better-known nearby mountains, reinforcing the principle that each mountain in the [Kuching](./kuching.md) group functions as a biogeographical unit with its own endemic or near-endemic component. The paper also contributes a working hypothesis on the evolutionary trajectory of Lycaenid underside patterns that, while framed in the language of 1900s [natural history](./natural-[history](./history.md).md), anticipates modern understanding of aposematic and deflectionary signalling.
+Shelford's definitive takeaway is that Mount Penrissen, despite its lower overall butterfly abundance, [harbours](./harbours.md) a taxonomically distinct fauna that cannot be predicted from the better-known nearby mountains, reinforcing the principle that each mountain in the [Kuching](./kuching.md) group functions as a biogeographical unit with its own endemic or near-endemic component. The paper also contributes a working hypothesis on the evolutionary trajectory of Lycaenid underside patterns that, while framed in the language of 1900s [natural history](./natural-history.md), anticipates modern understanding of aposematic and deflectionary signalling.
 
 ## Context
 

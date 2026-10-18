@@ -35,7 +35,7 @@ The Magala excavation of November 1964 was undertaken by the Sarawak Museum to r
 
 ## MBRAS Sources
 
-- [Harrisson B](./harrisson-b.md) and [Tom Harrisson](./tom-harrisson.md) (1968). [Magala – a series of Neolithic and Metal Age burial grottos at Sekaloh, Niah, Sarawak](./magala-a-series-of-neolithic-and-metal-age-burial-grottos-at.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 41(2): 148–175
+- [Harrisson B](./harrisson-b.md) and [Tom Harrisson](./tom-harrisson.md) (1968). [Magala – a series of Neolithic and Metal Age burial grottos at Sekaloh, Niah, Sarawak](./magala-a-series-of-neolithic-and-metal-age-burial-grottos-at.md). *JMBRAS* 41(2): 148–175
 - [O’Connor, S.J](./sj-oconnor.md). A metal mould for making clay Buddhist votive stupas. MB 48(2)
 
 ## References

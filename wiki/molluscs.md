@@ -56,7 +56,7 @@ The primary material for Laidlaw's checklist was drawn from the [F.M.S.](./feder
 ## MBRAS Sources
 
 - [Hamilton A.W](./hamilton-aw.md) (1933). [Malay names of molluscs](./malay-names-of-molluscs.md). *JMBRAS* 11(2): 135–136
-- [F.F. Laidlaw](./ff-laidlaw.md) (1933). [A list of land and fresh-water Mollusca of the Malay Peninsula](./a-list-of-land-and-fresh-water-mollusca-of-the-malay-peninsu.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 11(2): 211–234
+- [F.F. Laidlaw](./ff-laidlaw.md) (1933). [A list of land and fresh-water Mollusca of the Malay Peninsula](./a-list-of-land-and-fresh-water-mollusca-of-the-malay-peninsu.md). *JMBRAS* 11(2): 211–234
 
 ## References
 

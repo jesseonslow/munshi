@@ -66,7 +66,7 @@ The limits of the record must be stated plainly. Three articles, spanning from 1
 
 - [A.E. Coope](./ae-coope.md) (1933). [The black art (ilmu jahat](./the-black-art-ilmu-jahat.md). *JMBRAS* 11(2): 264–272
 - [H. Marriott](./h-marriott.md) (1903). [Malay witchcraft](./malay-witchcraft.md). *JSBRAS* 39: 209–210
-- [H. Wise](./h-wise.md) (1894). [The “Malingkote” in Borneo in June, 1891](./the-malingkote-in-borneo-in-june-1891.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 26: 203
+- [H. Wise](./h-wise.md) (1894). [The “Malingkote” in Borneo in June, 1891](./the-malingkote-in-borneo-in-june-1891.md). *JSBRAS* 26: 203
 
 ## References
 

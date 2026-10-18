@@ -86,7 +86,7 @@ The 1995 Diller article represents a further disciplinary shift, bridging the ga
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1941). [The Perak site of the Sailendra empire](./the-perak-site-of-the-sailendra-empire.md). *JMBRAS* 19(2): 242
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1949). [The Ligor inscription](./the-ligor-inscription.md). *JMBRAS* 22: 176–177
 - [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1978). [The extent of Srivijaya’s influence abroad](./the-extent-of-srivijayas-influence-abroad.md). *JMBRAS* 51: 5–11
-- [O.W. Wolters](./oliver-william-wolters.md) (1979). [Studying Srivijaya](./studying-srivijaya.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 52(2): 1–32
+- [O.W. Wolters](./oliver-william-wolters.md) (1979). [Studying Srivijaya](./studying-srivijaya.md). *JMBRAS* 52(2): 1–32
 
 ## References
 

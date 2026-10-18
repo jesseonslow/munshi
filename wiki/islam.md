@@ -111,18 +111,18 @@ The most recent contribution, Ahmad Fauzi Abdul Hamid's 2019 article, marks a tr
 - [Abdul Majid bin Haji Zainuddin Haji](./abdul-majid-bin-haji-zainuddin-haji.md) (1926). [A Malay’s pilgrimage to Mecca](./a-malays-pilgrimage-to-mecca.md). *JMBRAS* 4(2): 269–287
 - [Abu Talib Ahmad](./abu-talib-ahmad.md). [The Malay Muslims, Islam and the rising sun](./the-malay-muslims-islam-and-the-rising-sun.md). Monograph 34
 - [Ahmad Fauzi Abdul Hamid](./ahmad-fauzi-abdul-hamid.md) et al. (2019). [Shariaization of Malay-Muslim identity in contemporary Malaysia](./shariaization-of-malay-muslim-identity-in-contemporary-malay.md). *JMBRAS* 91(2): 1–18
-- [Archaimbault, C](./c-archaimbault.md). Sam Sam of Kedah and [Perlis](./perlis.md). MB 30(1)
+- [Archaimbault, C](./c-archaimbault.md). Sam Sam of Kedah and Perlis. MB 30(1)
 - [Archer, R.L](./rl-archer.md). Muhammadan mysticism in Sumatra. MB 15(2)
 - [I. Carey](./i-carey.md) (1970). [The religious problem among the Orang Asli](./the-religious-problem-among-the-orang-asli.md). *JMBRAS* 43: 155–160
 - [A.T. Gallop](./at-gallop.md) (2020). [Sovereign signs: titles of kingship on Malay seals](./sovereign-signs-titles-of-kingship-on-malay-seals.md). *JMBRAS* 93: 1–22
 - [Mahani Musa](./mahani-musa.md). Ustazah to Reformers. MB 97(1)
 - [Muhamad Ali](./muhamad-ali.md) (2006). [Transmission of Islamic knowledge in Kelantan](./transmission-of-islamic-knowledge-in-kelantan.md). *JMBRAS* 79(2): 39–58
 - [Muhammad Ali](./muhammad-ali.md) (1882). [Statement of Haji Mahomed Ali, a Mahomedan of Arabic extraction, born in the island of Hainan, China, regarding Mahomedans in China](./statement-of-haji-mahomed-ali-a-mahomedan-of-arabic-extracti.md). *JSBRAS* 9: 165–166
-- Soenarno, E. Wali Songo myth in contemporary [Indonesia](./indonesia.md). MB 78(2)
+- Soenarno, E. Wali Songo myth in contemporary Indonesia. MB 78(2)
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1957). [Malay beliefs. {In Papers on Malay customs and beliefs](./malay-beliefs-in-papers-on-malay-customs-and-beliefs.md). *JMBRAS* 30(4): 1–40
 - [R.L. Winzeler](./rl-winzeler.md) (1981). [The rural Chinese of the Kelantan plain](./the-rural-chinese-of-the-kelantan-plain.md). *JMBRAS* 54(3): 1–23
-- [Yusuf Chang](./yusuf-chang.md) (1988). [The Ming empire: patron of Islam in China and Southeast Asia](./the-ming-empire-patron-of-islam-in-china-and-southeast-asia.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 61(2): 1–44
-### Coming to [Southeast Asia](./southeast-asia.md)
+- [Yusuf Chang](./yusuf-chang.md) (1988). [The Ming empire: patron of Islam in China and Southeast Asia](./the-ming-empire-patron-of-islam-in-china-and-southeast-asia.md). *JMBRAS* 61(2): 1–44
+### Coming to Southeast Asia
 
 - [Tom Harrisson](./tom-harrisson.md) (1972). [The advent of Islam to west and north Borneo: an attempted reconstruction of some possible sequences](./the-advent-of-islam-to-west-and-north-borneo-an-attempted-re.md). *JMBRAS* 45: 10–20
 - [Jaafar Aznan](./jaafar-aznan.md) (2020). [The Jamalullails of Perak](./the-jamalullails-of-perak.md). *JMBRAS* 93: 119–132

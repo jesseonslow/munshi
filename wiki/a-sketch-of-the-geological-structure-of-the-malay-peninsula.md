@@ -25,7 +25,7 @@ publication_type: journal_article
 
 # A sketch of the geological structure of the Malay Peninsula
 
-[J.B. Scrivenor](./jb-scrivenor.md), Geologist to the [Federated Malay States](./federated-[malay](./malay.md)-states.md) Government, published this paper in 1911 to synthesize seven years of fieldwork into a coherent geological [history](./history.md) of the [Malay](./malay.md) Peninsula. His overarching thesis is that the Peninsula's present topography—its granite ranges, limestone hills, and coastal plains—is the product of a sequence of deep-time events: Carboniferous deep-sea deposition off the coast of Gondwana-land, Permian shallow-water sedimentation with glacial activity, Mesozoic granite intrusion that shattered the overlying strata, and subsequent denudation that carved the familiar landscape.
+[J.B. Scrivenor](./jb-scrivenor.md), Geologist to the [Federated Malay States](./federated-malay-states.md) Government, published this paper in 1911 to synthesize seven years of fieldwork into a coherent geological [history](./history.md) of the [Malay](./malay.md) Peninsula. His overarching thesis is that the Peninsula's present topography—its granite ranges, limestone hills, and coastal plains—is the product of a sequence of deep-time events: Carboniferous deep-sea deposition off the coast of Gondwana-land, Permian shallow-water sedimentation with glacial activity, Mesozoic granite intrusion that shattered the overlying strata, and subsequent denudation that carved the familiar landscape.
 
 ## Summary
 

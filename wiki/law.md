@@ -107,7 +107,7 @@ The archival base for this literature is substantial and geographically disperse
 - [J.M. Gullick](./john-michael-gullick.md) (1981). [Law and the adat perpateh: a problem from Jelebu](./law-and-the-adat-perpateh-a-problem-from-jelebu.md). *JMBRAS* 54: 7–20
 - [R.H. Hickling](./rh-hickling.md) (1994). [The progress of Malaysian law. Annual lecture delivered on 6 December, 1994](./the-progress-of-malaysian-law-annual-lecture-delivered-on-6-.md). *JMBRAS* 67(2): 1–15
 - [M.B. Hooker](./mb-hooker.md) (1978). [Towards a legal history of Southeast Asia](./towards-a-legal-history-of-southeast-asia.md). *JMBRAS* 51: 110–121
-- [Lynn Hollen Lees](./lynn-hollen-lees.md) (2021). [Becoming Malay: The Case of the Batak Orphans in 1930s Perak](./becoming-malay-the-case-of-the-batak-orphans-in-1930s-perak.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 94(2): 141–167
+- [Lynn Hollen Lees](./lynn-hollen-lees.md) (2021). [Becoming Malay: The Case of the Batak Orphans in 1930s Perak](./becoming-malay-the-case-of-the-batak-orphans-in-1930s-perak.md). *JMBRAS* 94(2): 141–167
 
 ### Western
 
@@ -122,7 +122,7 @@ The archival base for this literature is substantial and geographically disperse
 - [R.W. Jakeman](./rw-jakeman.md) (1951). [The “Pahang Kanun” of Sultan ‘Abdul Ghafur: another text](./the-pahang-kanun-of-sultan-abdul-ghafur-another-text.md). *JMBRAS* 24(3): 150–151
 - [J.E. Kempe](./je-kempe.md) and [R.O. Winstedt](./richard-olaf-winstedt.md) (1948). [A Malay legal digest compiled for ‘Abd al-Ghafur Muhaiyuddin Shah, Sultan of Pahang, 1592–1614 A.D., with undated additions. .E](./a-malay-legal-digest-compiled-for-abd-al-ghafur-muhaiyuddin-.md). *JMBRAS* 21: 1–67
 - [J.E. Kempe](./je-kempe.md) and [R.O. Winstedt](./richard-olaf-winstedt.md) (1952). [A Malay legal miscellany](./a-malay-legal-miscellany.md). *JMBRAS* 25: 1–19
-- Anon. [Maxwell, W.E. The Menangkabau code](./mbras-reprint-15.md). *Reprint* 15
+- Anon. Maxwell, W.E. The Menangkabau code. *Reprint* 15
 - [T.S. Raffles](./ts-raffles.md) (1879). [The maritime code of the Malays](./the-maritime-code-of-the-malays.md). *JSBRAS* 4: 1–20
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1923). [A Brunei code](./a-brunei-code.md). *JMBRAS* 1: 251
 - [Hugh Low](./sir-hugh-low.md) et al. (1998). [Papers Relating to Brunei](./papers-relating-to-brunei.md). ** : 192

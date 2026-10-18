@@ -64,7 +64,7 @@ Sieveking's 1956 article sits within the mid-century tradition of Malayan prehis
 - [Neolithic implements from North Borneo](./neolithic-implements-from-north-borneo.md). MB 23(1)
 - [J. Loewenstein](./j-loewenstein.md) (1953). [“Tulang mawas” re-examined](./tulang-mawas-re-examined.md). *JMBRAS* 26: 37–42
 - [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [The distribution of stone bark-cloth beaters in prehistoric times](./the-distribution-of-stone-bark-cloth-beaters-in-prehistoric-.md). *JMBRAS* 29(3): 78–85
-- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1974). [The origin of the “tulang mawas”](./the-origin-of-the-tulang-mawas.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 47: 110–111
+- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1974). [The origin of the “tulang mawas”](./the-origin-of-the-tulang-mawas.md). *JMBRAS* 47: 110–111
 
 ## References
 

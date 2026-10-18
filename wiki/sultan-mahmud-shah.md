@@ -68,7 +68,7 @@ As Barnard concludes, the authors of the [various](./various.md) accounts of Sul
 ## MBRAS Sources
 
 - [T.P. Barnard](./tp-barnard.md) (2016). [Historiography and shifting interpretations of the death of Sultan Mahmud Syah](./historiography-and-shifting-interpretations-of-the-death-of-.md). *JMBRAS* 89(2): 1–23
-- [R.J. Wilkinson](./richard-james-wilkinson.md) (1931). [Mahmud II and Abdul Jalil III, 1685–1720 A.D](./mahmud-ii-and-abdul-jalil-iii-16851720-ad.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 9: 28–34
+- [R.J. Wilkinson](./richard-james-wilkinson.md) (1931). [Mahmud II and Abdul Jalil III, 1685–1720 A.D](./mahmud-ii-and-abdul-jalil-iii-16851720-ad.md). *JMBRAS* 9: 28–34
 
 ## References
 

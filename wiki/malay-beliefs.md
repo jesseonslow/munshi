@@ -68,7 +68,7 @@ The most recent phase, represented by Noor's 2021 article, turns the analytical 
 - [A. Rentse](./a-rentse.md) (1933). [Notes on Malay beliefs](./notes-on-malay-beliefs.md). *JMBRAS* 11(2): 245–251
 - [W.W. Skeat](./walter-william-skeat.md) (1949). [Semah (menyemah](./semah-menyemah.md). *JMBRAS* 22: 181–182
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1957). [Malay beliefs. {In Papers on Malay customs and beliefs](./malay-beliefs-in-papers-on-malay-customs-and-beliefs.md). *JMBRAS* 30(4): 1–40
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1921). [Indian and Malay beliefs](./indian-and-malay-beliefs.md). *[JSBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 83: 88–93
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1921). [Indian and Malay beliefs](./indian-and-malay-beliefs.md). *JSBRAS* 83: 88–93
 
 ## References
 

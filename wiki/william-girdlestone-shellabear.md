@@ -50,7 +50,7 @@ Robert Hunt's 1993 biographical study, drawing extensively on Shellabear's unpub
 
 ## MBRAS Sources
 
-- [R. Hunt](./r-hunt.md) (1993). [The life of William Shellabear](./the-life-of-william-shellabear.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 66(2): 37–72
+- [R. Hunt](./r-hunt.md) (1993). [The life of William Shellabear](./the-life-of-william-shellabear.md). *JMBRAS* 66(2): 37–72
 
 ## Bibliography
 - (1898) [An account of some of the oldest Malay Mss. now extant](./an-account-of-some-of-the-oldest-malay-mss-now-extant.md). *JSBRAS* 31: 107–151

@@ -65,7 +65,7 @@ The gap between these two records—one a brief administrative [ethnography](./e
 ## MBRAS Sources
 
 - [D. Headly](./d-headly.md) (1951). [Some Illanun and Bajau marriage customs in the Kota Belud district, North Borneo](./some-illanun-and-bajau-marriage-customs-in-the-kota-belud-di.md). *JMBRAS* 24(3): 159–160
-- [J.F. Warren](./jf-warren.md) (2001). [Savagism and civilization: the Iranun, globalization and the literature of Joseph Conrad](./savagism-and-civilization-the-iranun-globalization-and-the-l.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 74: 43–69
+- [J.F. Warren](./jf-warren.md) (2001). [Savagism and civilization: the Iranun, globalization and the literature of Joseph Conrad](./savagism-and-civilization-the-iranun-globalization-and-the-l.md). *JMBRAS* 74: 43–69
 
 ## References
 

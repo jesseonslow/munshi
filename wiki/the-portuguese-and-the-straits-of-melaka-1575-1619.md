@@ -38,14 +38,14 @@ Following the fall of the Melaka Sultanate to the Portuguese in 1511, the sultan
 - Introduction
 - Chapter 1: Melaka and the Estado da Índia: The Economic Backdrop
 - Chapter 2: Melaka and the Estado da Índia: The Political and Military Framework
-- Chapter 3: Melaka and the [Geopolitics](./geopolitics.md) of the Straits
+- Chapter 3: Melaka and the Geopolitics of the Straits
 - Chapter 4: Portuguese and Malays
 - Chapter 5: The City of Melaka
 - Conclusion
 - Annex I: The Sultanate of Johore: Genealogical Questions and Problems
 - Annex II: The Sultanate of Aceh: Genealogical Questions and Problems
 - Captains of Melaka (1567-1620)
-- Viceroys and Governors of [India](./india.md) (1564-1622)
+- Viceroys and Governors of India (1564-1622)
 - Maps
 - Document Appendix
 - Glossary

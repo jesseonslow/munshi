@@ -51,7 +51,7 @@ Shelford's definitive takeaway is that Borneo's butterfly fauna, while still yie
 ## Context
 
 - Shelford wrote as Curator of the Sarawak Museum, an institution established under the White Rajahs; the collection he drew upon was built through colonial-era collecting expeditions, and the new species *Elymnias brookei* is explicitly named for the reigning Rajah (p. 102).
-- The primary archival source is the Sarawak Museum collection; Shelford also relied on determinations by Dr. A. G. Butler and Mr. F. A. Heron at the British Museum ([Natural History](./natural-[history](./history.md).md)), and on correspondence with the late L. de Niceville (p. 81).
+- The primary archival source is the Sarawak Museum collection; Shelford also relied on determinations by Dr. A. G. Butler and Mr. F. A. Heron at the British Museum ([Natural History](./natural-history.md)), and on correspondence with the late L. de Niceville (p. 81).
 
 ## References
 <!-- Grounded occurrences and citations -->
