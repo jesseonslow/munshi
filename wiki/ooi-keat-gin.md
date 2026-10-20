@@ -22,6 +22,10 @@ published: false
 - (2024) [Cheah Boon Kheng (1939–2015): A Tribute](./cheah-boon-kheng-19392015-a-tribute.md). *JMBRAS* 97(1): 4–9
 - (2024) [The Tribulations of a Man Who Would Be King: Anthoni Brooke of Sarawak (1912–2011](./the-tribulations-of-a-man-who-would-be-king-anthoni-brooke-o.md). *JMBRAS* 97(1): 53–85
 
+### Obituaries
+
+- (2025) [Abu Talib Ahmad](./obituary-abu-talib-ahmad.md). *JMBRAS* 98(1): 2-3
+
 ### Reviews
 - (2011) Borneo transformed: agricultural expansion on the Southeast Asian frontier. Ed R. de Koninck, S. *JMBRAS* 84(2): 126–128
 - (2015) Tuked Rini, cosmic traveler: life and legend in the heart of Borneo. M. Janowski. *JMBRAS* 88(1): 128–131

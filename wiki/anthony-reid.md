@@ -28,5 +28,9 @@ published: false
 - (2011) Eighty years on: a further memoir. N. Tarling. *JMBRAS* 84(2): 117–119
 - (2013) The Portuguese and the Straits of Melaka, 1575–1619: power, trade and diplomacy. P.J. de Sousa Pinto . Roy. *JMBRAS* 86(2): 100–102
 
+## MBRAS Sources
+
+- (2025) [In Memoriam. Anthony J.S. Reid.](./obituary-anthony-js-reid.md) *JMBRAS* 98(1): 1
+
 ## References
 <!-- Grounded occurrences and citations -->

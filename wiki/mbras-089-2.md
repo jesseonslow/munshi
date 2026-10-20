@@ -184,7 +184,7 @@ articles:
 * *Globalized Muslim youth in the Asia Pacific: popular culture in Singapore and Sydney. Kamaludeen Mohamed Nasir* — [T.P. Daniels](./tp-daniels.md) (pp. 156–157) [Review]
 * *The incubus of intervention: conflicting Indonesia strategies of John F* — [Onanong Thippimol](./onanong-thippimol.md) (pp. 158–159) [Review]
 * *Ethnic relations in Malaysia: harmony & conflict. Syed Husin Ali* — [Ooi Keat Gin](./ooi-keat-gin.md) (pp. 160–164) [Review]
-* *The Malayan Emergency: essays on a small distant war. S. Yao* — [N. Lee](./n-lee.md) (pp. 165–167) [Review]
+* *The Malayan Emergency: essays on a small distant war. S. Yao* — [Nazirah binti Lee](./n-lee.md) (pp. 165–167) [Review]
 * *A meeting of masks: status, power and hierarchy in Bangkok. Sophorntavy Vorng* — [Onanong Thippimol](./onanong-thippimol.md) (pp. 177–178) [Review]
 
 ## Contributors
@@ -194,7 +194,7 @@ articles:
 * [Kobkua Suwannathat-Pian](./kobkua-suwannathat-pian.md)
 * [M. Kaplan](./martha-kaplan.md)
 * [Mahani Musa](./mahani-musa.md)
-* [N. Lee](./n-lee.md)
+* [Nazirah binti Lee](./n-lee.md)
 * [N.H. Wright](./nh-wright.md)
 * [Onanong Thippimol](./onanong-thippimol.md)
 * [Ooi Keat Gin](./ooi-keat-gin.md)

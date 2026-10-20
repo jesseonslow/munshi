@@ -15,7 +15,7 @@ type: person
 generated: true
 ---
 
-Prof. Dato Abu Talib [Ahmad](./ahmad.md) (d. June 2025) was a Malaysian historian whose career at Universiti Sains [Malaysia](./malaysia.md) from 1984 onward produced 18 monographs and 69 book chapters, articles, and reviews, constituting what [Paul Kratoska](./paul-h-kratoska.md) assessed as "a major contribution to historical writing in and on [Malaysia](./malaysia.md)" [[1, p. 127]](#ref-1). Trained at Tsukuba University in [Japan](./japan.md) and holding a doctorate from Monash University on the Japanese Occupation of [Burma](./burma.md), he served as a Member of Council for the [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md), which handled ten of his publications [[1, p. 127]](#ref-1).
+Prof. Dato Abu Talib Ahmad (d. June 2025) was a Malaysian historian whose career at Universiti Sains [Malaysia](./malaysia.md) from 1984 onward produced 18 monographs and 69 book chapters, articles, and reviews, constituting what [Paul Kratoska](./paul-h-kratoska.md) assessed as "a major contribution to historical writing in and on [Malaysia](./malaysia.md)" [[1, p. 127]](#ref-1). Trained at Tsukuba University in [Japan](./japan.md) and holding a doctorate from Monash University on the Japanese Occupation of [Burma](./burma.md), he served as a Member of Council for the [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md), which handled ten of his publications [[1, p. 127]](#ref-1).
 
 ## Academic Formation and Early Career
 
@@ -33,7 +33,8 @@ Kratoska, who had been a junior lecturer at USM when Abu Talib Ahmad arrived in 
 
 ## MBRAS Sources
 
-- [P.H. Kratoska](./paul-h-kratoska.md) (2025). [Publications by Prof. Dato Abu Talib Ahmad (comp](./publications-by-prof-dato-abu-talib-ahmad-comp.md). *JMBRAS* 98: 127–132
+- [P.H. Kratoska](./paul-h-kratoska.md) (2025). [Publications by Prof. Dato Abu Talib Ahmad](./publications-by-prof-dato-abu-talib-ahmad-comp.md). *JMBRAS* 98: 127–132
+- (2025) [Obituary. Abu Talib Ahmad](./obituary-abu-talib-ahmad.md) *JMBRAS* 98(1): 2-3
 
 ## Bibliography
 - (1998) [Marriage and divorce in Johore among Malay-Muslims during the Japanese occupation, 1942–1945](./marriage-and-divorce-in-johore-among-malay-muslims-during-th.md). *JMBRAS* 71(2): 63–90
@@ -53,4 +54,4 @@ Kratoska, who had been a junior lecturer at USM when Abu Talib Ahmad arrived in 
 
 ## References
 
-1. <span id="ref-1"></span> P.H. Kratoska (2025). [Publications by Prof. Dato Abu Talib Ahmad (comp](./publications-by-prof-dato-abu-talib-ahmad-comp.md) *JMBRAS* 98(1): 127–132.
+1. <span id="ref-1"></span> P.H. Kratoska (2025). [Publications by Prof. Dato Abu Talib Ahmad](./publications-by-prof-dato-abu-talib-ahmad-comp.md) *JMBRAS* 98(1): 127–132.

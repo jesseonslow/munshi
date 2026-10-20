@@ -121,7 +121,7 @@ articles:
 * [New lamps for old: modern nautical terms for ancient marine practices and the navigation of the Zheng He voyages](./new-lamps-for-old-modern-nautical-terms-for-ancient-marine-p.md) — [P.J. Rivers](./pj-rivers.md) (pp. 85–98)
 * [Public art, nationalism and national unification in Malaya/Malaysia](./public-art-nationalism-and-national-unification-in-malayamal.md) — [W.R. Roff](./wr-roff.md) (pp. 99–100)
 * *A servant of Sarawak: reminiscences of a Crown Counsel in 1950s Borneo. P. Mooney* — [H.S. Barlow](./henry-sackville-barlow.md) (pp. 105–106) [Review]
-* *Palace, political party and power: a story of the socio-political development of Malay kingship. Kobkua Suwannathat-Pian* — [N. Lee](./n-lee.md) (pp. 106–108) [Review]
+* *Palace, political party and power: a story of the socio-political development of Malay kingship. Kobkua Suwannathat-Pian* — [Nazirah binti Lee](./n-lee.md) (pp. 106–108) [Review]
 * *Modern Muslim identities: negotiating religion and ethnicity in Malaysia. G. Hoffstaedter* — [Mahani Musa](./mahani-musa.md) (pp. 111–114) [Review]
 * *Chinese business in the making of a Malay state, 1882‒1942: Kedah and Penang. Wu Xiao Aun* — [N. Khor Jin Keong](./neil-khor-jin-keong.md) (pp. 115–117) [Review]
 * *Bangsa and umma: development of people-grouping concepts in Islamized Southeast Asia. . Hirozuki et al* — [Abu Talib Ahmad](./abu-talib-ahmad.md) (pp. 118–122) [Review]

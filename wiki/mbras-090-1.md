@@ -194,7 +194,7 @@ articles:
 * [Malacca in 1824: an eye-witness account](./malacca-in-1824-an-eye-witness-account.md) — [H. de Bougainville](./hyacinthe-de-bougainville.md) (pp. 131–137)
 * *A history of Malaysia, 3rd edn* — [Abu Talib Ahmad](./abu-talib-ahmad.md), [L.Y. Andaya](./leonard-andaya.md) (pp. 139–144) [Review]
 * *Admiral Matelieff’s Singapore and Johor (1606–1616). . Borschberg* — [Dhiravat na Pombejra](./dhiravat-na-pombejra.md) (pp. 144–146) [Review]
-* *The Malaysian Islamic Party PAS 1951–2013: Islamism in a mottled nation. Farish Noor* — [N. Lee](./n-lee.md) (pp. 147–149) [Review]
+* *The Malaysian Islamic Party PAS 1951–2013: Islamism in a mottled nation. Farish Noor* — [Nazirah binti Lee](./n-lee.md) (pp. 147–149) [Review]
 * *The diaries of G.C. Woolley, ed S. Moo-Tan. Volume 4: 1919–1926* — [H.S. Barlow](./henry-sackville-barlow.md) (pp. 149–151) [Review]
 * *Shaṭṭārīyah silsilah in Aceh, Java, and the Lanao area of Mindanao. Oman Fathurahman* — [H.E. Niemeijer](./he-niemeijer.md) (pp. 150–152) [Review]
 * *The authority of influence: women and power in Burmese history. J. Harriden* — [H. Ting Mu Hung](./h-ting-mu-hung.md) (pp. 152–155) [Review]
@@ -215,7 +215,7 @@ articles:
 * [K. Koike](./k-koike.md)
 * [L.Y. Andaya](./leonard-andaya.md)
 * [Mohamed Effendy Abdul Hamid](./mohamed-effendy-abdul-hamid.md)
-* [N. Lee](./n-lee.md)
+* [Nazirah binti Lee](./n-lee.md)
 * [P. Borschberg](./peter-borschberg.md)
 * [R. Weebers](./r-weebers.md)
 * [R.S. Morel](./rs-morel.md)

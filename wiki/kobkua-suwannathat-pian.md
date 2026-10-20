@@ -2,7 +2,8 @@
 id: kobkua-suwannathat-pian
 title: Kobkua Suwannathat-Pian
 canonical_name: Kobkua Suwannathat-Pian
-aliases: []
+aliases: 
+- Kobkua S. Pian
 type: person
 is_contributor: true
 status: stub
@@ -23,6 +24,10 @@ published: false
 - (1999) [A brief moment of time: Kedah-Siam relations revisited](./a-brief-moment-of-time-kedah-siam-relations-revisited.md). *JMBRAS* 72(2): 65–90
 - (2002) [Special Thai-Malaysian relations](./special-thai-malaysian-relations.md). *JMBRAS* 75(1): 1–22
 - (2020) [Tunku Badlishah Sultan Abdul Hamid Halim Shah, a postscript to the BangkokKedah personalised relations](./tunku-badlishah-sultan-abdul-hamid-halim-shah-a-postscript-t.md). *JMBRAS* 93(2): 119–35
+
+### Obituaries
+
+- (2015) [Remembering Dr Badriyah Haji Salleh (1942–2015)](./obituary-badriyah-haji-salleh.md) *JMBRAS* 88(2): 151-156
 
 ### Reviews
 - (2007) The flaming womb: repositioning women in early modern Southeast Asia. B.W. Andaya. *JMBRAS* 80(2): 94–96

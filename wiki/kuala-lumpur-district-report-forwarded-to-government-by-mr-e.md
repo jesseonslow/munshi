@@ -8,6 +8,8 @@ canonical_name: 'Kuala Lumpur District: Report Forwarded to Government by Mr E.J
 type: publication
 authors:
 - E.J. Roe
+editors:
+- S.K. Manickam
 year: 2025
 journal_code: JMBRAS
 volume: 98

@@ -136,7 +136,7 @@ articles:
 * [The “highly interesting” settlement of “Sincapore”, 1819–1825. Comp. P.H. Kratoska](./the-highly-interesting-settlement-of-sincapore-18191825-comp.md) — [Various](./various.md) (pp. 91–110)
 * *Through turbulent terrain: trade of the Straits port of Penang. Loh Wei Leng with J. Seow* — [D. Brunero](./d-brunero.md) (pp. 111–112) [Review]
 * *Diaries of F.W. Foxworthy: Malaysia’s first forest research officer, ed F.S.P. Ng* — [H.S. Barlow](./henry-sackville-barlow.md) (pp. 112–114) [Review]
-* *Islam in Southeast Asia: negotiating modernity* — [N. Lee](./n-lee.md) (pp. 114–117) [Review]
+* *Islam in Southeast Asia: negotiating modernity* — [Nazirah binti Lee](./n-lee.md) (pp. 114–117) [Review]
 * *Celluloid Singapore: cinema, performance and the national. E. Lim* — [Liew Kai Khiun](./liew-kai-khiun.md) (pp. 118–119) [Review]
 * *Framing Asian studies: geopolitics and institutions. . Tzeng, W.L* — [Ooi Keat Gin](./ooi-keat-gin.md), [E. Koldunova](./e-koldunova.md) (pp. 125–129) [Review]
 * *Hamka and Islam: cosmopolitan reform in the world. Khairudin Aljunied* — [A. Wain](./a-wain.md) (pp. 129–132) [Review]
@@ -149,7 +149,7 @@ articles:
 * [H.S. Barlow](./henry-sackville-barlow.md)
 * [Liew Kai Khiun](./liew-kai-khiun.md)
 * [M. Opper](./m-opper.md)
-* [N. Lee](./n-lee.md)
+* [Nazirah binti Lee](./n-lee.md)
 * [Ooi Keat Gin](./ooi-keat-gin.md)
 * [S. Hudd](./s-hudd.md)
 * [Theophilus Kwek](./theophilus-kwek.md)

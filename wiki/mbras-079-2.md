@@ -30,10 +30,16 @@ parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
 articles:
+- id: jmbras-79-2-pv
+  slug: obituary-datuk-abdullah-bin-ali
+  title: Obituary. Ambassador Datuk Abdullah bin Ali, PSD, DPMJ, KMN
+  authors:
+  - Anon
+  pages: v
+  is_review: false
 - id: jmbras-79-2-p1
   slug: petaling-jaya-the-early-development-and-growth-of-malaysias-
-  title: 'Petaling Jaya: The early development and growth of Malaysia’s first New
-    Town'
+  title: 'Petaling Jaya: The early development and growth of Malaysia’s first New Town'
   authors:
   - Lee Boon Thong
   pages: 1–22
@@ -97,6 +103,7 @@ articles:
 **Date:** December 2006
 
 ## Table of Contents
+* [Obituary. Datuk Abdullah bin Ali](./obituary-datuk-abdullah-bin-ali.md) — Anon. (p. v) 
 * [Petaling Jaya: The early development and growth of Malaysia’s first New Town](./petaling-jaya-the-early-development-and-growth-of-malaysias-.md) — [Lee Boon Thong](./lee-boon-thong.md) (pp. 1–22)
 * [Transmission of Islamic knowledge in Kelantan](./transmission-of-islamic-knowledge-in-kelantan.md) — [Muhamad Ali](./muhamad-ali.md) (pp. 39–58)
 * [Economic change and the emergence of the Straits Chinese in nineteenth-century Penang](./economic-change-and-the-emergence-of-the-straits-chinese-in-.md) — [Neil Khor Jin Keong](./neil-khor-jin-keong.md) (pp. 59–83)

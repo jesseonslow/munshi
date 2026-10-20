@@ -24,9 +24,13 @@ published: false
 
 ### Reviews
 - (2001) An economic history of Malaysia, c1800–1990: the transition to modern economic growth. J.H. Drabble. *JMBRAS* 74(1): 111–114
-- (2011) Penang and its region: the story of an Asian entrepot. . Khor. *JMBRAS* 84(2): 119–121
+- (2011) Penang and its region: the story of an Asian entrepot. Neil Khor. *JMBRAS* 84(2): 119–121
 - (2012) War memory and the making of modern Malaysia and Singapore. *JMBRAS* 85(2): 122–124
 - (2014) Women in Southeast Asian nationalist movements. *JMBRAS* 87(2): 111–114
+
+## MBRAS Sources
+
+- Various (2015). [Remembering Dr Badriyah Haji Salleh (1942–2015)](./obituary-badriyah-haji-salleh.md) *JMBRAS* 88(2): 151-156
 
 ## References
 <!-- Grounded occurrences and citations -->

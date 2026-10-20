@@ -17,7 +17,7 @@ email: mahani@usm.my
 
 ## Biography
 
-Mahani Musa is a professor of history at Universiti Sains [Malaysia](./malaysia.md). The [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) published her monograph *Malay [Secret Societies](./secret-societies.md) in the Northern Malay States* (2006), and she has published widely on [Malay](./malay.md) women in Malaysian history.
+Mahani Musa is a professor of history at Universiti Sains Malaysia. The [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) published her monograph *Malay Secret Societies in the Northern Malay States* (2006), and she has published widely on Malay women in Malaysian history.
 
 ## Bibliography
 - (1999) [Malays and the red and white flag societies in Penang, 1830–1920s](./malays-and-the-red-and-white-flag-societies-in-penang-183019.md). *JMBRAS* 72(2): 151–182
@@ -29,6 +29,10 @@ Mahani Musa is a professor of history at Universiti Sains [Malaysia](./malaysia.
 - (2016) [Malayan women during the Japanese occupation](./malayan-women-during-the-japanese-occupation.md). *JMBRAS* 89(2): 101–124
 - (2021) ['I Want to Live': Malayan Communist Party Struggles as Seen by Female Defectors](./i-want-to-live-malayan-communist-party-struggles-as-seen-by-.md). *JMBRAS* 94(1): 75–100
 - (2022) [Federal Education Policy and the Role of Muhammad Yusof bin Ahmad, 1951–1955](./federal-education-policy-and-the-role-of-muhammad-yusof-bin-.md). *JMBRAS* 95(2): 109–132
+
+### Obituaries
+
+- (2015) [Remembering Dr Badriyah Haji Salleh (1942–2015)](./obituary-badriyah-haji-salleh.md) *JMBRAS* 88(2): 151-156
 
 ### Reviews
 

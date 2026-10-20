@@ -22,5 +22,6 @@ published: false
 ### Reviews
 - (2014) Being Malay in Indonesia: histories, hopes and citizenship in the Riau archipelago. N.J. Long. *JMBRAS* 87(2): 114–116
 
-## References
-<!-- Grounded occurrences and citations -->
+## MBRAS Sources
+
+- (2025) [Obituary. Ahmat Adam](./obituary-ahmat-adam.md) *JMBRAS* 98(2): 1

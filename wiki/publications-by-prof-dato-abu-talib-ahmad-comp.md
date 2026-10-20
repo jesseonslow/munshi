@@ -1,8 +1,8 @@
 ---
 id: publications-by-prof-dato-abu-talib-ahmad-comp
 work_id: jmbras-98-1-p127
-title: Publications by Prof. Dato Abu Talib Ahmad (comp
-canonical_name: Publications by Prof. Dato Abu Talib Ahmad (comp)
+title: Publications by Prof. Dato Abu Talib Ahmad
+canonical_name: Publications by Prof. Dato Abu Talib Ahmad
 type: publication
 authors:
 - P.H. Kratoska
@@ -23,7 +23,7 @@ source_path: ../sources/kratoska-publications-by-prof-dato-abu-talib-ahmad-d6673
 publication_type: index
 ---
 
-# Publications by Prof. Dato Abu Talib Ahmad (comp
+# Publications by Prof. Dato Abu Talib Ahmad
 
 [Paul Kratoska](./paul-h-kratoska.md) compiled this bibliographic tribute to [Prof. Dato Abu Talib Ahmad](./abu-talib-ahmad.md) (d. June 2025) for the *[Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* in 2025, documenting 18 monographs and 69 book chapters, articles, and reviews that together constitute, in Kratoska's assessment, "a major contribution to historical writing in and on Malaysia" (p. 127). The list serves as a posthumous record of a scholar whose career at Universiti Sains [Malaysia](./malaysia.md) from 1984 onward drew on training at Tsukuba University and a Monash University doctorate on the Japanese Occupation of [Burma](./burma.md).
 

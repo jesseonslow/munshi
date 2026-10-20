@@ -1,8 +1,7 @@
 ---
 id: in-alfred-russel-wallaces-shadow-his-forgotten-assistant-cha
 work_id: jmbras-85-2-p17
-title: 'In Alfred Russel Wallace’s shadow: his forgotten assistant: Charles Allen
-  (1839–1892'
+title: 'In Alfred Russel Wallace’s shadow: his forgotten assistant: Charles Allen (1839–1892)'
 canonical_name: 'In Alfred Russel Wallace’s shadow: his forgotten assistant: Charles
   Allen (1839–1892)'
 type: publication

@@ -54,10 +54,21 @@ contributors:
   name: W. Tham Wai Liang
 - id: wong-soak-koon
   name: Wong Soak Koon
+- id: khasnor-johan
+  name: Khasnor Johan
+- id: sandra-khor-manickam
+  name: Sandra Khor Manickam
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
 articles:
+- id: jmbras-98-2-p1
+  slug: obituary-ahmat-adam
+  title: 'In Memorium: Emeritus Professor Datuk Dr Ahmat Adam (1941–2025)'
+  authors:
+  - Khasnor Johan
+  pages: 1-4
+  is_review: false
 - id: jmbras-98-2-p5
   slug: the-bukit-choras-inscriptions-and-the-significance-of-the-sā
   title: The Bukit Choras Inscriptions and the Significance of the Sāgaramatiparipṛcchā
@@ -175,12 +186,13 @@ articles:
 **Date:** December 2025
 
 ## Table of Contents
+* [In Memorium: Emeritus Professor Datuk Dr Ahmat Adam (1941–2025)](./obituary-ahmat-adam.md) — [Khasnor Johan](./khasnor-johan.md) (pp. 1-4) 
 * [The Bukit Choras Inscriptions and the Significance of the Sāgaramatiparipṛcchā Verses to Ancient Kedah](./the-bukit-choras-inscriptions-and-the-significance-of-the-sā.md) — [V. Bujeng](./v-bujeng.md), [Nasha Rodziadi Khaw](./nasha-rodziadi-khaw.md), [Ooi Eng Jin](./ooi-eng-jin.md), [Siti Hajar Salleh](./siti-hajar-salleh.md) (pp. 5–34)
 * [Clementi and the Colonial Office: Tensions over Decentralisation Policy in the Malay States, 1930–34](./clementi-and-the-colonial-office-tensions-over-decentralisat.md) — [Brian T. Unwin](./brian-t-unwin.md) (pp. 35–56)
 * [Muddy Waters: The Lost Sungai Lumpur](./muddy-waters-the-lost-sungai-lumpur.md) — [Leong Yee Fong](./leong-yee-fong.md), [Teckwyn Lim](./teckwyn-lim.md), [Peter Leong Yue Sek](./peter-leong-yue-sek.md), [P Teckwyn Lim](./p-teckwyn-lim.md) (pp. 57–91)
 * [The Genesis of Malayan Chinese Civil Society's Struggle for Constitutional Equality, in Particular Jus Soli](./the-genesis-of-malayan-chinese-civil-societys-struggle-for-c.md) — [Siew Chang Yee](./siew-chang-yee.md), [H. Ting Mu Hung](./h-ting-mu-hung.md) (pp. 93–121)
 * [An Account of Several Inscriptions Found in Province Wellesley on the Peninsula of Malacca. Facsimile reprint. With a note H. Ting Mu Hung](./an-account-of-several-inscriptions-found-in-province-wellesl.md) — [J. Low](./j-low.md) (pp. 123–125)
-* [Kuala Lumpur District: Report Forwarded to Government by Mr E.J. Roe, Acting Assistant District Officer. Facsimile reprint. With a note S.K. Manickam](./kuala-lumpur-district-report-forwarded-to-government-by-mr-e.md) — [E.J. Roe](./ej-roe.md) (pp. 127–129)
+* [Kuala Lumpur District: Report Forwarded to Government by Mr E.J. Roe, Acting Assistant District Officer. Facsimile reprint. With a note S.K. Manickam](./kuala-lumpur-district-report-forwarded-to-government-by-mr-e.md) — [E.J. Roe](./ej-roe.md), [Sandra Khor Manickam](./sandra-khor-manickam.md) (pp. 127–129)
 * [Archives of the British Association of Malaysia and Singapore relating  to the Second World War](./archives-of-the-british-association-of-malaysia-and-singapor.md) — [Sally Kent](./sally-kent.md) (pp. 131–137)
 * *In the Malay World: A Spatial History of Bengali Transnational Community. G.M. Rahman* — [H.H. Khondker](./hh-khondker.md) (pp. 139–140) [Review]
 * *Salleh Ben Joned: Truth, Beauty, Amok and Belonging. Anna Salleh* — [Wong Soak Koon](./wong-soak-koon.md) (pp. 140–143) [Review]
@@ -190,6 +202,7 @@ articles:
 * *In the Mirror: New and Selected Poems of Wong Phui Nam* — [W. Tham Wai Liang](./w-tham-wai-liang.md), [Eds. B.K. Liew](./eds-bk-liew.md), [D. Lim Wei Jie](./d-lim-wei-jie.md) (pp. 151–154) [Review]
 
 ## Contributors
+* [Khasnor Johan](./khasnor-johan.md)
 * [Brian T. Unwin](./brian-t-unwin.md)
 * [D. Lim Wei Jie](./d-lim-wei-jie.md)
 * [E.J. Roe](./ej-roe.md)
@@ -204,7 +217,7 @@ articles:
 * [Teckwyn Lim](./teckwyn-lim.md)
 * [Nasha Rodziadi Khaw](./nasha-rodziadi-khaw.md)
 * [Ooi Eng Jin](./ooi-eng-jin.md)
-* [P Teckwyn Lim](./p-teckwyn-lim.md)
+* [Teckwyn Lim](./teckwyn-lim.md)
 * [Peter Leong Yue Sek](./peter-leong-yue-sek.md)
 * [Sally Kent](./sally-kent.md)
 * [Siew Chang Yee](./siew-chang-yee.md)
@@ -212,6 +225,7 @@ articles:
 * [V. Bujeng](./v-bujeng.md)
 * [W. Tham Wai Liang](./w-tham-wai-liang.md)
 * [Wong Soak Koon](./wong-soak-koon.md)
+* [Sandra Khor Manickam](./sandra-khor-manickam.md)
 
 ## References
 <!-- Grounded occurrences and citations -->

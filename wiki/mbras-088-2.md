@@ -25,7 +25,7 @@ contributors:
 - id: kobkua-suwannathat-pian
   name: Kobkua Suwannathat-Pian
 - id: n-lee
-  name: N. Lee
+  name: Nazirah binti Lee
 - id: n-porath
   name: N. Porath
 - id: ooi-keat-gin
@@ -33,7 +33,7 @@ contributors:
 - id: ruhanas-harun
   name: Ruhanas Harun
 - id: sk-manickam
-  name: S.K. Manickam
+  name: Sandra Khor Manickam
 - id: tp-barnard
   name: T.P. Barnard
 - id: tan-miau-ing
@@ -42,6 +42,10 @@ contributors:
   name: W. Cheah
 - id: cheah-boon-kheng
   name: Cheah Boon Kheng
+- id: paul-h-kratoska
+  name: Paul H. Kratoska
+- id: mahani-musa
+  name: Mahani Musa
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
@@ -91,6 +95,16 @@ articles:
   - W. Cheah
   pages: 129–138
   is_review: false
+- id: jmbras-88-2-p151
+  slug: obituary-badriyah-haji-salleh
+  title: 'Remembering Dr Badriyah Haji Salleh (1942–2015)'
+  authors:
+  - Paul H. Kratoska
+  - Mahani Musa
+  - Nazirah binti Lee
+  - Kobkua S. Pian
+  pages: 151–156
+  is_review: false
 - id: jmbras-88-2-p157
   slug: in-memoriam-kg-tregonning
   title: 'In memoriam: K.G. Tregonning'
@@ -103,7 +117,7 @@ articles:
   title: 'Temiar religion 1964‒2012: enchantment, disenchantment and re-enchantment
     in Malaysia’s uplands. G. Benjamin'
   authors:
-  - S.K. Manickam
+  - Sandra Khor Manickam
   pages: 161–165
   is_review: true
 - id: jmbras-88-2-p166
@@ -152,8 +166,7 @@ articles:
   is_review: true
 - id: jmbras-88-2-p184
   slug: null
-  title: 'Tamils and the haunting of justice: history and recognition in Malaysia’s
-    plantations. A.C. Willford with S. Nagarajan'
+  title: 'Tamils and the haunting of justice: history and recognition in Malaysia’s plantations. A.C. Willford with S. Nagarajan'
   authors:
   - H.S. Barlow
   pages: 184–186
@@ -172,11 +185,15 @@ articles:
 * [Social memory and Indian women from Malaya and Singapore in the Rani of Jhansi regiment](./social-memory-and-indian-women-from-malaya-and-singapore-in-.md) — [A. Datta](./a-datta.md) (pp. 77–103)
 * [The formation of the Malayan Chinese Association (MCA) revisited](./the-formation-of-the-malayan-chinese-association-mca-revisit.md) — [Tan Miau Ing](./tan-miau-ing.md) (pp. 105–124)
 * [Memoir of R. Balan, vice-president of the Malayan Communist Party](./memoir-of-r-balan-vice-president-of-the-malayan-communist-pa.md) — [W. Cheah](./w-cheah.md) (pp. 129–138)
+* [Remembering Dr Cheah Boon Kheng (1939-2015)](./obituary-cheah-boon-kheng.md) — [Paul H. Kratoska](./paul-h-kratoska.md) (pp. 139-150)
+* [Remembering Dr Badriyah Haji Salleh (1942–2015)](./obituary-badriyah-haji-salleh.md) — [Paul H. Kratoska](./paul-h-kratoska.md), [Kobkua S. Pian](./kobkua-suwannathat-pian.md), [Mahani Musa](./mahani-musa.md), [Nazirah binti Lee](./n-lee), Noriah Abdullah, Wong Soak Koon, Timothy N. Harper (pp. 151-156)
 * [In memoriam: K.G. Tregonning](./in-memoriam-kg-tregonning.md) — [Anon](./anon-and-unidentifiable-initials.md) (pp. 157–159)
+
+### Reviews
 * *Temiar religion 1964‒2012: enchantment, disenchantment and re-enchantment in Malaysia’s uplands. G. Benjamin* — [S.K. Manickam](./sk-manickam.md) (pp. 161–165) [Review]
 * *Templer and the road to Malayan independence: the man and his time. L. Comber* — [Kobkua Suwannathat-Pian](./kobkua-suwannathat-pian.md) (pp. 166–167) [Review]
 * *The seductive warp thread: an evolutionary history of Ibanic weaving. M. Heppell* — [Ooi Keat Gin](./ooi-keat-gin.md) (pp. 168–171) [Review]
-* *Islam, nationalism and democracy: A political biography of Mohammad Natsir. A.R. Kahin* — [N. Lee](./n-lee.md) (pp. 172–175) [Review]
+* *Islam, nationalism and democracy: A political biography of Mohammad Natsir. A.R. Kahin* — [Nazirah binti Lee](./n-lee.md) (pp. 172–175) [Review]
 * *A history of Christianity in Malaysia. J. Roxborogh* — [C.M. Joll](./cm-joll.md) (pp. 176–178) [Review]
 * *Heroes and revolution in Vietnam 1948‒1964. B. de Tréglodé* — [Ruhanas Harun](./ruhanas-harun.md) (pp. 179–182) [Review]
 * *The annotated Malay archipelago. A.R. Wallace, ed J. van Wyhe* — [T.P. Barnard](./tp-barnard.md) (pp. 183–184) [Review]
@@ -184,20 +201,21 @@ articles:
 
 ## Contributors
 * [A. Datta](./a-datta.md)
-* [Anon](./anon-and-unidentifiable-initials.md)
 * [C. Eaton](./c-eaton.md)
 * [C.M. Joll](./cm-joll.md)
 * [H.S. Barlow](./henry-sackville-barlow.md)
 * [K. Blackburn](./k-blackburn.md)
 * [Kobkua Suwannathat-Pian](./kobkua-suwannathat-pian.md)
-* [N. Lee](./n-lee.md)
+* [Nazirah binti Lee](./n-lee.md)
 * [N. Porath](./n-porath.md)
 * [Ooi Keat Gin](./ooi-keat-gin.md)
 * [Ruhanas Harun](./ruhanas-harun.md)
-* [S.K. Manickam](./sk-manickam.md)
+* [S.K. Manickam](./sandra-khor-manickam.md)
 * [T.P. Barnard](./tp-barnard.md)
 * [Tan Miau Ing](./tan-miau-ing.md)
 * [Cheah Boon Kheng](./cheah-boon-kheng.md)
+* [Paul H. Kratoska](./paul-h-kratoska.md)
+* [Mahani Musa](./mahani-musa.md)
 
 ## References
 <!-- Grounded occurrences and citations -->

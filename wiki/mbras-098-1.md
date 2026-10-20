@@ -40,10 +40,28 @@ contributors:
   name: Tan Chee Yong
 - id: tham-junean
   name: Tham Junean
+- id: ooi-keat-gin
+  name: Ooi Keat Gin
+- id: wang-gungwu
+  name: Wang Gungwu
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
 articles:
+- id: jmbras-98-1-p1
+  slug: obituary-anthony-js-reid
+  title: In Memoriam. Anthony J.S. Reid
+  authors:
+  - Wang Gunwgwu
+  pages: 1
+  is_review: false
+- id: jmbras-98-1-p2
+  slug: obituary-abu-talib-ahmad
+  title: Obituary. Abu Talib Ahmad
+  authors:
+  - Ooi Keat Gin
+  pages: 2-3
+  is_review: false
 - id: jmbras-98-1-p5
   slug: the-melaka-fort-gateway-setting-the-record-straight
   title: 'The Melaka Fort Gateway: Setting the Record Straight'
@@ -92,7 +110,7 @@ articles:
   is_review: false
 - id: jmbras-98-1-p127
   slug: publications-by-prof-dato-abu-talib-ahmad-comp
-  title: Publications by Prof. Dato Abu Talib Ahmad (comp
+  title: Publications by Prof. Dato Abu Talib Ahmad
   authors:
   - P.H. Kratoska
   pages: 127–132
@@ -164,13 +182,15 @@ articles:
 **Date:** June 2025
 
 ## Table of Contents
+* [In Memoriam. Anthony J.S. Reid](./obituary-anthony-js-reid.md) — [Wang Gungwu](./wang-gungwu.md) (p. 1)
+* [Obituary. Abu Talib Ahmad](./obituary-abu-talib-ahmad.md) — [Ooi Keat Gin](./ooi-keat-gin.md) (pp. 2–3)
 * [The Melaka Fort Gateway: Setting the Record Straight](./the-melaka-fort-gateway-setting-the-record-straight.md) — [S. Jardin](./s-jardin.md) (pp. 5–22)
 * [Supplying Coal and Eradicating Piracy: The Royal Navy in the Straits of Malacca, 1833–1880](./supplying-coal-and-eradicating-piracy-the-royal-navy-in-the-.md) — [Tham Junean](./tham-junean.md) (pp. 23–44)
 * [Kapitans and Unofficials: Ethnic Intermediaries in the Straits Settlements, 1786–1942](./kapitans-and-unofficials-ethnic-intermediaries-in-the-strait.md) — [B.Z. Keo](./bz-keo.md) (pp. 45–70)
 * [Donald Stephens and Sabah’s Response to the Singapore Separation](./donald-stephens-and-sabahs-response-to-the-singapore-separat.md) — [Danny Wong Tze Ken](./danny-wong-tze-ken.md) (pp. 71–90)
 * [Keeling Cocos Islands and the Destruction of the German Raider Emden in 1914. Facsimile reprint. With a note P. Kratoska](./keeling-cocos-islands-and-the-destruction-of-the-german-raid.md) — [C. Clunies Ross](./c-clunies-ross.md) (pp. 91–98)
 * [Surveys and Explorations in the Native States of the Malayan Peninsula, 1875–82. Facsimile reprint. With a note P. Kratoska](./surveys-and-explorations-in-the-native-states-of-the-malayan.md) — [D.D. Daly](./dd-daly.md) (pp. 99–126)
-* [Publications by Prof. Dato Abu Talib Ahmad (comp](./publications-by-prof-dato-abu-talib-ahmad-comp.md) — [P.H. Kratoska](./paul-h-kratoska.md) (pp. 127–132)
+* [Publications by Prof. Dato Abu Talib Ahmad](./publications-by-prof-dato-abu-talib-ahmad-comp.md) — [P.H. Kratoska](./paul-h-kratoska.md) (pp. 127–132)
 * *Kedah Tua: Sejarah, Arkeologi & Naratif Baharu [Ancient Kedah: History, Archaeology & New Narratives]. Nasha Rodziadi Khaw, Nazarudin Zainun, and Suresh Narayanen; and Bujang Valley; Heritage, Archaeology, and National Identity. B. Liao* — [Kwa Chong Guan](./kwa-chong-guan.md), [Lim Miao Ling](./lim-miao-ling.md) (pp. 133–136) [Review]
 * *Asia in the Old and New Cold Wars: Ideologies, Narratives, and Lived Experience. .P. Tan* — [Ang Cheng Guan](./ang-cheng-guan.md) (pp. 137–138) [Review]
 * *Epistemology of the Past: Texts, History, and Intellectuals of Cambodia, 1855–1970. T. Thun* — [A.O. Zakharov](./ao-zakharov.md) (pp. 138–141) [Review]
@@ -180,6 +200,8 @@ articles:
 * *The Malayan Emergency in Film, Literature and Art: Cultural Memory as Historical Other. Eds. J. Driskell, M.W. Rutkowski, and A. Ng Hock Soon* — [J. Ng Sze Chieh](./j-ng-sze-chieh.md) (pp. 148–151) [Review]
 
 ## Contributors
+* [Wang Gungwu](./wang-gungwu.md)
+* [Ooi Keat Gin](./ooi-keat-gin.md)
 * [A.O. Zakharov](./ao-zakharov.md)
 * [Ang Cheng Guan](./ang-cheng-guan.md)
 * [B.Z. Keo](./bz-keo.md)

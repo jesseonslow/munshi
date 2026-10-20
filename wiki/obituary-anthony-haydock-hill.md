@@ -6,7 +6,7 @@ canonical_name: Obituary. Anthony Haydock Hill
 type: publication
 authors: []
 year: 1962
-journal_code: JSBRAS
+journal_code: JMBRAS
 volume: 35
 issue: '1'
 pages: 113
@@ -18,8 +18,6 @@ status: stub
 published: false
 publication_type: obituary
 ---
-
-# Obituary. Anthony Haydock Hill
 
 His many colleagues and friends who had just attended the First International Conference of Southeast Asian Historians in [Singapore](./singapore.md), were shocked to hear of the sudden death of Dr [A.H. Hill](./anthony-haydock-hill.md). At the conference he had read a paper on “The Coming of [Islam](./islam.md) to South-east Asia” and before the meeting of the post-conference committee he had made the trip to [Java](./java.md) to gather material for his research work. Dr Hill was killed on the 26th January 1961, when the Garuda Indonesian Airways DC 3, in which he was travelling from [Djakarta](./jakarta.md) to Bandung, crashed on the slopes of Gunong Burangrang, a mountain close to the famous Tangkubanprahu volcano near Bandung.
 

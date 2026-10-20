@@ -26,5 +26,9 @@ published: false
 - (2007) [Historians & Their Disciplines: The Call of Southeast Asian History](./historians-their-disciplines-the-call-of-southeast-asian-history.md). *Monograph* 40: 202
 - (2007) [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). *Reprint* 25: 620
 
+### Obituaries
+
+- (2025) [In Memoriam. Anthony J.S. Reid](./obituary-anthony-js-reid.md). *JMBRAS* 98(1): 1
+
 ## References
 <!-- Grounded occurrences and citations -->
