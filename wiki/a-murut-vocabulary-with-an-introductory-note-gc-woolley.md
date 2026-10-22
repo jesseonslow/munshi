@@ -37,7 +37,7 @@ The vocabulary itself, spanning approximately thirty pages, is a practical A–Z
 
 ### Key Findings
 
-- The vocabulary was compiled between 1911 and 1914 with the help of "[various](./various.md) Keningau [Muruts](./muruts.md), intelligent and otherwise," as stated in a pencil note on the fly-leaf dated "Rundum 1914" (p. 343).
+- The vocabulary was compiled between 1911 and 1914 with the help of "various Keningau [Muruts](./muruts.md), intelligent and otherwise," as stated in a pencil note on the fly-leaf dated "Rundum 1914" (p. 343).
 - Woolley identifies four main tribal groupings: Dabai and Timugun (plains), Peluan and Semambu (hills), with the Semambu stretching from the S.E. part of Pensiangan through the Tagul, Siliu, Rundum, Selalir, Telecosan and Tomani rivers, across the Padas to Bole, and perhaps to Lawas in [Sarawak](./sarawak.md) (pp. 343–344).
 - The name 'Murut' was an exonym given by [Brunei](./brunei.md) Malay and other coast people to the inhabitants of the hills and interior; the people themselves identified by local river or settlement (p. 343).
 - Dialectal variation is substantial: for example, 'cold' is K. *mesimoh* vs. S. *asimoh*; 'afraid' is K. *malah* vs. S. *alah*; 'rain' is K. *domassam* vs. T. & P. *rasam* vs. S. *unguluh*; 'pig' is K. *bawih* vs. S. *biag* (pp. 344–345).

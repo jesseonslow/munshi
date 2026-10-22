@@ -2,7 +2,9 @@
 id: benedict-sandin
 title: Benedict Sandin
 canonical_name: Benedict Sandin
-aliases: []
+aliases: 
+- B. Sandin
+- Sandin, B.
 broader: []
 narrower: []
 related: []
@@ -15,6 +17,10 @@ published: false
 # Benedict Sandin
 
 <!-- Synthesis engine: Insert introductory synthesis for Benedict Sandin here -->
+
+## Bibliography
+- (1976) [Tom as I knew him](./tom-as-i-knew-him.md). *JMBRAS* 49(1): 147–148
+- (1977) [Tusut](./tusut.md). *JMBRAS* 50(1): 1–3
 
 ## MBRAS Sources
 

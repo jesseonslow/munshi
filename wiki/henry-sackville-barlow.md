@@ -25,22 +25,25 @@ published: false
 
 ## MBRAS Sources
 
-<!-- Seed entries or targeted retrieval for Henry Sackville Barlow -->
+- [Rob Glew](./r-glew.md), [Chander Velu](./c-velu.md), (2020). [Malaysianization and the Barlow Boustead Estates Agency](./malaysianisation-and-the-barlow-boustead-estates-agency.md). *JMBRAS* 93(1): 43-66
 
 ## Bibliography
-- (1969) [John Waterstradt, 1869–1944](./john-waterstradt-18691944.md). *JMBRAS* 42(2): 115–129
 - (1985) [The Malayan Nature Society/Star Endau-Rompin Expedition](./the-malayan-nature-societystar-endau-rompin-expedition.md). *JMBRAS* 58(2): 135–142
 - (1992) [The early history of the Residency Kuala Lumpur](./the-early-history-of-the-residency-kuala-lumpur.md). *JMBRAS* 65(2): 25–34
 - (1994) [Two communist pamphlets from Kedah and Penang, 1949](./two-communist-pamphlets-from-kedah-and-penang-1949.md). *JMBRAS* 67(2): 61–68
 - (1995) [Bibliography of Tan Sri Dato Dr Haji Mubin Sheppard](./bibliography-of-tan-sri-dato-dr-haji-mubin-sheppard.md). *JMBRAS* 68(2): 59–66
 - (1996) [Swettenham. Schemer and historian](./swettenham-schemer-and-historian.md). *JMBRAS* 69(2): 83–100
-- (1999) [Foreword (J.M. Gullick Festschrift](./foreword-jm-gullick-festschrift.md). *JMBRAS* 72(2): 1
+- (1999) [Foreword (J.M. Gullick Festschrift)](./foreword-jm-gullick-festschrift.md). *JMBRAS* 72(2): 1
 - (2000) [Francis Light’s “Silver Bason”?](./francis-lights-silver-bason.md). *JMBRAS* 73(1): 117–120
 - (2009) [Boats, Boatbuilding and Fishing in Malaysia](./boats-boatbuilding-and-fishing-in-malaysia.md). *Reprint* 27: 411
-- (2012) [Dato’ John M. Gullick JSM (1916–2012). Obituary](./dato-john-m-gullick-jsm-19162012-obituary.md). *JMBRAS* 85(1): 123–125
 - (2024) [A Further Note on Francis Light’s ‘Silver Bason’](./a-further-note-on-francis-lights-silver-bason.md). *JMBRAS* 97(2): 111–117
 - (2025) [Swettenham](./swettenham.md). *Monograph* 54
-- (None) [Swettenham](./swettenham.md). *Monograph* 54
+
+### Obituaries
+
+- (1969) [John Waterstradt, 1869–1944](./john-waterstradt-18691944.md). *JMBRAS* 42(2): 115–129
+- (2000) [Obituary: Tun Mohamed Suffian bin Hashim 1917-2000](./obituary-tun-mohamed-suffian-bin-hashim.md). *JMBRAS* 73(2): 1-3
+- (2012) [Dato’ John M. Gullick JSM (1916–2012). Obituary](./dato-john-m-gullick-jsm-19162012-obituary.md). *JMBRAS* 85(1): 123–125
 
 ### Reviews
 - (1985) Western impressions of nature and landscape in Southeast Asia. V.R. Savage. *JMBRAS* 58(1): 101–102

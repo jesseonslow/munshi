@@ -131,8 +131,9 @@ articles:
 **Date:** December 2014
 
 ## Table of Contents
-* [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-2.md) — [J.M. Gullick](./john-michael-gullick.md) (pp. 47–89)
+* [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-3.md) — [J.M. Gullick](./john-michael-gullick.md) (pp. 47–89)
 * [Notes on rubber growing in Perak](./notes-on-rubber-growing-in-perak.md) — [L. Wray](./l-wray.md) (pp. 91–95)
+### Reviews
 * *A slow ride into the past: the Chinese trishaw industry in Singapore, 1942‒1983 J. Lim* — [C. Cheng](./c-cheng.md) (pp. 97–98) [Review]
 * *Chinese capitalism in colonial Malaya, 1900‒1941. W.Y. Tai* — [Wu Xiao An](./wu-xiao-an.md) (pp. 101–103) [Review]
 * *Ghosts of the past in southern Thailand: essays on the history and historiography of Patani. . Jory* — [Chuleeporn Virunha](./chuleeporn-virunha.md) (pp. 103–105) [Review]

@@ -22,7 +22,7 @@ published: false
 
 ## About
 
-This study, based mainly on local documentary materials in the National [Archives](./archives.md) of [Malaysia](./malaysia.md) and its various branches, focuses on Malay-Muslim social life and the religious bureaucracy in selected Malay states such as [Johore](./johor.md) during the Japanese Occupation of [Malaya](./malaya.md) between 1941 and 1945. The study also looks at the memories of Malay-Muslims about [various](./various.md) aspects of the occupation and the emotive issue of resistance and collaboration within this society. In presenting the Japanese policy towards Islam and the Malay-Muslims, the author shows that it was mainly a propaganda machinery to win a war in which neither [Islam](./islam.md) nor [Malay](./malay.md)-Muslims had any vested interest.
+This study, based mainly on local documentary materials in the National [Archives](./archives.md) of [Malaysia](./malaysia.md) and its various branches, focuses on Malay-Muslim social life and the religious bureaucracy in selected Malay states such as [Johore](./johor.md) during the Japanese Occupation of [Malaya](./malaya.md) between 1941 and 1945. The study also looks at the memories of Malay-Muslims about various aspects of the occupation and the emotive issue of resistance and collaboration within this society. In presenting the Japanese policy towards Islam and the Malay-Muslims, the author shows that it was mainly a propaganda machinery to win a war in which neither [Islam](./islam.md) nor [Malay](./malay.md)-Muslims had any vested interest.
 
 ## The Author
 

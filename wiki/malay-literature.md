@@ -105,7 +105,7 @@ The late twentieth and early twenty-first centuries have witnessed a further shi
 - [Hamilton A.W](./hamilton-aw.md) (1922). [Some rhyming sayings in Malay](./some-rhyming-sayings-in-malay.md). *JSBRAS* 86: 393–395
 - [Hamilton A.W](./hamilton-aw.md) (1926). [Malay love charms. Recorded and .W. Hamilton](./malay-love-charms-recorded-and-w-hamilton.md). *JMBRAS* 4: 136–138
 - [Hamilton A.W](./hamilton-aw.md) (1936). [Two Malay rhymes](./two-malay-rhymes.md). *JMBRAS* 14(3): 331
-- [C. Hooykaas](./c-hooykaas.md) (1975). [A Balinese contribution to Malay literature](./a-balinese-contribution-to-malay-literature.md). *JMBRAS* 48(2): 112–115
+- [C. Hooykaas](./christian-hooykaas.md) (1975). [A Balinese contribution to Malay literature](./a-balinese-contribution-to-malay-literature.md). *JMBRAS* 48(2): 112–115
 - [J. Kathirithamby-Wells](./j-kathirithamby-wells.md) and [Muhammd Yusoff Hashim](./muhammd-yusoff-hashim.md) (1985). [The Syair Mukokuko: Some Historical Aspects of a Nineteenth Century Sumatran Court Chronicle](./the-syair-mukokuko-some-historical-aspects-of-a-nineteenth-century-sumatran-court-chronicle.md). ** : 143
 - [W. Linehan](./w-linehan.md) (1951). [A stave of 16th century Malay poetry](./a-stave-of-16th-century-malay-poetry.md). *JMBRAS* 24(3): 153–154
 - [M. Lister](./martin-lister.md) (1894). [A Malay lullaby](./a-malay-lullaby.md). *JSBRAS* 25: 174

@@ -28,7 +28,7 @@ contributors:
   name: J.H. Loch
 - id: jm-gullick
   name: J.M. Gullick
-- id: mwf-tweedie
+- id: michael-wilmer-forbes-tweedie
   name: M.W.F. Tweedie
 - id: pdr-williams-hunt
   name: P.D.R. Williams-Hunt

@@ -40,7 +40,7 @@ Maxwell uses the juxtaposition to highlight discrepancies between the sources. H
 
 - The siege of Malacca lasted from the Selangor landings at Batang Tiga on 14 January 1784 to the decisive Dutch assault on 18 June 1784, a period of approximately five months (pp. 188–205).
 - The Dutch relief fleet under Admiral Jacob Pieter van Braam consisted of five warships (*Utrecht*, *Goes*, *Wassenaar*, *Monikkendam*, *Juno*) plus the Company's ship *Hinloopen*, lighters, and sloops, arriving in the roads on 29 May 1784 (p. 202).
-- In the final assault of 18 June, the Dutch captured twenty-four enemy vessels and a substantial arsenal including 29 *rantakas*, 4 iron [cannon](./cannon.md), 4 brass swivel guns, and over 700 rounds of shot of [various](./various.md) calibres (p. 205).
+- In the final assault of 18 June, the Dutch captured twenty-four enemy vessels and a substantial arsenal including 29 *rantakas*, 4 iron [cannon](./cannon.md), 4 brass swivel guns, and over 700 rounds of shot of various calibres (p. 205).
 - The Malay chronicle records Dutch losses in the final action at approximately seventy killed, including three officers, while Begbie's account gives enemy losses of 450 killed (pp. 176, 222).
 - The Company's armed ship *Dolphijn* blew up in the Malacca roads on 25 June 1784, killing 203 persons; only one body (the piper Rijk Adelaar) was recovered, and four Javanese and a Chinaman escaped (p. 207).
 - Raja Haji's body was positively identified on 22–23 June by a Malay named Intjeh Mangsoer and a Bugis prisoner named Akier, based on a scar on his thigh from a previous engagement at Linggi, his short teeth, and a black circular mark on his body; it was buried at the foot of St. Paul's Hill on 24 June (pp. 206–208).

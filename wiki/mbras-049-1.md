@@ -24,7 +24,7 @@ contributors:
   name: Haile N.S
 - id: hsu-yun-tsiao
   name: Hsu Yun-ts'iao
-- id: mwf-tweedie
+- id: michael-wilmer-forbes-tweedie
   name: M.W.F. Tweedie
 - id: tom-harrisson
   name: Tom Harrisson
@@ -129,7 +129,7 @@ articles:
 * [Some notes on the origin and development of naubat](./some-notes-on-the-origin-and-development-of-naubat.md) — [A. Seljuq](./a-seljuq.md) (pp. 141–142)
 * [Tom Harrisson, ornithologist](./tom-harrisson-ornithologist.md) — [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md) (pp. 143–144)
 * [Tom Harrisson: personal glimpses](./tom-harrisson-personal-glimpses.md) — [Haile N.S](./haile-ns.md) (pp. 145–146)
-* [Tom as I knew him](./tom-as-i-knew-him.md) — [B. Sandin](./b-sandin.md) (pp. 147–148)
+* [Tom as I knew him](./tom-as-i-knew-him.md) — [B. Sandin](./benedict-sandin.md) (pp. 147–148)
 * [Tom Harrisson, archaeologist](./tom-harrisson-archaeologist.md) — [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (pp. 149–150)
 * *European sources for the history of the Sultanate of Brunei in the 16th century. . Nicholl* — [Tom Harrisson](./tom-harrisson.md) (pp. 151–152) [Review]
 
@@ -137,7 +137,7 @@ articles:
 * [A. Seljuq](./a-seljuq.md)
 * [A. Sweeney](./amin-sweeney.md)
 * [A.J. Stockwell](./aj-stockwell.md)
-* [B. Sandin](./b-sandin.md)
+* [B. Sandin](./benedict-sandin.md)
 * [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md)
 * [Haile N.S](./haile-ns.md)
 * [Hsu Yun-ts'iao](./hsu-yun-tsiao.md)

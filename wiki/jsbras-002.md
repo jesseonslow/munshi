@@ -146,7 +146,7 @@ articles:
 * [Malay proverbs](./malay-proverbs.md) — [W.E. Maxwell](./sir-william-edward-maxwell.md) (pp. 136–162)
 * [A Malay nautch](./a-malay-nautch.md) — [Swettenham, F.A.](./sir-frank-swettenham.md) (pp. 163–167)
 * [“Pidgin” English](./pidgin-english.md) — [N.B. Dennys](./nicholas-belfield-dennys.md) (pp. 168–174)
-* [The founding of Singapore](./the-founding-of-singapore.md) — [T.S. Raffles](./ts-raffles.md) (pp. 175–182)
+* [The founding of Singapore](./the-founding-of-singapore.md) — [T.S. Raffles](./stamford-raffles.md) (pp. 175–182)
 * [Notes on two Perak manuscripts](./notes-on-two-perak-manuscripts.md) — [W.E. Maxwell](./sir-william-edward-maxwell.md) (pp. 183–193)
 * [The metalliferous formation of the peninsula](./the-metalliferous-formation-of-the-peninsula.md) — [D.D. Daly](./dd-daly.md) (pp. 194–198)
 * [Suggestions regarding a new Malay dictionary](./suggestions-regarding-a-new-malay-dictionary.md) — [C.J. Irving](./cj-irving.md) (pp. 199–204)
@@ -167,7 +167,7 @@ articles:
 * [L.C. Biggs](./lc-biggs.md)
 * [N. von Mikluho-MacLay](./n-von-mikluho-maclay.md)
 * [N.B. Dennys](./nicholas-belfield-dennys.md)
-* [T.S. Raffles](./ts-raffles.md)
+* [T.S. Raffles](./stamford-raffles.md)
 * [W.E. Maxwell](./sir-william-edward-maxwell.md)
 
 ## References

@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41492135
 
 # Several musical forms of Sabah, Malaysia
 
-[E.M. Frame](./em-frame.md)'s "Several musical forms of Sabah, Malaysia" (1976) is an ethnomusicological survey of traditional musical practices in the state of Sabah on the island of [Borneo](./borneo.md). Published in the *[Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, the article documents and categorises the diverse musical forms found among [Sabah](./sabah.md)'s [various](./various.md) ethnic groups, reflecting the cultural plurality of the region.
+[E.M. Frame](./em-frame.md)'s "Several musical forms of Sabah, Malaysia" (1976) is an ethnomusicological survey of traditional musical practices in the state of Sabah on the island of [Borneo](./borneo.md). Published in the *[Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*, the article documents and categorises the diverse musical forms found among [Sabah](./sabah.md)'s various ethnic groups, reflecting the cultural plurality of the region.
 
 ## Summary
 

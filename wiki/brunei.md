@@ -127,7 +127,7 @@ The Society's engagement with Brunei spans more than a century, from the ethnogr
 - [I. Larsen](./i-larsen.md) (2012). [The first Sultan of Sarawak and his links to Brunei and the Sambas dynasty, 1599–1826](./the-first-sultan-of-sarawak-and-his-links-to-brunei-and-the-.md). *JMBRAS* 85(2): 1–16
 - H. Low (1880). [Selesilah: book of the descent of the Rajas of Bruni](./selesilah-book-of-the-descent-of-the-rajas-of-bruni.md). *JSBRAS* 5: 1–35
 - [Hugh Low](./sir-hugh-low.md) et al. (1998). [Papers Relating to Brunei](./papers-relating-to-brunei.md). ** : 192
-- [Mohamed Suffian](./mohamed-suffian.md) (1983). [Tomb of “The King of Brunei” in Nanking](./tomb-of-the-king-of-brunei-in-nanking.md). *JMBRAS* 56(2): 1–6
+- [Mohamed Suffian](./mohamed-suffian-bin-hashim.md) (1983). [Tomb of “The King of Brunei” in Nanking](./tomb-of-the-king-of-brunei-in-nanking.md). *JMBRAS* 56(2): 1–6
 - [Hugh Low](./sir-hugh-low.md) et al. (1998). [Papers Relating to Brunei](./papers-relating-to-brunei.md). ** : 192
 - [Noorduyn. J](./noorduyn-j.md) and [H.E. Wilson](./he-wilson.md) (1993). [The Bugis inscription in the Udo-Udok cemetery in Brunei](./the-bugis-inscription-in-the-udo-udok-cemetery-in-brunei.md). *JMBRAS* 66(2): 103–112
 - [Abdul Latif bin Haji Ibrahim](./abdul-latif-bin-haji-ibrahim.md) and [P.M. Shariffuddin](./pm-shariffuddin.md) (1974). [Batu Tarsilah: the genealogical tablet of the Sultans of Brunei. Pengiran M. Shariffuddin and Abdul Latif bin Haji Ibrahim](./batu-tarsilah-the-genealogical-tablet-of-the-sultans-of-brun.md). *JMBRAS* 47: 87–95

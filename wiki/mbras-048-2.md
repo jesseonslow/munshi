@@ -108,7 +108,7 @@ articles:
 * [The early Cham language, and its relationship to Malay](./the-early-cham-language-and-its-relationship-to-malay.md) — [G.E. Marrison](./ge-marrison.md) (pp. 52–59)
 * [The “Sejarah Melayu” tradition of power and political structure: an assessment of relevant sections of the “Tuhfat-al-Nafis”](./the-sejarah-melayu-tradition-of-power-and-political-structur.md) — [T.J. Moy](./tj-moy.md) (pp. 64–78)
 * [Singapore’s pauper and Tan Tock Seng hospitals. Part I](./singapores-pauper-and-tan-tock-seng-hospitals-part-i.md) — [Y.K. Lee](./yk-lee.md) (pp. 79–111)
-* [A Balinese contribution to Malay literature](./a-balinese-contribution-to-malay-literature.md) — [C. Hooykaas](./c-hooykaas.md) (pp. 112–115)
+* [A Balinese contribution to Malay literature](./a-balinese-contribution-to-malay-literature.md) — [C. Hooykaas](./christian-hooykaas.md) (pp. 112–115)
 * [Peat and the coastal plain ecosystems as controls in prehistoric and present human demography (Southeast Asia](./peat-and-the-coastal-plain-ecosystems-as-controls-in-prehist.md) — [Tom Harrisson](./tom-harrisson.md) (pp. 116–118)
 * [Message sticks used by the Murut and Dusun people in Sabah](./message-sticks-used-by-the-murut-and-dusun-people-in-sabah.md) — [P.A. Burrough](./pa-burrough.md) (pp. 119–123)
 * [Majapahit revisited: external evidence on the geography and ethnology of East Java in the Majapahit period](./majapahit-revisited-external-evidence-on-the-geography-and-e.md) — [B.E. Colless](./be-colless.md) (pp. 124–161)
@@ -116,7 +116,7 @@ articles:
 
 ## Contributors
 * [B.E. Colless](./be-colless.md)
-* [C. Hooykaas](./c-hooykaas.md)
+* [C. Hooykaas](./christian-hooykaas.md)
 * [G.E. Marrison](./ge-marrison.md)
 * [J.M. Gullick](./john-michael-gullick.md)
 * [P.A. Burrough](./pa-burrough.md)

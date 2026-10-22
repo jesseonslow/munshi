@@ -25,7 +25,7 @@ publication_type: journal_article
 
 # Some Pierine butterflies new to Malaysia
 
-[J.C. Moulton](./john-coney-moulton.md), Director of the [Raffles](./stamford-raffles.md) Museum in [Singapore](./singapore.md), published this taxonomic note in 1923 describing Pierine [butterflies](./butterflies.md) (family Pieridae) new to [various](./various.md) parts of the [Malay](./malay.md) Peninsula and [Borneo](./borneo.md), with particular emphasis on island forms from Pulo Aor and Pulo Tioman off the East Coast. The paper records three new subspecies and documents the puzzling occurrence of two Palearctic species in the tropics, likely introduced by human agency.
+[J.C. Moulton](./john-coney-moulton.md), Director of the [Raffles](./stamford-raffles.md) Museum in [Singapore](./singapore.md), published this taxonomic note in 1923 describing Pierine [butterflies](./butterflies.md) (family Pieridae) new to various parts of the [Malay](./malay.md) Peninsula and [Borneo](./borneo.md), with particular emphasis on island forms from Pulo Aor and Pulo Tioman off the East Coast. The paper records three new subspecies and documents the puzzling occurrence of two Palearctic species in the tropics, likely introduced by human agency.
 
 ## Summary
 

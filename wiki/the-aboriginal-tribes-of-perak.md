@@ -38,7 +38,7 @@ The most substantial portion of the article concerns a musical performance by th
 
 ### Key Findings
 
-- Six Malays were punished for dealing in Sakei children in Ulu Perak; seven children were recovered from [various](./various.md) Malay villages by police action (p. 46).
+- Six Malays were punished for dealing in Sakei children in Ulu Perak; seven children were recovered from various Malay villages by police action (p. 46).
 - A Patani Malay confessed to employing "tame" Sakei to steal children, sometimes dispatching them for two months to Ulu Kelantan or Ulu Pahang, compensated with "a few trifling articles" (p. 47).
 - The blowpipe was loaded at the muzzle, with darts shaken down to a mouthpiece fitted with a soft fungal plug to prevent air loss; the mouthpiece was taken fully into the mouth (p. 48).
 - A Sakei man was killed by tribal consensus after being identified as possessed by a *pelisit* responsible for multiple deaths; his brother carried out the execution, and the man's child was sold to Malays to prevent the spirit from transferring to her (p. 48).

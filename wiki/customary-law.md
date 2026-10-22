@@ -145,7 +145,7 @@ The third phase, represented by Hooker's 1968 note [[4]](#ref-4), marks a shift 
 - [Kloss, C.B](./cb-kloss.md). Adatrechtbundels: Adat law bundle. {Notice} MB 4(1)
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1884). [The law and customs of the Malays with reference to the tenure of land](./the-law-and-customs-of-the-malays-with-reference-to-the-tenu.md). *JSBRAS* 13: 73–220
 - Anon. Maxwell, W.E. _Ganju_. *Reprint* 15
-- [T.S. Raffles](./ts-raffles.md) (1879). [The maritime code of the Malays](./the-maritime-code-of-the-malays.md). *JSBRAS* 4: 1–20
+- [T.S. Raffles](./stamford-raffles.md) (1879). [The maritime code of the Malays](./the-maritime-code-of-the-malays.md). *JSBRAS* 4: 1–20
 - [Taylor, E.N](./en-taylor.md). Malay family law on property. MB 15(1)
 - [Anon](./anon-and-unidentifiable-initials.md). _Undang-Undang Laut_. SB 3 and 4 and MB 29(3)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1928). [Kedah laws](./kedah-laws.md). *JMBRAS* 6(2): 1–44

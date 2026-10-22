@@ -18,33 +18,6 @@ type: person
 generated: true
 ---
 
-## Key Facts from the Records:
-- Sultan Ibrahim ibn Al-Marhum Sultan Abu Bakar, born c. 1873 (twenty-two when he came to the throne in 1895), ruled Johore from 1895 to 1959 [[1, p. 6]](#ref-1).
-- Titles: D.K., D.M.J., K.C.M.G. [[1, p. 1]](#ref-1).
-- His father, Sultan Abu Bakar, had secured Johore's independence from British Resident control via the 1885 Treaty [[1, p. 1]](#ref-1).
-- The 1895 Johore Constitution was drafted by his father to limit his impetuosity and present him as a constitutional monarch [[1, pp. 1–2]](#ref-1).
-- Dato Abdul Rahman was his secretary and close adviser for over ten years [[1, p. 2]](#ref-1).
-- Character: "extravagant and headstrong young man" [[1, p. 1]](#ref-1); "paradigm of a playboy Sultan" with stories about "his escapades, his women, horses, and gambling" [[1, p. 6]](#ref-1); "formidable temper" but "invincible charm" [[1, p. 6]](#ref-1).
-- Railway concession crisis 1901–1904: rejected Straits' offer to share cost, Swettenham pressured him, eventually signed convention in July 1904 [[1, pp. 7–14]](#ref-1).
-- Johore State Development Corporation scheme 1905: twenty-year monopoly of natural resources, killed by Colonial Office [[1, pp. 16–17]](#ref-1).
-- Rubber Estates of Johore, Ltd. concession November 1905: 25,000 acres, Swettenham as Director [[1, p. 19]](#ref-1).
-- 1906 Elgin interview: ordered to return to Johore, Advisory Board not recognised [[1, p. 21]](#ref-1).
-- 1909: Sultan asked for an officer as adviser; Campbell appointed; Johore placed in "Unfederated States" category [[1, p. 23]](#ref-1).
-- 1913: doubled allowance to $240,000; Prison scandal [[1, pp. 24–25]](#ref-1).
-- 1914 Treaty: incorporated Articles vi, viii, x of Pangkor Treaty; *surat akuan* preserved his rights [[1, pp. 26–27]](#ref-1).
-- Left for Europe shortly after signing 1914 Treaty [[1, p. 28]](#ref-1).
-
-## Structure Plan:
-1. Lede: who he was, titles, era, significance.
-2. ## Accession and Constitutional Framework (1895–1901)
-3. ## The Railway Concession and the Swettenham Crisis (1901–1906)
-4. ## Consolidation of Johore's Special Status (1907–1914)
-5. ## Legacy and Documentation
-
-Let me draft now, keeping to ~650 words.
-
----
-
 Sultan Ibrahim ibni Al-Marhum [Sultan Abu Bakar](./sultan-abu-bakar.md) (1873–1959), styled H.H. Sultan Ibrahim, D.K., D.M.J., K.C.M.G., was the sovereign Ruler of Johore from 1895 to 1959, the longest-reigning Malay monarch of the twentieth century in the Straits region [[1, p. 6]](#ref-1). His rule is best understood through the sustained diplomatic contest between himself and successive British Governors over the degree of external control exercised in his State, a struggle that defined [Johore](./johor.md)'s unique constitutional position among the [Malay](./malay.md) States [[1, pp. 1–28]](#ref-1).
 
 ## Accession and Constitutional Framework

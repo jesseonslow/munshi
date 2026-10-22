@@ -31,10 +31,10 @@ articles:
 **Date:** September 1920
 
 ## Table of Contents
-* [A curious Kelantan charm](./a-curious-kelantan-charm.md) — [J.D. Gimlette](./jd-gimlette.md) (pp. 116–118)
+* [A curious Kelantan charm](./a-curious-kelantan-charm.md) — [J.D. Gimlette](./john-desmond-gimlette.md) (pp. 116–118)
 
 ## Contributors
-* [J.D. Gimlette](./jd-gimlette.md)
+* [J.D. Gimlette](./john-desmond-gimlette.md)
 
 ## References
 <!-- Grounded occurrences and citations -->

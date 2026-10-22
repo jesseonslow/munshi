@@ -53,7 +53,7 @@ Short and Jackson conclude that the establishment of the Drainage and Irrigation
 
 ## Context
 
-- The study draws heavily on colonial *Annual Reports* (Perak, Kedah, Kelantan, Perlis, Selangor, FMS Public Works Department, FMS Department of Agriculture), the *Collected Reports on Krian 1892–1930*, and the 1931 *Report of the Rice Cultivation Committee*, supplemented by the 1893 *Rice Report* and [various](./various.md) *Perak Government Gazette* entries.
+- The study draws heavily on colonial *Annual Reports* (Perak, Kedah, Kelantan, Perlis, Selangor, FMS Public Works Department, FMS Department of Agriculture), the *Collected Reports on Krian 1892–1930*, and the 1931 *Report of the Rice Cultivation Committee*, supplemented by the 1893 *Rice Report* and various *Perak Government Gazette* entries.
 - Historiographically, the article fills a gap identified by the authors in the emerging [literature](./literature.md) on Malayan rice cultivation (citing Zaharah Haji Mahmud, R.D. Hill, Robert Ho, and J. Rutherford) by providing the first systematic account of the institutional and policy history of government irrigation, rather than focusing on individual schemes or agronomic systems.
 
 ## References

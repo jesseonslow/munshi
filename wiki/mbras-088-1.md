@@ -113,7 +113,7 @@ articles:
 ## Table of Contents
 * ['I am Ali Wallace': The Malay Assistant of Alfred Russel Wallace](./i-am-ali-wallace.md) — [John van Wyhe](./john-van-wyhe.md), [Gerrell M. Drawhorn](./gerrell-m-drawhorn.md) (pp. 3-31)
 * [A Peranakan family between Singapore and Shanghai: business-making, networks and identity, 1870s‒1910s](./a-peranakan-family-between-singapore-and-shanghai-business-m.md) — [S.J.C. Liu](./sjc-liu.md), [T.Y.H. Sim](./tyh-sim.md) (pp. 33–57)
-* [Historical documents relating to the Japanese occupation of Malaya. Comp. P.H. Kratoska](./historical-documents-relating-to-the-japanese-occupation-of-.md) — [Various](./various.md) (pp. 87–117)
+* [Historical documents relating to the Japanese occupation of Malaya. Comp. P.H. Kratoska](./historical-documents-relating-to-the-japanese-occupation-of-.md) — Various (pp. 87–117)
 
 ## Contributors
 * [B.W. Andaya](./barbara-watson-andaya.md)
@@ -124,7 +124,7 @@ articles:
 * [Ooi Keat Gin](./ooi-keat-gin.md)
 * [S.J.C. Liu](./sjc-liu.md)
 * [T.Y.H. Sim](./tyh-sim.md)
-* [Various](./various.md)
+* Various
 * [Y.H. Kobayashi](./yh-kobayashi.md)
 * [John van Wyhe](./john-van-wyhe.md)
 * [Gerrell M. Drawhorn](./gerrell-m-drawhorn.md)

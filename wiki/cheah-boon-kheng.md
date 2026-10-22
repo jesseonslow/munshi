@@ -57,5 +57,9 @@ published: false
 - (2011) The makers and keepers of Singapore history. ed Loh Kah Seng and Liew Khai Khiun. *JMBRAS* 84(2): 109–111
 - (2013) Anthony Reid and the study of the Southeast East Asian past. ed G. *JMBRAS* 86(1): 122–124
 
+## MBRAS Sources
+
+- Various (2015) [Remembering Dr Cheah Boon Kheng (1939-2015)](./obituary-cheah-boon-kheng.md) *JMBRAS* 88(2): 139-150
+
 ## References
 <!-- Grounded occurrences and citations -->

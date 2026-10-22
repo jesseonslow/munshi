@@ -53,7 +53,7 @@ Musa concludes that the historical record of Kedah provides a "clearer picture" 
 ## Context
 
 - The study draws primarily on Kedah State Secretariat files (SUK Kedah), Land Office district indexes (Baling, Kulim, Kubang Pasu, Padang Terap), Stamp Office and Estate Duty Office estate records, High Court and Lower Court files, and the 1911, 1921, and 1931 census reports—collections that had been underutilized in prior scholarship on Malay women.
-- Historiographically, the article extends the work of [Khoo Kay Jin](./khoo-kay-jin.md), who first identified the Kedah Stamp Office records as a neglected data base (1992), and contributes to the small body of historical (as opposed to sociological or anthropological) studies of Malay women's economic roles in the colonial period.
+- Historiographically, the article extends the work of [Khoo Kay Jin](./khoo-khay-jin.md), who first identified the Kedah Stamp Office records as a neglected data base (1992), and contributes to the small body of historical (as opposed to sociological or anthropological) studies of Malay women's economic roles in the colonial period.
 
 ## References
 <!-- Grounded occurrences and citations -->

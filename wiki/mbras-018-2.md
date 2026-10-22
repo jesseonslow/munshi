@@ -18,7 +18,7 @@ contributors:
   name: J. Staal
 - id: ja-baker
   name: J.A. Baker
-- id: mwf-tweedie
+- id: michael-wilmer-forbes-tweedie
   name: M.W.F. Tweedie
 - id: r-cardon
   name: R. Cardon

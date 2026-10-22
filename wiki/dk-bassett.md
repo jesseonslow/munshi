@@ -1,9 +1,10 @@
 ---
 id: dk-bassett
-title: D.K. Bassett
-canonical_name: D.K. Bassett
+title: Dr David Kenneth Bassett
+canonical_name: Dr David Kenneth Bassett
 aliases:
-- Bassett, D.K
+- Bassett, D.K.
+- D.K. Bassett
 type: person
 is_contributor: true
 status: stub
@@ -23,6 +24,10 @@ published: false
 - (1961) [Thomas Forrest, an eighteenth century mariner](./thomas-forrest-an-eighteenth-century-mariner.md). *JMBRAS* 34(2): 106–122
 - (1965) [Anglo-Malay relations, 1786–1795](./anglo-malay-relations-17861795.md). *JMBRAS* 38(2): 183–212
 - (1989) [Anglo-Kedah relations 1685–1765](./anglo-kedah-relations-16851765.md). *JMBRAS* 62(2): 1–17
+
+## MBRAS Sources
+
+- [J. Bastin](./john-bastin.md) [Obituary. Dr David Kenneth Bassett](./obituary-dr-david-kenneth-bassett.md). *JMBRAS* 62(2): 18-24
 
 ## References
 <!-- Grounded occurrences and citations -->

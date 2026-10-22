@@ -5,6 +5,7 @@ canonical_name: Thomas John Newbold
 aliases:
 - T.J. Newbold
 - T. J. Newbold
+- Captain Newbold
 broader: []
 narrower: []
 related: []
@@ -14,14 +15,13 @@ status: stub
 published: false
 ---
 
-# Thomas Moore
+# Captain Thomas John Newbold
 
 <!-- Synthesis engine: Insert introductory synthesis for Thomas Moore here -->
 
 ## MBRAS Sources
 
-- Bombay Times and Journal of Commerce. Obituary. SB 19
-- [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Obituary. *Reprint* 15
+- Bombay Times and Journal of Commerce. [Obituary](./obituary-thomas-john-newbold.md). SB 19: 142-149
 
 ## References
 <!-- Grounded occurrences and citations -->

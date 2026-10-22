@@ -175,7 +175,7 @@ articles:
 * [Kung Tian Cheng: From Confucian Scholar in Singapore to Reformer in the Chinese Republic](./kung-tian-cheng-from-confucian-scholar-in-singapore-to-refor.md) — [B. Tan](./b-tan.md) (pp. 81–97)
 * [Constructing Colonial Benevolence: Portraits of Persons with Leprosy in British Malaya](./constructing-colonial-benevolence-portraits-of-persons-with-.md) — [Por Heong Hong](./por-heong-hong.md) (pp. 99–120)
 * [Recording the Emergency: On the Historical Fiction of Jin Zhimang, Anthony Burgess, and Han Suyin](./recording-the-emergency-on-the-historical-fiction-of-jin-zhi.md) — [J. Chan](./j-chan.md) (pp. 121–148)
-* [The Trading Environment in the Melaka Straits, c. 1800–1830. Comp. P.H. Kratoska](./the-trading-environment-in-the-melaka-straits-c-18001830-com.md) — [P.H. Kratoska](./paul-h-kratoska.md), [Various](./various.md) (pp. 149–154)
+* [The Trading Environment in the Melaka Straits, c. 1800–1830. Comp. P.H. Kratoska](./the-trading-environment-in-the-melaka-straits-c-18001830-com.md) — [P.H. Kratoska](./paul-h-kratoska.md), Various (pp. 149–154)
 * *Carl A. Gibson-Hill: Photography, History, Boats, and Birds in Late-Colonial Malaya and Singapore. B. Luyt* — [Kwa Chong Guan](./kwa-chong-guan.md) (pp. 155–159) [Review]
 * *The Malay Nobat: A History of Power, Acculturation, and Sovereignty. L.N. Ross* — [Iskandar bin Raja Halid Raja](./iskandar-bin-raja-halid-raja.md) (pp. 159–161) [Review]
 * *Belitung, the afterlives of a shipwreck. N. Pearson* — [Y. Crowe](./y-crowe.md) (pp. 161–163) [Review]
@@ -200,7 +200,7 @@ articles:
 * [P.H. Kratoska](./paul-h-kratoska.md)
 * [Por Heong Hong](./por-heong-hong.md)
 * [Seng Guo-Quan](./seng-guo-quan.md)
-* [Various](./various.md)
+* Various
 * [Y. Crowe](./y-crowe.md)
 
 ## References

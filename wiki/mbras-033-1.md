@@ -28,7 +28,7 @@ contributors:
   name: K.G. Tregonning
 - id: m-sullivan
   name: M. Sullivan
-- id: mwf-tweedie
+- id: michael-wilmer-forbes-tweedie
   name: M.W.F. Tweedie
 - id: pe-de-josselin-de-jong
   name: P.E. de Josselin de Jong
@@ -76,8 +76,8 @@ articles:
   pages: '109'
   is_review: false
 - id: jmbras-33-1-p110
-  slug: ian-alister-macgregor
-  title: Ian Alister Macgregor
+  slug: ian-alister-macgregor-obituary
+  title: Obituary. Ian Alister Macgregor
   authors:
   - K.G. Tregonning
   pages: 110–111
@@ -141,7 +141,7 @@ articles:
 * [A Tambunan Dusun origin myth](./a-tambunan-dusun-origin-myth.md) — [T.R. Williams](./tr-williams.md) (pp. 95–103)
 * [Henry Nicholas Ridley. Obituary](./henry-nicholas-ridley-obituary.md) — [R.E. Holttum](./re-holttum.md) (pp. 104–109)
 * [Ivor Hugh Norman Evans. Obituary](./ivor-hugh-norman-evans-obituary.md) — [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (pp. 109)
-* [Ian Alister Macgregor](./ian-alister-macgregor.md) — [K.G. Tregonning](./kennedy-gordon-tregonning.md) (pp. 110–111)
+* [Obituary. Ian Alister Macgregor](./ian-alister-macgregor-obituary.md) — [K.G. Tregonning](./kennedy-gordon-tregonning.md) (pp. 110–111)
 * *The native policies of Sir Stamford Raffles in Java and Sumatra: an economic interpretation* — [C.N. Parkinson](./cn-parkinson.md) (pp. 112–113) [Review]
 * *Archaeological studies in Szechwan. Cheng Te-Kun* — [M. Sullivan](./m-sullivan.md) (pp. 113–115) [Review]
 * *A dictionary of Sea Dayak. N.C. Scott* — [E. Banks](./e-banks.md) (pp. 115–117) [Review]

@@ -1,13 +1,16 @@
 ---
 id: jv-mills
-title: J.V. Mills
-canonical_name: J.V. Mills
+title: John Vivian Gottlieb Mills
+canonical_name: John Vivian Gottlieb Mills
 aliases:
-- Mills, J.V
+- Mills, J.V.
+- J.V. Mills
 type: person
 is_contributor: true
 status: stub
 published: false
+deceased: true
+gender: male
 ---
 
 # J.V. Mills
@@ -29,6 +32,10 @@ published: false
 - (1974) [Arab and Chinese navigators in Malaysian waters in about A.D. 1500](./arab-and-chinese-navigators-in-malaysian-waters-in-about-ad-.md). *JMBRAS* 47(2): 1–82
 - (1997) [Eredia’s Description of Malacca](./eredias-description-of-malacca.md). *Reprint* 14: 347
 - (2007) [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). *Reprint* 25: 620
+
+## MBRAS Sources
+
+- [Tan Sri Mubin Sheppard](./mubin-sheppard.md) (1987). [Obituary. John Vivian Gottlieb Mills 1887-1987](./john-mills-obituary.md). *JMBRAS* 60(1): 97-98
 
 ## References
 <!-- Grounded occurrences and citations -->

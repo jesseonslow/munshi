@@ -20,7 +20,7 @@ published: false
 
 ## MBRAS Sources
 
-- [Matheson, V.](./virginia-matheson.md) Cyril Skinner. Obituary. MB 60(1)
+- [Matheson, V.](./virginia-matheson.md) [Cyril Skinner. Obituary](./cyril-skinner-obituary.md). MB 60(1)
 
 ## Bibliography
 - (1965) [The Civil War in Kelantan in 1839](./the-civil-war-in-kelantan-in-1839.md). *Monograph* 2: 176

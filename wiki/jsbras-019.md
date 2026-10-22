@@ -85,6 +85,13 @@ articles:
   - R. B. Sharpe
   pages: 125–141
   is_review: false
+- id: jsbras-19-1-p142
+  slug: obituary-thomas-john-newbold
+  title: Obituary Captain Thomas John Newbold
+  authors:
+  - Anon
+  pages: 142–149
+  is_review: false
 - id: jsbras-19-1-p151
   slug: treaty-with-java
   title: Treaty with Java
@@ -108,11 +115,12 @@ articles:
 * [Summary of the report on the pomeloe moth](./summary-of-the-report-on-the-pomeloe-moth.md) — [L. Wray](./l-wray.md) (pp. 83–86)
 * [Exploring expedition from Selama, Perak, over the mountains to Pong, Patani, in November](./exploring-expedition-from-selama-perak-over-the-mountains-to.md) — [A.T. Dew](./at-dew.md) (pp. 105–120)
 * [Birds from Perak](./birds-from-perak.md) — [R. B. Sharpe](./r-b-sharpe.md) (pp. 125–141)
-* [Treaty with Java](./treaty-with-java.md) — [Haughton H.T](./haughton-ht.md) (pp. 151–152)
+* [Obituary: Captain Thomas John Newbold](./obituary-thomas-john-newbold.md) — Anon (pp. 142-149)
+* [Treaty with Java](./treaty-with-java.md) — [H.T. Haughton](./haughton-ht.md) (pp. 151–152)
 
 ## Contributors
 * [A.T. Dew](./at-dew.md)
-* [Haughton H.T](./haughton-ht.md)
+* [H.T. Haughton](./haughton-ht.md)
 * [L. Wray](./l-wray.md)
 * [M. Lister](./martin-lister.md)
 * [R. B. Sharpe](./r-b-sharpe.md)

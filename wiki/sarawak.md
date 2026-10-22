@@ -118,7 +118,7 @@ More recent work has continued to challenge established narratives. Reece's 2008
 - [I. Larsen](./i-larsen.md) (2012). [The first Sultan of Sarawak and his links to Brunei and the Sambas dynasty, 1599–1826](./the-first-sultan-of-sarawak-and-his-links-to-brunei-and-the-.md). *JMBRAS* 85(2): 1–16
 - [Ooi Keat Gin](./ooi-keat-gin.md) (2024). [The Tribulations of a Man Who Would Be King: Anthoni Brooke of Sarawak (1912–2011](./the-tribulations-of-a-man-who-would-be-king-anthoni-brooke-o.md). *JMBRAS* 97: 53–85
 - [R.H.W. Reece](./rhw-reece.md) (2008). [‘My dear treasurer’: Rajah Charles Brooke’s correspondence with F.H. Dallas, 1902-1917](./my-dear-treasurer-rajah-charles-brookes-correspondence-with-.md). *JMBRAS* 81(2): 19–44
-- [B. Sandin](./b-sandin.md) (1977). [Tusut](./tusut.md). *JMBRAS* 50: 1–3
+- [B. Sandin](./benedict-sandin.md) (1977). [Tusut](./tusut.md). *JMBRAS* 50: 1–3
 - [Mubin Sheppard](./mubin-sheppard.md) (1991). [A patriot’s memorial in Kuching](./a-patriots-memorial-in-kuching.md). *JMBRAS* 64: 119–126
 - [N. Tarling](./nicholas-tarling.md) (1970). [Britain and Sarawak in the twentieth century: Raja Charles, Raja Vyner and the Colonial Office](./britain-and-sarawak-in-the-twentieth-century-raja-charles-ra.md). *JMBRAS* 43(2): 25–52
 - [Tarling, N.](./nicholas-tarling.md) Brooke rule in Sarawak and its principles. MB 65(1)

@@ -86,6 +86,13 @@ articles:
   - H.E. Wilson
   pages: 103–112
   is_review: false
+- id: jmbras-66-2-p113
+  slug: obituary-michael-wilmer-forbes-tweedie
+  title: Obituary. Michael Wilmer Forbes Tweedie
+  authors:
+  - Anon
+  pages: 113–114
+  is_review: false
 - id: jmbras-66-2-p115
   slug: null
   title: Glimpses of Selangor 1860–1898. J. Gullick
@@ -111,8 +118,7 @@ articles:
   is_review: true
 - id: jmbras-66-2-p123
   slug: null
-  title: 'Female and male in Borneo: contributions and challenges to gender studies.
-    .H. Sutlive'
+  title: 'Female and male in Borneo: contributions and challenges to gender studies. H. Sutlive'
   authors:
   - R. Waterson
   pages: 123–126
@@ -131,6 +137,9 @@ articles:
 * [Recent archaeological discoveries in Sungai Mas, Kedah. Nik Hassan Suhaimi bin Nik Abd. Rahman and Kamaruddin bin Zakaria](./recent-archaeological-discoveries-in-sungai-mas-kedah-nik-ha.md) — [Hassan Shuhaimi Nik, bin Nik Abdul Rahman](./hassan-shuhaimi-nik-bin-nik-abdul-rahman.md), [Kamarudin bin Zakaria](./kamarudin-bin-zakaria.md) (pp. 73–80)
 * [Malay manuscripts: materials and problems of conservation](./malay-manuscripts-materials-and-problems-of-conservation.md) — [Ding Choo Ming](./ding-choo-ming.md) (pp. 81–102)
 * [The Bugis inscription in the Udo-Udok cemetery in Brunei](./the-bugis-inscription-in-the-udo-udok-cemetery-in-brunei.md) — [Noorduyn. J](./noorduyn-j.md), [H.E. Wilson](./he-wilson.md) (pp. 103–112)
+* [Obituary. Michael Wilmer Forbes Tweedie](./obituary-michael-wilmer-forbes-tweedie.md) — Anon (pp. 113–114)
+
+### Reviews
 * *Glimpses of Selangor 1860–1898. J. Gullick* — [H.S. Barlow](./henry-sackville-barlow.md) (pp. 115–116) [Review]
 * *Singapore and the Indonesian revolution. Suryono Darusma* — [S. Dobbs](./s-dobbs.md) (pp. 118–120) [Review]
 * *Family and state: the formation of a Sino-Thai tin-mining dynasty 1797–1932. J. Cushman. .J. Reynolds* — [Heng Pek Koon](./heng-pek-koon.md), [C.J. Reynolds](./cj-reynolds.md) (pp. 121–122) [Review]

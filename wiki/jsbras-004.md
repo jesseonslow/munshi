@@ -83,7 +83,7 @@ articles:
 **Date:** December 1879
 
 ## Table of Contents
-* [The maritime code of the Malays](./the-maritime-code-of-the-malays.md) — [T.S. Raffles](./ts-raffles.md) (pp. 1–20)
+* [The maritime code of the Malays](./the-maritime-code-of-the-malays.md) — [T.S. Raffles](./stamford-raffles.md) (pp. 1–20)
 * [About Kinta](./about-kinta.md) — [H.W.C. Leech](./hwc-leech.md) (pp. 21–33)
 * [About Slim and Bernam](./about-slim-and-bernam.md) — [H.W.C. Leech](./hwc-leech.md) (pp. 34–45)
 * [The aboriginal tribes of Perak](./the-aboriginal-tribes-of-perak.md) — [W.E. Maxwell](./sir-william-edward-maxwell.md) (pp. 46–50)
@@ -95,7 +95,7 @@ articles:
 * [A.H. Everett](./alfred-hart-everett.md)
 * [H.W.C. Leech](./hwc-leech.md)
 * [T.I. Rowell](./ti-rowell.md)
-* [T.S. Raffles](./ts-raffles.md)
+* [T.S. Raffles](./stamford-raffles.md)
 * [W.E. Maxwell](./sir-william-edward-maxwell.md)
 
 ## References

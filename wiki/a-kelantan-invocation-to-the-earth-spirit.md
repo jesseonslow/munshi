@@ -29,7 +29,7 @@ This short note by [R. O. Winstedt](./richard-olaf-winstedt.md) (1925) presents 
 
 ## Summary
 
-The note records a full [Malay](./malay.md)-language invocation to the Earth Genie, also called the Black Genie, who is said to dwell in the cracks of the earth and control earth-borne and water-borne diseases. The text calls upon the spirit by numerous epithets and summons his [various](./various.md) attendants (puak) before offering a tribute of produce (p. 83). Winstedt identifies the figure as Shiva in his aspect of Kala, noting the description "eight-headed, with seven patches on his skin, the hairs of his body upside down, a smear on his forehead and skin-disease on his feet" (p. 83). He [flags](./flags.md) the text as linguistically difficult and invites a student of the [Kelantan](./kelantan.md) [dialect](./dialects-and-dictionaries.md) to assist in resolving its difficulties.
+The note records a full [Malay](./malay.md)-language invocation to the Earth Genie, also called the Black Genie, who is said to dwell in the cracks of the earth and control earth-borne and water-borne diseases. The text calls upon the spirit by numerous epithets and summons his various attendants (puak) before offering a tribute of produce (p. 83). Winstedt identifies the figure as Shiva in his aspect of Kala, noting the description "eight-headed, with seven patches on his skin, the hairs of his body upside down, a smear on his forehead and skin-disease on his feet" (p. 83). He [flags](./flags.md) the text as linguistically difficult and invites a student of the [Kelantan](./kelantan.md) [dialect](./dialects-and-dictionaries.md) to assist in resolving its difficulties.
 
 ## References
 <!-- Grounded occurrences and citations -->

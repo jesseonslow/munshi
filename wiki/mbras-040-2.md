@@ -20,7 +20,7 @@ contributors:
   name: G. Hodgson
 - id: mohamed-amin-hassan
   name: Mohamed Amin Hassan
-- id: nik-tan-sri-ahmad-kamil
+- id: nik-amad-kamil
   name: Nik, Tan Sri Ahmad Kamil
 - id: s-arasaratnam
   name: S. Arasaratnam
@@ -94,8 +94,24 @@ articles:
 **Series:** [Journal of the Malayan/Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md)  
 **Date:** December 1967
 
+The Council of the Malaysian Branch of the Royal Asiatic Society, many of whose members had the heart warming and stimulating pleasure of a close acquaintance with Sir Richard Winstedt, offer this issue of the Journal as a valedictory tribute.
+
+No contributor’s name is as familiar to members of the Society and no individual contributed more lavishly to the Journal than Sir Richard.
+
+But any impression which may have been harboured that Sir Richard was able to find time for his research and the writing of his histories (to mention only one major section of his literary work), because he held an official appointment which allowed him ample leisure, has been finally dispelled by a passage in Professor Bastin’s Introduction to the volume of essays, entitled *Malayan and Indonesian Studies*, which was presented to Sir Richard on his 85th birthday in 1963. I will quote it in full.
+
+“Winstedt’s first full-dress work in this field was a ‘History of Johore’, which was published in the JMBRAS in 1932, the year following his appointment as General Adviser to that State. Historical monographs of Perak, Selangor and Negri Sembilan soon followed, and these led in 1935 to the important, and in many ways remarkable book, ‘A History of Malaya’. Like most of Winstedt’s writings of this period, this work was written between half past four and eight in the morning, before the daily routine of his official life began.”
+
+It may be opportune to observe that the Journal of the Malayan Branch of the Royal Asiatic Society provided the medium by which much of Sir Richard’s most important work in the field of Malayan historical and literary research was first made available to the scholarly public. In the 1930’s, when many of his major monographs were written, there was no publisher in Malaya who was willing to sink capital in such long-term literary investment, and the potential market for such publications in Malaya was then negligible.
+
+It was therefore providential that while Sir Richard delved into the memories and the documentary treasure chests of a vanishing generation and dedicated most of his leisure to the exacting task of compiling, from the fruits of his research, his historical monographs, his detailed studies of Malay literature and Malay Law, and his numerous essays on Malay beliefs, customs, folklore and crafts, the Council of the Society waited, not unlike a group of literary midwives, ever anxious to offer each newcomer a warm welcome and a worthy habiliment.
+
+It is in a spirit of gratitude and admiration that the present Council of the Society dedicates this latest issue of the Journal to our most distinguished predecessor
+
+Sir Richard Olof Winstedt, K.B.E., C.M.G., F.B.A., D.Litt (Oxon), Hon. LLD., Malaya
+
 ## Table of Contents
-* [Foreword {to the volume of the journal dedicated to Sir Richard Winstedt](./foreword-to-the-volume-of-the-journal-dedicated-to-sir-richa.md) — [Nik, Tan Sri Ahmad Kamil](./nik-tan-sri-ahmad-kamil.md) (pp. 1–2)
+* [Foreword {to the volume of the journal dedicated to Sir Richard Winstedt](./foreword-to-the-volume-of-the-journal-dedicated-to-sir-richa.md) — [Nik, Tan Sri Ahmad Kamil](./nik-amad-kamil.md) (pp. 1–2)
 * [Some aspects of the Federation of the Malay States, 1896–1910](./some-aspects-of-the-federation-of-the-malay-states-18961910.md) — [E. Thio](./e-thio.md) (pp. 3–15)
 * [A Thai version of Newbold’s “Hikayat Patani”](./a-thai-version-of-newbolds-hikayat-patani.md) — [D.K. Wyatt](./dk-wyatt.md) (pp. 15–37)
 * [Three Malay historical writings in the first half of the seventeenth century](./three-malay-historical-writings-in-the-first-half-of-the-sev.md) — [T. Iskandar](./t-iskandar.md) (pp. 38–53)
@@ -110,7 +126,7 @@ articles:
 * [E. Thio](./e-thio.md)
 * [G. Hodgson](./g-hodgson.md)
 * [Mohamed Amin Hassan](./mohamed-amin-hassan.md)
-* [Nik, Tan Sri Ahmad Kamil](./nik-tan-sri-ahmad-kamil.md)
+* [Nik, Tan Sri Ahmad Kamil](./nik-amad-kamil.md)
 * [S. Arasaratnam](./s-arasaratnam.md)
 * [T. Iskandar](./t-iskandar.md)
 

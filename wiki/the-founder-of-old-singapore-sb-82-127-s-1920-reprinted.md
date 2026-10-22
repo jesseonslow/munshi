@@ -25,7 +25,7 @@ publication_type: reprint
 
 # The founder of old Singapore. SB 82: {127} S 1920. Reprinted
 
-A short note by [R. O. Winstedt](./richard-olaf-winstedt.md) examining the legendary founder of [old Singapore](./old-singapore.md), Sang Nila Utama, and the [various](./various.md) [traditions](./traditions.md) surrounding his identity and lineage (p. 42).
+A short note by [R. O. Winstedt](./richard-olaf-winstedt.md) examining the legendary founder of [old Singapore](./old-singapore.md), Sang Nila Utama, and the various [traditions](./traditions.md) surrounding his identity and lineage (p. 42).
 
 ## Summary
 

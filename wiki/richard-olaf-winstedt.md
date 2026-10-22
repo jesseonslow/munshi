@@ -22,7 +22,7 @@ published: false
 
 ## MBRAS Sources
 
-- [Nik, Tan Sri Ahmad Kamil](./nik-tan-sri-ahmad-kamil.md) (1967). [Foreword {to the volume of the journal dedicated to Sir Richard Winstedt](./foreword-to-the-volume-of-the-journal-dedicated-to-sir-richa.md). *JMBRAS* 40(2): 1–2
+- [Nik, Tan Sri Ahmad Kamil](./nik-amad-kamil.md) (1967). [Foreword {to the volume of the journal dedicated to Sir Richard Winstedt](./foreword-to-the-volume-of-the-journal-dedicated-to-sir-richa.md). *JMBRAS* 40(2): 1–2
 
 ## Bibliography
 - (1906) [Some mouse-deer tales](./some-mouse-deer-tales.md). *JSBRAS* 45: 61–69
@@ -114,7 +114,6 @@ published: false
 - (1941) [Raja Langit, the celestial emperor](./raja-langit-the-celestial-emperor.md). *JMBRAS* 19(2): 243
 - (1947) [Keramat see Karamat Kingship and enthronement in Malaya](./keramat-see-karamat-kingship-and-enthronement-in-malaya.md). *JMBRAS* 20(1): 129–139
 - (1947) [Notes on Malay subjects](./notes-on-malay-subjects.md). *JMBRAS* 20(1): 140–142
-- (1947) [Richard James Wilkinson: Obituary](./richard-james-wilkinson-obituary.md). *JMBRAS* 20(1): 143–144
 - (1948) [A Malay legal digest compiled for ‘Abd al-Ghafur Muhaiyuddin Shah, Sultan of Pahang, 1592–1614 A.D., with undated additions. .E](./a-malay-legal-digest-compiled-for-abd-al-ghafur-muhaiyuddin-.md). *JMBRAS* 21(1): 1–67
 - (1949) [A Panji tale from Kelantan](./a-panji-tale-from-kelantan.md). *JMBRAS* 22(1): 53–60
 - (1949) [The Ligor inscription](./the-ligor-inscription.md). *JMBRAS* 22(1): 176–177
@@ -133,6 +132,10 @@ published: false
 - (1979) [A History of Johore](./a-history-of-johore.md). *Reprint* 6: 240
 - (1996) [A History of Classical Malay Literature](./a-history-of-classical-malay-literature.md). *Reprint* 12: 266
 - (1998) [Papers Relating to Brunei](./papers-relating-to-brunei.md). *Reprint* 18: 192
+
+### Obituaries
+
+- (1947) [Richard James Wilkinson: Obituary](./richard-james-wilkinson-obituary.md). *JMBRAS* 20(1): 143–144
 
 ### Reviews
 - (1917) Brandstetter’s Indonesian linguistics. *JSBRAS* 76: 69–72

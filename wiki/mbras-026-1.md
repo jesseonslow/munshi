@@ -36,7 +36,7 @@ contributors:
   name: J.M. Gullick
 - id: js-bastin
   name: J.S. Bastin
-- id: mwf-tweedie
+- id: michael-wilmer-forbes-tweedie
   name: M.W.F. Tweedie
 - id: pg-de-bruijn
   name: P.G. de Bruijn

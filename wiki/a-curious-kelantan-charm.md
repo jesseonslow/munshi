@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41561338
 
 # A curious Kelantan charm
 
-[J.D. Gimlette](./jd-gimlette.md), writing in 1920 for the [Journal of the Straits Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md), examines a talismanic belt recovered from the body of an unidentified [Malay](./malay.md) robber killed during a break-in in [Kelantan](./kelantan.md) in 1917. The article combines forensic description of the object's physical components with ethnographic testimony from local [police](./police.md), a Siamese high priest, and [Kelantan](./kelantan.md) informants to assess the charm's purported protective and criminal functions.
+[J.D. Gimlette](./john-desmond-gimlette.md), writing in 1920 for the [Journal of the Straits Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md), examines a talismanic belt recovered from the body of an unidentified [Malay](./malay.md) robber killed during a break-in in [Kelantan](./kelantan.md) in 1917. The article combines forensic description of the object's physical components with ethnographic testimony from local [police](./police.md), a Siamese high priest, and [Kelantan](./kelantan.md) informants to assess the charm's purported protective and criminal functions.
 
 ## Summary
 

@@ -39,7 +39,7 @@ The bilingual presentation—English translation on pp. 59–61, Malay text on p
 ### Key Findings
 
 - Source attribution: the tale was narrated by Mat Nordin of Kota Stia, who stated he learnt it in boyhood; no further provenance is recorded (p. 59).
-- The stipulated marriage price is two hundred and fifty banana stems (*dua ratus lima puloh perdu pisang*), and the wedding feast consists exclusively of [various](./various.md) kinds of bananas (pp. 59, 62).
+- The stipulated marriage price is two hundred and fifty banana stems (*dua ratus lima puloh perdu pisang*), and the wedding feast consists exclusively of various kinds of bananas (pp. 59, 62).
 - The story is printed in two [languages](./languages.md): an English translation (pp. 59–61) and the original Malay text (pp. 62–64), the latter in a romanised orthography typical of early twentieth-century Straits Malay publications.
 - The tale's central comic device is the fishing-pond trick, in which Awang consumes his father-in-law's entire bait supply (two combs of ripe golden bananas, counted by Awang) before the climactic drowning (pp. 60–61, 63).
 - The Malay text preserves colloquial Straits Malay features (e.g., *sahaya*, *tuan*, *mëngail*, *bëngkok*) consistent with a Peninsular Malay vernacular register (pp. 62–64).

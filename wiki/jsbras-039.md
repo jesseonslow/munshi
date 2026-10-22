@@ -141,9 +141,9 @@ articles:
 **Date:** June 1903
 
 ## Table of Contents
-* [Notes on a trip to Gunong Benom in Pahang](./notes-on-a-trip-to-gunong-benom-in-pahang.md) — [W.D. Barnes](./wd-barnes.md) (pp. 1–18)
+* [Notes on a trip to Gunong Benom in Pahang](./notes-on-a-trip-to-gunong-benom-in-pahang.md) — [W.D. Barnes](./warren-delabere-barnes.md) (pp. 1–18)
 * [Notes on the formation of words in Malay and cognate languages](./notes-on-the-formation-of-words-in-malay-and-cognate-languag.md) — [H.L.E. Luering](./hle-luering.md) (pp. 19–37)
-* *The Sakai and Semang languages in the Malay Peninsula and their relation to the MonKhmer languages. P.D. Schmidt* — [W.D. Barnes](./wd-barnes.md) (pp. 38–45) [Review]
+* *The Sakai and Semang languages in the Malay Peninsula and their relation to the MonKhmer languages. P.D. Schmidt* — [W.D. Barnes](./warren-delabere-barnes.md) (pp. 38–45) [Review]
 * [The comparative philology of the Sakai and Semang dialects of the Malay Peninsula – a review](./the-comparative-philology-of-the-sakai-and-semang-dialects-o.md) — [C.O. Blagden](./co-blagden.md) (pp. 47–63)
 * [The contents of a Dyak medicine chest](./the-contents-of-a-dyak-medicine-chest.md) — [C. Hose](./c-hose.md) (pp. 65–70)
 * [New Malay orchids](./new-malay-orchids.md) — [H.N. Ridley](./henry-nicholas-ridley.md) (pp. 71–87)
@@ -165,7 +165,7 @@ articles:
 * [Hanitsch R](./hanitsch-r.md)
 * [P. Cameron](./p-cameron.md)
 * [R.S. Shelford](./rs-shelford.md)
-* [W.D. Barnes](./wd-barnes.md)
+* [W.D. Barnes](./warren-delabere-barnes.md)
 * [W.W. Skeat](./walter-william-skeat.md)
 
 ## References

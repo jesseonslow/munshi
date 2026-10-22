@@ -110,7 +110,7 @@ articles:
 * [Spolia mentawiensia: Dermaptera. Introd. C.B. Kloss](./spolia-mentawiensia-dermaptera-introd-cb-kloss.md) — [A. Borelli](./a-borelli.md) (pp. 384–391)
 * [Spolia mentawiensia. Fulgoroidea. Hornoptera. Introd. C.B. Kloss](./spolia-mentawiensia-fulgoroidea-hornoptera-introd-cb-kloss.md) — [F. Muir](./f-muir.md) (pp. 392–412)
 * [Note on the word “selaseh”](./note-on-the-word-selaseh.md) — [H. Overbeck](./h-overbeck.md) (pp. 420–421)
-* [A bee bomor](./a-bee-bomor.md) — [J.D. Gimlette](./jd-gimlette.md) (pp. 421–422)
+* [A bee bomor](./a-bee-bomor.md) — [J.D. Gimlette](./john-desmond-gimlette.md) (pp. 421–422)
 
 ## Contributors
 * [A. Borelli](./a-borelli.md)
@@ -118,7 +118,7 @@ articles:
 * [F. Muir](./f-muir.md)
 * [F.W. Foxworthy](./fw-foxworthy.md)
 * [H. Overbeck](./h-overbeck.md)
-* [J.D. Gimlette](./jd-gimlette.md)
+* [J.D. Gimlette](./john-desmond-gimlette.md)
 * [W. Linehan](./w-linehan.md)
 * [‘Ali bin Raja Haji Ahmad Raja Haji](./ali-bin-raja-haji-ahmad-raja-haji.md)
 

@@ -52,7 +52,7 @@ The article establishes that the 1408 visit was not merely a ceremonial tributar
 
 ## Context
 
-- The tomb at Shih-tzu Kang is now maintained by the National Preservation of Cultural Relics Unit and is referenced in connection with Tun [Mohamed Suffian](./mohamed-suffian.md)'s 1983 visit, which prompted the *People's Daily* article translated by Su Cheng Yee (p. 1).
+- The tomb at Shih-tzu Kang is now maintained by the National Preservation of Cultural Relics Unit and is referenced in connection with Tun [Mohamed Suffian](./mohamed-suffian-bin-hashim.md)'s 1983 visit, which prompted the *People's Daily* article translated by Su Cheng Yee (p. 1).
 - Brown's article was originally published in the *Brunei Museum Journal* (1974) and republished here with the author's permission, indicating its continued relevance to Bruneian historiography (p. 6).
 
 ## References

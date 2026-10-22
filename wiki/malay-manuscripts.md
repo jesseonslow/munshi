@@ -57,7 +57,7 @@ From the 1960s onward, the focus shifted toward textual criticism and material c
 - [Ding Choo Ming](./ding-choo-ming.md) (1993). [Malay manuscripts: materials and problems of conservation](./malay-manuscripts-materials-and-problems-of-conservation.md). *JMBRAS* 66(2): 81–102
 - [F.W. Douglas](./fw-douglas.md) (1955). [The MSS of the Hikayat Iskander](./the-mss-of-the-hikayat-iskander.md). *JMBRAS* 28: 161–162
 - [Ellen, R.F](./rf-ellen.md). Hervey MSS at the Wellcome Institute. MB 54(1)
-- [C. Hooykaas](./c-hooykaas.md) (1965). [A note on the Maha-Bharata in Malaysia and Indonesia: Sabha-Parva found in Bali](./a-note-on-the-maha-bharata-in-malaysia-and-indonesia-sabha-p.md). *JMBRAS* 38(2): 125–128
+- [C. Hooykaas](./christian-hooykaas.md) (1965). [A note on the Maha-Bharata in Malaysia and Indonesia: Sabha-Parva found in Bali](./a-note-on-the-maha-bharata-in-malaysia-and-indonesia-sabha-p.md). *JMBRAS* 38(2): 125–128
 - [R. Jones](./r-jones.md) (1972). [The dating of Ms Maxwell 93 in the Royal Asiatic Society Library](./the-dating-of-ms-maxwell-93-in-the-royal-asiatic-society-lib.md). *JMBRAS* 45: 116–118
 - [E.U. Kratz](./eu-kratz.md) (1980). [A brief description of the “Malay” manuscripts of the “Overbeck Collection” at the Museum Pusat, Jakarta](./a-brief-description-of-the-malay-manuscripts-of-the-overbeck.md). *JMBRAS* 53: 90–106
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1878). [Notes on two Perak manuscripts](./notes-on-two-perak-manuscripts.md). *JSBRAS* 2: 183–193

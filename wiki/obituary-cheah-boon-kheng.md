@@ -6,6 +6,34 @@ canonical_name: 'Remembering Dr Cheah Boon Kheng (1939-2015)'
 type: publication
 authors:
 - Paul H. Kratoska
+- Stephen Leong
+- Anthony Reid
+- Kobkua Suwannathat-Pian
+- Tan Kim Hong
+- Barbara Andaya
+- Leonard Andaya
+- Patricia Lim
+- Loh Wei Leng
+- Geoff Wade
+- Lee Kam Hing
+- Khasnor Johan
+- Hara Fujio
+- Michael Ong
+- Jomo Kwame Sundaram
+- Tengku Mohamed Fauzi Hamid
+- R.R. Sethu
+- Lim Chung Tat
+- Sharom Ahmat
+- Abu Talib Ahmad
+- Carl Trocki
+- Nicholas Tarling
+- Ahmat Adam
+- John Butcher
+- John Drabble
+- Noor Azlina Yunus
+- Gareth Richards
+- Nor Hayati Hussain
+- Annabel Gallop
 year: 2015
 journal_code: JMBRAS
 volume: 88

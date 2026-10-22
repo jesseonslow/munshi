@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41559915
 
 # Malay place names of Hindu origin
 
-[F.W. Douglas](./fw-douglas.md)'s short note examines the Sanskrit and Hindu etymological roots of [various](./various.md) Malay place names, arguing that many toponyms in the [Malay](./malay.md) Peninsula derive from the period of Hindu cultural influence, particularly the cult of Shiva.
+[F.W. Douglas](./fw-douglas.md)'s short note examines the Sanskrit and Hindu etymological roots of various Malay place names, arguing that many toponyms in the [Malay](./malay.md) Peninsula derive from the period of Hindu cultural influence, particularly the cult of Shiva.
 
 ## Summary
 

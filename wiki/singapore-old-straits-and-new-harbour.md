@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41561140
 
 # Singapore old Straits and new harbour
 
-[W.D. Barnes](./wd-barnes.md) published this article in 1911 to correct two persistent local misconceptions about Singapore's maritime geography: that the Selat Tebrau constituted the "old Straits of Singapore," and that Admiral Keppel discovered the passage through New Harbour. Drawing on a chronological sequence of primary sources spanning nearly five centuries, Barnes demonstrates that the "old Straits of [Singapore](./singapore.md)" were in fact the waterway now known as [Keppel Harbour](./keppel-harbour.md), and that it had been in continuous use by [European](./european.md) navigators long before Keppel's arrival in 1848.
+[W.D. Barnes](./warren-delabere-barnes.md) published this article in 1911 to correct two persistent local misconceptions about Singapore's maritime geography: that the Selat Tebrau constituted the "old Straits of Singapore," and that Admiral Keppel discovered the passage through New Harbour. Drawing on a chronological sequence of primary sources spanning nearly five centuries, Barnes demonstrates that the "old Straits of [Singapore](./singapore.md)" were in fact the waterway now known as [Keppel Harbour](./keppel-harbour.md), and that it had been in continuous use by [European](./european.md) navigators long before Keppel's arrival in 1848.
 
 ## Summary
 

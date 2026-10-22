@@ -25,7 +25,7 @@ publication_type: journal_article
 
 # Tomb of “The King of Brunei” in Nanking
 
-Tun [Mohamed Suffian](./mohamed-suffian.md)'s 1983 account documents his first-hand visit to the tomb of the Bruneian king who died in Nanking in 1408 during the Yongle reign, providing a rare eyewitness description of the site and its stone figures. The article reconstructs the diplomatic and ceremonial context of the king's visit to Ming [China](./china.md) from [Chinese](./chinese.md) sources, while also recording the practical circumstances of the 1983 pilgrimage itself.
+Tun [Mohamed Suffian](./mohamed-suffian-bin-hashim.md)'s 1983 account documents his first-hand visit to the tomb of the Bruneian king who died in Nanking in 1408 during the Yongle reign, providing a rare eyewitness description of the site and its stone figures. The article reconstructs the diplomatic and ceremonial context of the king's visit to Ming [China](./china.md) from [Chinese](./chinese.md) sources, while also recording the practical circumstances of the 1983 pilgrimage itself.
 
 ## Summary
 

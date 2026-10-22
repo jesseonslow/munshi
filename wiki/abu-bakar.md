@@ -1,9 +1,12 @@
 ---
 id: abu-bakar
-title: Abu Bakar
-canonical_name: Abu Bakar
+title: Syed Abu Bakar
+canonical_name: Syed Abu Bakar
 aliases:
 - Abu Bakar, Syed
+- Abu Bakar, S.
+- Abu Bakar
+- S. Abu Bakar
 type: person
 is_contributor: true
 status: stub

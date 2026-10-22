@@ -20,7 +20,7 @@ published: false
 
 ## MBRAS Sources
 
-- [Haughton, H.T](./haughton-ht.md). Obituary. SB 30
+- [Haughton, H.T](./haughton-ht.md). [Obituary. Martin Lister & H.A. O'Brien](./obituary-martin-lister.md). *JSBRAS* 30: xix-xxi
 
 ## Bibliography
 

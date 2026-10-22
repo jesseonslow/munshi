@@ -43,7 +43,7 @@ The final third of the manuscript recounts the tragic downfall of Sultan Ahmad, 
 *   Specific historical markers include the naming of places like Kubu, Pëkërsang, and Padang Maya based on events during the conflicts (p. 8-9, 24).
 *   The text records the specific names of Pasai's sons, including Tun Bëraim Bapa, Tun Abdul Jalil, and Tun Abu al-Fadzil, noting their distinct skills in warfare, beauty, and scholarship (p. 26-27).
 *   The invasion by Majapahit is depicted as a direct consequence of Sultan Ahmad's fratricide and the death of Princess Gëmërëncang (p. 46).
-*   The document ends with an exhaustive catalog of twenty-seven territories that submitted to Majapahit, including Jambi, [Palembang](./palembang.md), and [various](./various.md) [islands](./islands.md) in the East (p. 55).
+*   The document ends with an exhaustive catalog of twenty-seven territories that submitted to Majapahit, including Jambi, [Palembang](./palembang.md), and various [islands](./islands.md) in the East (p. 55).
 
 ### Conclusion
 

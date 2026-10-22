@@ -19,7 +19,7 @@ published: false
 
 ## MBRAS Sources
 
-<!-- Seed entries or targeted retrieval for Khoo Kay Kim -->
+- Anon (2019) [In Memoriam](./obituary-khoo-kay-kim.md). *JMBRAS* 92(1): viii
 
 ## Bibliography
 - (1966) [The origin of British administration in Malaya](./the-origin-of-british-administration-in-malaya.md). *JMBRAS* 39(1): 52–91

@@ -41,6 +41,10 @@ published: false
 - (2002) [John Leyden and the publication of the Malay Annals (1821](./john-leyden-and-the-publication-of-the-malay-annals-1821.md). *JMBRAS* 75: 99–115
 - (2008) [Abdullah and Siami](./abdullah-and-siami.md). *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* 81(1): 1–6
 
+### Obituaries
+
+- (1989) [Obituary. Dr. David Kenneth Bassett (1931-1989)](./obituary-dr-david-kenneth-bassett.md) *JMBRAS* 62(2): 18-24
+
 ### Reviews
 - (1958) The other India: a biography of Sir Stamford Raffles. H.F. Pearson. *JMBRAS* 31(1): 228–232
 - (1983) Portraits in the India Office Library and Records. P. Rohatgi. *JMBRAS* 56(2): 147–148

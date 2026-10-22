@@ -58,7 +58,7 @@ Skeat's work thus occupies a distinctive position in the history of Malayan scho
 
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) et al. (1953). [The Cambridge University Expedition to parts of the Malay Peninsula, 1899–1900: personal accounts. W.W. Skeat and F.F. Laidlaw. {Introd. C.A. Gibson-Hill](./the-cambridge-university-expedition-to-parts-of-the-malay-pe.md). *JMBRAS* 26(4): 1–174
 - [Noorduyn. J](./noorduyn-j.md) (1988). [The Bugis genealogy of the Raja Muda family of Riau-Johor](./the-bugis-genealogy-of-the-raja-muda-family-of-riau-johor.md). *JMBRAS* 61(2): 63–92
-- [Laidlaw, F.F](./ff-laidlaw.md). Obituary. MB 26(1)
+- [Laidlaw, F.F](./ff-laidlaw.md). [Obituary](./ww-skeat-18661953-obituary.md). MB 26(1)
 
 ## Bibliography
 - (1896) [A vocabulary of the Besisi dialect](./a-vocabulary-of-the-besisi-dialect.md). *JSBRAS* 29: 13–31
@@ -68,7 +68,7 @@ Skeat's work thus occupies a distinctive position in the history of Malayan scho
 - (1903) [Work on Sakais](./work-on-sakais.md). *JSBRAS* 39: 204
 - (1949) [The Malay boat-shaped puan](./the-malay-boat-shaped-puan.md). *JMBRAS* 22(1): 180–181
 - (1949) [Semah (menyemah](./semah-menyemah.md). *JMBRAS* 22(1): 181–182
-- (1953) [The Cambridge University Expedition to parts of the Malay Peninsula, 1899–1900: personal accounts. W.W. Skeat and F.F. Laidlaw. {Introd. C.A. Gibson-Hill](./the-cambridge-university-expedition-to-parts-of-the-malay-pe.md). *JMBRAS* 26(4): 1–174
+- (1953) [The Cambridge University Expedition to parts of the Malay Peninsula, 1899–1900: personal accounts. W.W. Skeat and F.F. Laidlaw. {Introd. C.A. Gibson-Hill}](./the-cambridge-university-expedition-to-parts-of-the-malay-pe.md). *JMBRAS* 26(4): 1–174
 
 ### Reviews
 - (1907) The pagan races of the Malay Peninsula. *JSBRAS* 49: 1–5

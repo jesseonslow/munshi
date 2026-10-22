@@ -25,7 +25,7 @@ publication_type: note
 
 # A Balinese contribution to Malay literature
 
-[C. Hooykaas](./c-hooykaas.md), a Dutch Indologist with long teaching experience in [Java](./java.md), published this short note in 1975 identifying a previously uncatalogued Balinese poem composed in the [Malay](./malay.md) language and set to Javanese metres. The article's central thesis is that a Balinese prince-ruler of Badung, writing in 1903, made a deliberate if imperfect contribution to Malay versification by importing Javanese metrical forms into the [Malay](./malay.md) language — a parallel Hooykaas draws to the earlier, more celebrated introduction of Arabo-Persian metres by Bukhari al-Jauhari in the early seventeenth century.
+[C. Hooykaas](./christian-hooykaas.md), a Dutch Indologist with long teaching experience in [Java](./java.md), published this short note in 1975 identifying a previously uncatalogued Balinese poem composed in the [Malay](./malay.md) language and set to Javanese metres. The article's central thesis is that a Balinese prince-ruler of Badung, writing in 1903, made a deliberate if imperfect contribution to Malay versification by importing Javanese metrical forms into the [Malay](./malay.md) language — a parallel Hooykaas draws to the earlier, more celebrated introduction of Arabo-Persian metres by Bukhari al-Jauhari in the early seventeenth century.
 
 ## Summary
 

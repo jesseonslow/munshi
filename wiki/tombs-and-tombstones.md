@@ -97,8 +97,8 @@ The most recent contribution, Shariffuddin and Ibrahim's 1974 re-examination of 
 ## MBRAS Sources
 
 - Tombs and tombstones Anon. Graveyards of the late Sultans of Perak. SB 48
-- [W.D. Barnes](./wd-barnes.md) (1911). [An old royal cemetery at Pekan in Pahang](./an-old-royal-cemetery-at-pekan-in-pahang.md). *JSBRAS* 60: 35–36
-- [W.D. Barnes](./wd-barnes.md) (1911). [An old royal tombstone in Pahang](./an-old-royal-tombstone-in-pahang.md). *JSBRAS* 60: 37–39
+- [W.D. Barnes](./warren-delabere-barnes.md) (1911). [An old royal cemetery at Pekan in Pahang](./an-old-royal-cemetery-at-pekan-in-pahang.md). *JSBRAS* 60: 35–36
+- [W.D. Barnes](./warren-delabere-barnes.md) (1911). [An old royal tombstone in Pahang](./an-old-royal-tombstone-in-pahang.md). *JSBRAS* 60: 37–39
 - [C. Bastin](./c-bastin.md) and [J.S. Bastin](./john-bastin.md) (1964). [Some old Penang tombstones. C. Bastin and J. Bastin](./some-old-penang-tombstones-c-bastin-and-j-bastin.md). *JMBRAS* 37: 126–165
 - [W.A. Bougas](./wa-bougas.md) (1986). [Some early Islamic tombstones in Patani](./some-early-islamic-tombstones-in-patani.md). *JMBRAS* 59: 85–112
 - [C.J. Brooks](./cj-brooks.md) (1918). [English tombs and monuments in Bencoolen](./english-tombs-and-monuments-in-bencoolen.md). *JSBRAS* 78: 51–58
@@ -113,7 +113,7 @@ The most recent contribution, Shariffuddin and Ibrahim's 1974 re-examination of 
 - [W. Linehan](./w-linehan.md) (1951). [Keramat Seri Benian](./keramat-seri-benian.md). *JMBRAS* 24(3): 151–153
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1878). [A Malay kramat](./a-malay-kramat.md). *JSBRAS* 2: 236–238
 - [J.V. Mills](./jv-mills.md) (1936). [Notes on the Armenian tombstones at Malacca](./notes-on-the-armenian-tombstones-at-malacca.md). *JMBRAS* 14(3): 264–271
-- [Mohamed Suffian](./mohamed-suffian.md) (1983). [Tomb of “The King of Brunei” in Nanking](./tomb-of-the-king-of-brunei-in-nanking.md). *JMBRAS* 56(2): 1–6
+- [Mohamed Suffian](./mohamed-suffian-bin-hashim.md) (1983). [Tomb of “The King of Brunei” in Nanking](./tomb-of-the-king-of-brunei-in-nanking.md). *JMBRAS* 56(2): 1–6
 - [Hugh Low](./sir-hugh-low.md) et al. (1998). [Papers Relating to Brunei](./papers-relating-to-brunei.md). ** : 192
 - [J.P. Moquette](./jp-moquette.md) (1922). [The grave-stone of Sultan Mansur Shah of Malacca (1458–1477 A.D.](./the-grave-stone-of-sultan-mansur-shah-of-malacca-14581477-ad.md). *JSBRAS* 85: 1–3
 - [Noorduyn. J](./noorduyn-j.md) and [H.E. Wilson](./he-wilson.md) (1993). [The Bugis inscription in the Udo-Udok cemetery in Brunei](./the-bugis-inscription-in-the-udo-udok-cemetery-in-brunei.md). *JMBRAS* 66(2): 103–112

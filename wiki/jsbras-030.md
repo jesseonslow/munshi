@@ -10,6 +10,8 @@ nominal_month: July
 nominal_year: 1897
 articles_count: 5
 contributors:
+- id: haughton-ht
+  name: H.T. Haughton
 - id: hle-luering
   name: H.L.E. Luering
 - id: hn-ridley
@@ -22,6 +24,27 @@ parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
 articles:
+- id: jsbras-30-1-pxix
+  slug: obituary-reinhold-ernst-rost
+  title: Obituary Reinhold Ernst Rost
+  authors:
+  - H.T. Haughton
+  pages: xix
+  is_review: false
+- id: jsbras-30-1-pxx
+  slug: obituary-martin-lister
+  title: Obituary Martin Lister & H.A. O'Brien
+  authors:
+  - H.T. Haughton
+  pages: xx-xxi
+  is_review: false
+- id: jsbras-30-1-pxxi
+  slug: obituary-vaughan-stevens
+  title: Obituary Vaughan Stevens
+  authors:
+  - H.N. Ridley
+  pages: xxi
+  is_review: false
 - id: jsbras-30-1-p1
   slug: a-vocabulary-of-the-dusun-language-of-kimanis
   title: A vocabulary of the Dusun language of Kimanis
@@ -65,6 +88,9 @@ articles:
 **Date:** July 1897
 
 ## Table of Contents
+* [Obituary. Reinhold Ernst Rost](./obituary-reinhold-ernst-rost.md)  — [H.T. Haughton](./haughton-ht.md) (p. xix)
+* [Obituary. Martin Lister & H.A. O'Brien](./obituary-martin-lister.md)  — [H.T. Haughton](./haughton-ht.md) (pp. xx-xxi)
+* [Obituary. Vaughan Stevens](./obituary-vaughan-stevens.md)  — [H.N. Ridley](./henry-nicholas-ridley.md) (p. xxi)
 * [A vocabulary of the Dusun language of Kimanis](./a-vocabulary-of-the-dusun-language-of-kimanis.md) — [H.L.E. Luering](./hle-luering.md) (pp. 1–29)
 * [Malay plant names](./malay-plant-names.md) — [H.N. Ridley](./henry-nicholas-ridley.md) (pp. 31–283)
 * [An account of the cultivation of rice in Malacca](./an-account-of-the-cultivation-of-rice-in-malacca.md) — [Muhammad Ja'far](./muhammad-jafar.md) (pp. 285–304)
@@ -72,6 +98,7 @@ articles:
 * [Calanthe vestita Lindl. in Selangor](./calanthe-vestita-lindl-in-selangor.md) — [H.N. Ridley](./henry-nicholas-ridley.md) (pp. 311–312)
 
 ## Contributors
+* [H.T. Haughton](./haughton-ht.md)
 * [H.L.E. Luering](./hle-luering.md)
 * [H.N. Ridley](./henry-nicholas-ridley.md)
 * [Muhammad Ja'far](./muhammad-jafar.md)

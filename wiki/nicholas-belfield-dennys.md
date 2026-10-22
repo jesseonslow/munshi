@@ -7,6 +7,7 @@ aliases:
 - Dennys, N.B.
 - N. B. Dennys
 - N.B. Dennys
+- Dr. Dennys
 broader: []
 narrower: []
 related: []
@@ -14,6 +15,9 @@ is_cluster: false
 is_contributor: true
 status: stub
 published: false
+type: person
+gender: male
+deceased: true
 ---
 
 # Nicholas Belfield Dennys
@@ -22,7 +26,7 @@ published: false
 
 ## MBRAS Sources
 
-- [Ridley, H.N](./henry-nicholas-ridley.md). Obituary. SB 35
+- [Ridley, H.N](./henry-nicholas-ridley.md). [Obituary](./nicholas-belfield-dennys-in-memoriam.md). *SBRAS* 35: 106–107
 
 ## Bibliography
 - (1878) [Breeding pearls](./breeding-pearls.md). *JSBRAS* 1: 31–37

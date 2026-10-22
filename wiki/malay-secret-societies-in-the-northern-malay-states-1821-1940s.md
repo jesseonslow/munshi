@@ -22,7 +22,7 @@ published: false
 
 ## About
 
-Malay [secret societies](./secret-societies.md) operated in the northern Malay states of the west coast of the [Malay](./malay.md) Peninsula between 1821 and the 1940s, serving as the main avenue for solving [various](./various.md) problems arising from economic development and competition among the Malays. While these societies often began as religious and welfare organisations, many later became involved in criminal activity. As with [Chinese secret societies](./chinese-secret-societies.md), members were bound by an oath of secrecy, which made detection by the [police](./police.md) difficult.
+Malay [secret societies](./secret-societies.md) operated in the northern Malay states of the west coast of the [Malay](./malay.md) Peninsula between 1821 and the 1940s, serving as the main avenue for solving various problems arising from economic development and competition among the Malays. While these societies often began as religious and welfare organisations, many later became involved in criminal activity. As with [Chinese secret societies](./chinese-secret-societies.md), members were bound by an oath of secrecy, which made detection by the [police](./police.md) difficult.
 
 ## Contents
 

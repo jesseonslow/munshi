@@ -38,7 +38,7 @@ Wade then engages with the historiography of colonialism, drawing on definitions
 ### Key Findings
 
 - The Yong-le emperor mobilized approximately 800,000 troops (official figure; Whitmore estimates 215,000) for the 1406 invasion of Đai Viet, with 95,000 from southern provinces, 75,000 from Yun-nan, Gui-zhou, and Si-chuan, and 30,000 "native troops" from Guang-xi (pp. 42–43).
-- Shipbuilding for the maritime missions was massive: 137 ocean-going ships ordered from Fu-jian in 1403, nearly 400 more from [various](./various.md) military units the same year, 1,180 from Zhe-jiang and other commissions in 1405, and 48 "treasure-ships" (*bao-chuan*) built by the Ministry of Works by 1408 (p. 45).
+- Shipbuilding for the maritime missions was massive: 137 ocean-going ships ordered from Fu-jian in 1403, nearly 400 more from various military units the same year, 1,180 from Zhe-jiang and other commissions in 1405, and 48 "treasure-ships" (*bao-chuan*) built by the Ministry of Works by 1408 (p. 45).
 - Individual missions comprised between 50 and 250 ships with 27,000–30,000 personnel; in one cited case, 26,800 of 27,400 aboard were rank-and-file military men, sailors, and clerks (p. 45).
 - The 1407 attack on Old Port (Sumatra) resulted in 5,000 persons killed, 10 ships burnt, and 7 captured; the polity was subsequently reorganized as a "pacification superintendency" with a Ming-appointed ruler, Shi Jin-qing, a designation that ended in 1430 (p. 47).
 - Following the 1407 Java incident in which 170 [Chinese](./chinese.md) troops were killed, the Ming demanded 60,000 *liang* of gold in compensation from the Western king of [Java](./java.md), explicitly threatening military punishment and citing the Annam invasion as precedent (p. 48).

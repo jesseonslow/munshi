@@ -34,7 +34,7 @@ Howell's central contribution is a systematic catalogue of the Dyak [taboo](./ta
 
 The article moves from the taboo system to the practical realities of delivery and the puerperium. Howell records that midwives applied physical force rather than allowing nature its course, that the mother was prohibited from sleeping or drinking water for twenty-four hours, and that ground ginger was applied to the abdomen for up to a month. He preserves an origin myth explaining how midwifery knowledge first entered Dyak society: a man named Kelili Badak Resa observed an [orang-utan](./orangutan.md) assisting its mate with [ginger](./ginger.md) and bandages, and thereafter applied the same technique to his own wife's delivery.
 
-The most ritually elaborate sequence is the first bathing ceremony (*nganjong mandi*), which Howell describes in considerable detail, including the role of a maiden, the fowl sacrifice, the spear or weaving implement, and the application of [various](./various.md) substances to the infant's body. He also records the house or village taboo observed during the puerperium, in which the dwelling was marked to deny entry to strangers until the umbilical cord had fallen, with a fine of a full-grown pig for trespass.
+The most ritually elaborate sequence is the first bathing ceremony (*nganjong mandi*), which Howell describes in considerable detail, including the role of a maiden, the fowl sacrifice, the spear or weaving implement, and the application of various substances to the infant's body. He also records the house or village taboo observed during the puerperium, in which the dwelling was marked to deny entry to strangers until the umbilical cord had fallen, with a fine of a full-grown pig for trespass.
 
 ### Key Findings
 

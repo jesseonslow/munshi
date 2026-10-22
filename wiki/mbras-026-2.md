@@ -10,7 +10,7 @@ nominal_month: October
 nominal_year: 1953
 articles_count: 1
 contributors:
-- id: mwf-tweedie
+- id: michael-wilmer-forbes-tweedie
   name: M.W.F. Tweedie
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub

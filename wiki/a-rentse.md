@@ -33,5 +33,9 @@ published: false
 - (1947) [Some further notes on coins from the northeastern Malay states](./some-further-notes-on-coins-from-the-northeastern-malay-stat.md). *JMBRAS* 20(1): 16–22
 - (1947) [A historical note on the northeastern Malay states](./a-historical-note-on-the-northeastern-malay-states.md). *JMBRAS* 20(1): 23–40
 
+## MBRAS Sources
+
+- [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md), (1951). [Anker Rentse. Obituary](./anker-rentse-obituary.md). *JMBRAS* 24(1): 192-193
+
 ## References
 <!-- Grounded occurrences and citations -->

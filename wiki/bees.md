@@ -56,10 +56,10 @@ What unites the three is a consistent refusal to treat the bee as a purely biolo
 
 - [I.H. Burkill](./ih-burkill.md) (1917). [A note upon the way in which bees settle on flowers of Derris thyrsi-flora and the injury resulting from their search for honey](./a-note-upon-the-way-in-which-bees-settle-on-flowers-of-derri.md). *JSBRAS* 77: 263–264
 - [O.T. Dussek](./ot-dussek.md) (1928). [Bersandui: verses recited by collectors of honey in Rembau](./bersandui-verses-recited-by-collectors-of-honey-in-rembau.md). *JMBRAS* 6(4): 56–57
-- [J.D. Gimlette](./jd-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md). *JMBRAS* 4(3): 421–422
+- [J.D. Gimlette](./john-desmond-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md). *JMBRAS* 4(3): 421–422
 
 ## References
 
 1. <span id="ref-1"></span> [I.H. Burkill](./ih-burkill.md) (1917). [A note upon the way in which bees settle on flowers of Derris thyrsi-flora and the injury resulting from their search for honey](./a-note-upon-the-way-in-which-bees-settle-on-flowers-of-derri.md) *JSBRAS* 77: 263–264. <a href="https://www.jstor.org/stable/41561273" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
 2. <span id="ref-2"></span> [O.T. Dussek](./ot-dussek.md) (1928). [Bersandui: verses recited by collectors of honey in Rembau](./bersandui-verses-recited-by-collectors-of-honey-in-rembau.md) *JMBRAS* 6(4): 56–57. <a href="https://www.jstor.org/stable/41559719" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
-3. <span id="ref-3"></span> [J.D. Gimlette](./jd-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md) *JMBRAS* 4(3): 421–422. <a href="https://www.jstor.org/stable/41559682" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
+3. <span id="ref-3"></span> [J.D. Gimlette](./john-desmond-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md) *JMBRAS* 4(3): 421–422. <a href="https://www.jstor.org/stable/41559682" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>

@@ -41,7 +41,7 @@ Primary sources inform the narrative at multiple levels: colonial administrative
 - Khoo Seok Wan donated S$250,000 to K'ang Yu-wei's failed Hankow Uprising of August 1900, and the Malayan overseas Chinese contributed S$47,660 toward the Huang-hua Kang Uprising of 1911 (pp. 7, 12).
 - The Singapore branch of the T'ung Meng Hui was established in April 1906 at the Wan Ching Yuan (Teo Eng Hock's former private mansion) on Balastier Road, with Tan Chor Lam as chairman and Teo Eng Hock as vice-chairman (pp. 8–9).
 - Following the Wuchang Revolt of October 1911, [Penang](./penang.md) immediately cabled S$20,000 to China, Ipoh collected S$8,000, and the Hokkien community in [Singapore](./singapore.md) cabled a further S$20,000 to the Fukien Province Security Fund-Raising Committee (pp. 13–14).
-- The anti-American boycott of 1905 was forcibly suppressed when the Secretary of Chinese Affairs, [W.D. Barnes](./wd-barnes.md), warned Chinese dock workers that refusal to repair the American vessel *Acme* would result in arrest and deportation to China (p. 14).
+- The anti-American boycott of 1905 was forcibly suppressed when the Secretary of Chinese Affairs, [W.D. Barnes](./warren-delabere-barnes.md), warned Chinese dock workers that refusal to repair the American vessel *Acme* would result in arrest and deportation to China (p. 14).
 - Leong estimates that by 1911, at least 25 per cent of the adult Chinese population in Malaya (approximately 902,574 total) had been aroused to nationalist sentiment by the Revolution (p. 19).
 
 ### Conclusion

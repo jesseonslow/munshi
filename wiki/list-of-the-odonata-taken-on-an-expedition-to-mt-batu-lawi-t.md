@@ -50,7 +50,7 @@ Laidlaw's list documents the odonate fauna of an essentially unexplored highland
 ## Context
 
 - The expedition was organised under the auspices of the Sarawak Government and the Sarawak Museum; the broader report includes ethnographic, linguistic, and geographical contributions from multiple members of the party.
-- The journal volume (JSBRAS 63, 1912) contains the full expedition narrative alongside specialist appendices on [various](./various.md) faunal and floral groups collected during the journey.
+- The journal volume (JSBRAS 63, 1912) contains the full expedition narrative alongside specialist appendices on various faunal and floral groups collected during the journey.
 
 ## References
 <!-- Grounded occurrences and citations -->

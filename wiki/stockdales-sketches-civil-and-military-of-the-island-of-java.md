@@ -27,7 +27,7 @@ summarized: true
 
 # Stockdale’s sketches, civil and military, of the island of Java: a bibliographical note
 
-[John Bastin](./john-bastin.md)’s 1985 bibliographical note examines the publication history of John Joseph Stockdale’s 1811 work on [Java](./java.md), situating the text within the immediate aftermath of the British conquest of the island. The author argues that the book’s multiple editions and issues reveal the publisher’s opportunistic rush to capitalize on [military](./military.md) news before it officially reached London. Through a detailed examination of paper stocks and page numbering, Bastin clarifies the bibliographical record to distinguish between the [various](./various.md) print runs and their historical significance.
+[John Bastin](./john-bastin.md)’s 1985 bibliographical note examines the publication history of John Joseph Stockdale’s 1811 work on [Java](./java.md), situating the text within the immediate aftermath of the British conquest of the island. The author argues that the book’s multiple editions and issues reveal the publisher’s opportunistic rush to capitalize on [military](./military.md) news before it officially reached London. Through a detailed examination of paper stocks and page numbering, Bastin clarifies the bibliographical record to distinguish between the various print runs and their historical significance.
 
 ## Summary
 

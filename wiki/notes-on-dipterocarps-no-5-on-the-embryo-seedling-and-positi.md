@@ -60,7 +60,7 @@ Burkill concludes that embryological and seedling characters, properly collected
 ## Context
 
 - The paper forms part of Burkill's ongoing "Notes on Dipterocarps" series in the JSBRAS, with earlier contributions (No. 1–3) appearing in 1917; it draws on fieldwork conducted in Penang and Singapore during 1918, a year of exceptional Dipterocarp flowering.
-- The observations were facilitated by Mr. Mohamed Haniff of the Waterfall Gardens, Penang, and by Forest Officers who supplied fresh seed from [various](./various.md) parts of the Peninsula for cultivation in the Botanic Gardens, Singapore.
+- The observations were facilitated by Mr. Mohamed Haniff of the Waterfall Gardens, Penang, and by Forest Officers who supplied fresh seed from various parts of the Peninsula for cultivation in the Botanic Gardens, Singapore.
 
 ## References
 <!-- Grounded occurrences and citations -->

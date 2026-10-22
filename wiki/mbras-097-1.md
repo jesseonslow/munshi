@@ -171,6 +171,7 @@ articles:
 **Date:** June 2024
 
 ## Table of Contents
+* [Obituary: Tun Mohammed Hanif Omar](./obituary-tun-mohammed-hanif-omar.md) — [N.J.K. Khor](./neil-khor-jin-keong.md) (pp. 1-3)
 * [Cheah Boon Kheng (1939–2015): A Tribute](./cheah-boon-kheng-19392015-a-tribute.md) — [Ooi Keat Gin](./ooi-keat-gin.md) (pp. 4–9)
 * [The Japanese Occupation in Pahang, January 1942–September 1945](./the-japanese-occupation-in-pahang-january-1942september-1945.md) — [Abu Talib Ahmad](./abu-talib-ahmad.md) (pp. 30–52)
 * [The Tribulations of a Man Who Would Be King: Anthoni Brooke of Sarawak (1912–2011](./the-tribulations-of-a-man-who-would-be-king-anthoni-brooke-o.md) — [Ooi Keat Gin](./ooi-keat-gin.md) (pp. 53–85)
@@ -178,8 +179,10 @@ articles:
 * [Some First-Hand Accounts of the Japanese Occupation](./some-first-hand-accounts-of-the-japanese-occupation.md) — [P.H. Kratoska](./paul-h-kratoska.md) (pp. 102–123)
 * [Feudalisme Melayu: Ciri-Ciri dan Pensejarahannya](./feudalisme-melayu-ciri-ciri-dan-pensejarahannya.md) — [Cheah Boon Kheng](./cheah-boon-kheng.md) (pp. 124–152)
 * [Escape from the Thailand-Burma Railway: The Wartime Journey of Teh bin Said. P.H. Kratoska and Yuszah Akmal binti Yusoff](./escape-from-the-thailand-burma-railway-the-wartime-journey-o.md) — [P.H. Kratoska](./paul-h-kratoska.md), [Yuszah Akmal binti Yusoff](./yuszah-akmal-binti-yusoff.md) (pp. 153–165)
+
+### Reviews
 * *Malaysiakini and the Power of Independent Media in Malaysia. J. Steele* — [Yeoh Seng-Guan](./yeoh-seng-guan.md) (pp. 166–168) [Review]
-* *The Middle East and the Malay World: Contemporary Issues and Future Challenges* — [Muhamad Hasrul Zakariah](./muhamad-hasrul-zakariah.md), [a-alami](./a-alami.md), [M.H. Bilgrami](./mh-bilgrami.md) (pp. 168–170) [Review]
+* *The Middle East and the Malay World: Contemporary Issues and Future Challenges* — [Muhamad Hasrul Zakariah](./muhamad-hasrul-zakariah.md), [M.H. Bilgrami](./mh-bilgrami.md) (pp. 168–170) [Review]
 * *Tun Ismail Ali: Paragon of Trust and Integrity. P. Gunasegaran* — [H.S. Barlow](./henry-sackville-barlow.md) (pp. 170–172) [Review]
 * *Singapore's Grand Strategy. Ang Cheng Guan* — [Kwa Chong Guan](./kwa-chong-guan.md) (pp. 172–174) [Review]
 * *Reconstructing God: Style, Hydraulics, Political Power and Angkor's West Mebon Viṣnu. M. Feneley* — [A.O. Zakharov](./ao-zakharov.md) (pp. 174–177) [Review]
@@ -188,7 +191,7 @@ articles:
 * *Nationalism and Decolonisation in Singapore: The Malayan Generation, 1953-1963. Thum Ping Tjin* — [S. Ortmann](./s-ortmann.md) (pp. 183–184) [Review]
 
 ## Contributors
-* [a-alami](./a-alami.md)
+
 * [A. Rahman Tang Abdullah](./a-rahman-tang-abdullah.md)
 * [A.O. Zakharov](./ao-zakharov.md)
 * [Abu Talib Ahmad](./abu-talib-ahmad.md)

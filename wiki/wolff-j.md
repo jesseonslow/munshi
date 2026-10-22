@@ -1,15 +1,17 @@
 ---
 id: wolff-j
-title: Wolff. J
-canonical_name: Wolff. J
-aliases: []
+title: John Wolff
+canonical_name: John Wolff
+aliases:
+- J. Wolff
+- Wolff, J.
 type: person
 is_contributor: true
 status: stub
 published: false
 ---
 
-# Wolff. J
+# John Wolff
 
 <!-- Synthesis engine: Insert biographical synthesis and research focus here -->
 

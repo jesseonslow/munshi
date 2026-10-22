@@ -50,13 +50,13 @@ articles:
 **Date:** January 1902
 
 ## Table of Contents
-* [Kelantan and my trip to Gunong Tahan](./kelantan-and-my-trip-to-gunong-tahan.md) — [J. Waterstradt](./j-waterstradt.md) (pp. 1–27)
+* [Kelantan and my trip to Gunong Tahan](./kelantan-and-my-trip-to-gunong-tahan.md) — [J. Waterstradt](./john-waterstradt.md) (pp. 1–27)
 * [On the Hymenoptera collected by Mr. Robert Shelford at Sarawak, and on the Hymenoptera of the Sarawak Museum](./on-the-hymenoptera-collected-by-mr-robert-shelford-at-sarawa.md) — [P. Cameron](./p-cameron.md) (pp. 29–140)
 * [Dialects of the Malay Peninsula](./dialects-of-the-malay-peninsula.md) — [C.O. Blagden](./co-blagden.md) (pp. 141–143)
 
 ## Contributors
 * [C.O. Blagden](./co-blagden.md)
-* [J. Waterstradt](./j-waterstradt.md)
+* [J. Waterstradt](./john-waterstradt.md)
 * [P. Cameron](./p-cameron.md)
 
 ## References

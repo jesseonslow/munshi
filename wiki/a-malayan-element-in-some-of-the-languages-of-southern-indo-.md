@@ -36,7 +36,7 @@ This is a corrigendum issued by [C. O. Blagden](./charles-otto-blagden.md) in 19
 
 ## Summary
 
-The document comprises a single page of errata covering approximately thirty corrections across the original paper. The corrections include spelling fixes (e.g., "Khmet" for "Khmer," "sembilon" for "sembilan," "leureux" for "heureux"), a substantive linguistic correction ("Papuan" for "Melanesian" on p. 22), and [various](./various.md) punctuation and formatting adjustments. The most significant correction is the replacement of "Papuan" with "Melanesian," which affects the paper's classification of a language group (p. 22).
+The document comprises a single page of errata covering approximately thirty corrections across the original paper. The corrections include spelling fixes (e.g., "Khmet" for "Khmer," "sembilon" for "sembilan," "leureux" for "heureux"), a substantive linguistic correction ("Papuan" for "Melanesian" on p. 22), and various punctuation and formatting adjustments. The most significant correction is the replacement of "Papuan" with "Melanesian," which affects the paper's classification of a language group (p. 22).
 
 ## References
 <!-- Grounded occurrences and citations -->

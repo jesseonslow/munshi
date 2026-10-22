@@ -10,6 +10,8 @@ nominal_month: December
 nominal_year: 1965
 articles_count: 18
 contributors:
+- id: g-hodgson
+  name: Geoffrey Hodgson
 - id: a-lamb
   name: A. Lamb
 - id: c-chandran-jeshurun-jeshurun
@@ -50,6 +52,13 @@ parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
 articles:
+- id: jmbras-38-2-p1
+  slug: memoir-of-ca-gibson-hill
+  title: Memoir of C.A. Gibson Hill
+  authors:
+  - Geoffrey Hodgson
+  pages: 1–16
+  is_review: false
 - id: jmbras-38-2-p17
   slug: carl-gibson-hill
   title: Carl Gibson-Hill
@@ -187,13 +196,14 @@ articles:
 **Date:** December 1965
 
 ## Table of Contents
+* [Memoir of C.A. Gibson-Hill](./memoir-of-ca-gibson-hill.md) — [Geoffrey Hodgson](./g-hodgson.md) (pp. 1-16)
 * [Carl Gibson-Hill](./carl-gibson-hill.md) — [M. Clark](./mc-clark.md) (pp. 17–21)
 * [Tullbergia (Stenaphorura) gibsoni n. sp. (Collembola, Onychiuridae) from grass land soils in Singapore](./tullbergia-stenaphorura-gibsoni-n-sp-collembola-onychiuridae.md) — [D.H. Murphy](./dh-murphy.md) (pp. 22–25)
 * [Numbers of mammals on the Malaysian islands](./numbers-of-mammals-on-the-malaysian-islands.md) — [Harrison J.L](./harrison-jl.md) (pp. 26–42)
 * [Three “secret” communication systems among Borneo nomads (and their dogs](./three-secret-communication-systems-among-borneo-nomads-and-t.md) — [Tom Harrisson](./tom-harrisson.md) (pp. 37–86)
 * [Land crabs](./land-crabs.md) — [D.S. Johnson](./ds-johnson.md) (pp. 43–66)
 * [Some observations on stone and glass beads in early South-East Asia](./some-observations-on-stone-and-glass-beads-in-early-south-ea.md) — [A. Lamb](./a-lamb.md) (pp. 87–124)
-* [A note on the Maha-Bharata in Malaysia and Indonesia: Sabha-Parva found in Bali](./a-note-on-the-maha-bharata-in-malaysia-and-indonesia-sabha-p.md) — [C. Hooykaas](./c-hooykaas.md) (pp. 125–128)
+* [A note on the Maha-Bharata in Malaysia and Indonesia: Sabha-Parva found in Bali](./a-note-on-the-maha-bharata-in-malaysia-and-indonesia-sabha-p.md) — [C. Hooykaas](./christian-hooykaas.md) (pp. 125–128)
 * [The answer of Pasai](./the-answer-of-pasai.md) — [R. Roolvink](./r-roolvink.md) (pp. 129–139)
 * [The rise and decline of a national hero](./the-rise-and-decline-of-a-national-hero.md) — [P.E. de Josselin de Jong](./pe-de-josselin-de-jong.md) (pp. 140–155)
 * [Asian potentates and European artillery in the 16th–18th centuries: a footnote to Gibson-Hill](./asian-potentates-and-european-artillery-in-the-16th18th-cent.md) — [C.R. Boxer](./cr-boxer.md) (pp. 156–172)
@@ -207,9 +217,10 @@ articles:
 * [British foreign policy and the extraterritorial question in Siam 1891–1900](./british-foreign-policy-and-the-extraterritorial-question-in-.md) — [C. (Chandran Jeshurun) Jeshurun](./c-chandran-jeshurun-jeshurun.md) (pp. 290–313)
 
 ## Contributors
+* [Geoffrey Hodgson](./g-hodgson.md)
 * [A. Lamb](./a-lamb.md)
 * [C. (Chandran Jeshurun) Jeshurun](./c-chandran-jeshurun-jeshurun.md)
-* [C. Hooykaas](./c-hooykaas.md)
+* [C. Hooykaas](./christian-hooykaas.md)
 * [C.D. Cowan](./cd-cowan.md)
 * [C.R. Boxer](./cr-boxer.md)
 * [D.H. Murphy](./dh-murphy.md)

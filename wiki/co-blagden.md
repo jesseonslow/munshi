@@ -1,16 +1,17 @@
 ---
 id: co-blagden
-title: C.O. Blagden
-canonical_name: C.O. Blagden
+title: Charles Otto Blagden
+canonical_name: Charles Otto Blagden
 aliases:
-- Blagden, C.O
+- Blagden, C.O.
+- C.O. Blagden
 type: person
 is_contributor: true
 status: stub
 published: false
 ---
 
-# C.O. Blagden
+# Charles Otto Blagden
 
 <!-- Synthesis engine: Insert biographical synthesis and research focus here -->
 
@@ -41,7 +42,7 @@ published: false
 - (1924) [A note on the Trengganu inscription](./a-note-on-the-trengganu-inscription.md). *JMBRAS* 2(3): 258–263
 - (1925) [British Malaya, 1824–1867](./british-malaya-1824-67.md). *JMBRAS* 3(2): 1–338
 - (1925) [An unpublished variant version of the “Malay Annals”](./an-unpublished-variant-version-of-the-malay-annals.md). *JMBRAS* 3(1): 10–52
-- (1927) [Report of Governor Balthasar Bort on Malacca, 1678. .J. Bremner: with an introd. and notes C.O. Blagden](./report-of-governor-balthasar-bort-on-malacca-1678-j-bremner-.md). *JMBRAS* 5(1): 1–232
+- (1927) [Report of Governor Balthasar Bort on Malacca, 1678. J. Bremner: with an introd. and notes C.O. Blagden](./report-of-governor-balthasar-bort-on-malacca-1678-j-bremner-.md). *JMBRAS* 5(1): 1–232
 - (1928) [Notes on some Malay words](./notes-on-some-malay-words.md). *JMBRAS* 6(4): 36–40
 - (1929) [Hikayat Maharaja Ali. Romanised C.O. Blagden](./hikayat-maharaja-ali-romanised-co-blagden.md). *JMBRAS* 7(3): 415–436
 - (1930) [Minangkabau custom – Malacca](./minangkabau-custom-malacca.md). *JMBRAS* 8(2): 307–313
@@ -49,6 +50,10 @@ published: false
 
 ### Reviews
 - (1907) The pagan races of the Malay Peninsula. *JSBRAS* 49: 1–5
+
+## MBRAS Sources
+
+- [W. Linehan](./w-linehan.md) (1986). [Obituary C.O. Blagden, D.Litt.](./co-blagden-obituary.md). *JMBRAS* 23(1): 156
 
 ## References
 <!-- Grounded occurrences and citations -->

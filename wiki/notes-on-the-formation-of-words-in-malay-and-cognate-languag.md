@@ -38,7 +38,7 @@ The final and most extensive section addresses ancient verbal conjugations. Luer
 
 ### Key Findings
 
-- Reduplication in Malay does not express the plural but rather specialization and differentiation of meaning; *raja-raja* means "[various](./various.md) classes of Rajas" rather than "kings," and the Arabic-Malay parallel texts in classical works confirm that *segala* (not reduplication) is the true plural marker (pp. 21–23).
+- Reduplication in Malay does not express the plural but rather specialization and differentiation of meaning; *raja-raja* means "various classes of Rajas" rather than "kings," and the Arabic-Malay parallel texts in classical works confirm that *segala* (not reduplication) is the true plural marker (pp. 21–23).
 - The *-um-* infix conjugation (e.g., *gemetar*, *gemilang*, *temurun*) is a weakened form of a conjugation fully preserved in Batak and Tagalog, with the original vowel *u* still visible in Malay dialectal forms such as *gumilang* and *gumelatok* (pp. 31–33).
 - The *-al-* infix conjugation (e.g., *telekan*, *selaput*, *gelisah*, *kelupas*) corresponds to Batak's Tenth Conjugation and appears to be uniquely preserved in Malay among the languages examined, with no parallel found in Malagasy or Tagalog (pp. 33–36).
 - The *ma-* prefix in words like *malang*, *masing*, *masam*, and *masin* represents an ancient adjectival formation still productive in Batak, Tagalog, Malagasy, and Dusun, and Luering proposes that the ethnonym *Malayu* may derive from Tagalog *malayo* ("stranger, distant") (pp. 28–31).

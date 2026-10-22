@@ -38,7 +38,7 @@ A significant portion of the article is devoted to specific incidents of violenc
 ### Key Findings
 
 - The Ming mobilized approximately 800,000 troops for the 1406 invasion of Đai Viet, including 95,000 from southern provinces, 75,000 from Yun-nan, Gui-zhou, and Si-chuan, and 30,000 "native troops" from Guang-xi (p. 42).
-- Shipbuilding for the maritime missions was massive: 137 ocean-going ships ordered in 1403, approximately 400 more from [various](./various.md) military units the same year, 1,180 ordered in 1405, and 48 "treasure-ships" (*bao-chuan*) assigned to the Ministry of Works in 1408 (pp. 44–45).
+- Shipbuilding for the maritime missions was massive: 137 ocean-going ships ordered in 1403, approximately 400 more from various military units the same year, 1,180 ordered in 1405, and 48 "treasure-ships" (*bao-chuan*) assigned to the Ministry of Works in 1408 (pp. 44–45).
 - A typical large mission comprised 50–250 ships and between 27,000 and 30,000 personnel, of whom 26,800 out of 27,400 were rank-and-file military, sailors, and clerks; a 1427 reference cites "10,000 crack troops who had formerly been sent to the Western Ocean" (p. 45).
 - At Old Port, [Sumatra](./sumatra.md) (1407), the Ming reported 5,000 persons killed, 10 ships burnt, and 7 captured; the polity was subsequently reorganized as a "pacification superintendency" with a likely Ming-appointed ruler, Shi Jin-qing (p. 47).
 - Following the killing of 170 Chinese troops in [Java](./java.md) (1407), the Ming demanded 60,000 *liang* of gold in compensation from the Western king, explicitly threatening military punishment "as in Annam" (p. 48).

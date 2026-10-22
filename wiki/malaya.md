@@ -216,7 +216,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 - [P.H. Kratoska](./paul-h-kratoska.md) and [Yuszah Akmal binti Yusoff](./yuszah-akmal-binti-yusoff.md) (2024). [Escape from the Thailand-Burma Railway: The Wartime Journey of Teh bin Said. P.H. Kratoska and Yuszah Akmal binti Yusoff](./escape-from-the-thailand-burma-railway-the-wartime-journey-o.md). *JMBRAS* 97: 153–165
 - [Mahani Musa](./mahani-musa.md) (2016). [Malayan women during the Japanese occupation](./malayan-women-during-the-japanese-occupation.md). *JMBRAS* 89(2): 101–124
 - [Dorothy Thatcher](./dorothy-thatcher.md) and [Robert Cross](./robert-cross.md) (1993). [Refugee from the Japanese](./refugee-from-the-japanese.md). ** : 184
-- Thatcher, D. [Various](./various.md) documents relating to the Japanese occupation. MB 88(1)
+- Thatcher, D. Various documents relating to the Japanese occupation. MB 88(1)
 ### Politics and government
 
 - [H.S. Barlow](./henry-sackville-barlow.md) (1994). [Two communist pamphlets from Kedah and Penang, 1949](./two-communist-pamphlets-from-kedah-and-penang-1949.md). *JMBRAS* 67(2): 61–68

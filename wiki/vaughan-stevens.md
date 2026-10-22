@@ -18,7 +18,7 @@ published: false
 
 ## MBRAS Sources
 
-- [Ridley, H.N](./henry-nicholas-ridley.md). Obituary. SB 30
+- [Ridley, H.N](./henry-nicholas-ridley.md). [Obituary](./obituary-vaughan-stevens.md). *JSBRAS* 30: xxi
 
 ## References
 <!-- Grounded occurrences and citations -->

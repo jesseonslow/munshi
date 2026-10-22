@@ -50,7 +50,7 @@ Gullick's definitive takeaway is that Ulu Langat's long period of stagnation—d
 
 ## Context
 
-- Primary archival sources include the Douglas diary (1876–1882), Swettenham's Malayan Journals (1874–76) and [various](./various.md) reports, Selangor Government Gazette entries, district annual reports, and the *Selangor Journal* (1892–1896).
+- Primary archival sources include the Douglas diary (1876–1882), Swettenham's Malayan Journals (1874–76) and various reports, Selangor Government Gazette entries, district annual reports, and the *Selangor Journal* (1892–1896).
 - The study contributes to the regional history of Selangor's interior districts, an area less thoroughly documented than the Klang and [Kuala Lumpur](./kuala-lumpur.md) river valleys, and complements Gullick's broader work on colonial governance in the Malay states.
 
 ## References

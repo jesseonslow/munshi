@@ -24,6 +24,8 @@ contributors:
   name: Tan Eng Seong
 - id: anthony-reid
   name: Anthony Reid
+- id: john-gastin
+  name: John Gastin
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
@@ -34,6 +36,12 @@ articles:
   authors:
   - D.K. Bassett
   pages: 1–17
+- id: jmbras-62-2-p18
+  slug: obituary-dr-david-kenneth-bassett
+  title: Obituary. Dr. David Kenneth Bassett (1931-1989)
+  authors:
+  - John Gastin
+  pages: 18-24
   is_review: false
 - id: jmbras-62-2-p25
   slug: elephants-and-water
@@ -88,14 +96,19 @@ articles:
 
 ## Table of Contents
 * [Anglo-Kedah relations 1685–1765](./anglo-kedah-relations-16851765.md) — [D.K. Bassett](./dk-bassett.md) (pp. 1–17)
+* [Obituary. Dr. David Kenneth Bassett (1931-1989)](./obituary-dr-david-kenneth-bassett.md) — [John Gastin](./john-gastin.md) (pp. 18-24)
 * [Elephants and Water in the Feasting of Seventeenth Century Aceh](./elephants-and-water.md) — [Anthony Reid](./anthony-reid.md) (pp. 25–42)
 * [Karayuki-San of Singapore, 1877–1941](./karayuki-san-of-singapore-18771941.md) — [J.F. Warren](./jf-warren.md) (pp. 45–80)
 * [The Kedah succession crisis 1879–1882 {with comments by J.M. Gullick](./the-kedah-succession-crisis-18791882-with-comments-by-jm-gul.md) — [Kobkua Suwannathat-Pian](./kobkua-suwannathat-pian.md) (pp. 81–108)
+
+### Reviews
+
 * *Malay society in the late nineteenth century: the beginnings of change. J.M. Gullick* — [Khoo Kay Kim](./khoo-kay-kim.md) (pp. 110–111) [Review]
 * *The federal factor in government and politics of peninsular Malaysia. B.H. Shafruddin* — [J. Ongkili](./j-ongkili.md) (pp. 112–114) [Review]
 * *Running amok: an historical enquiry. J.C. Spores* — [Tan Eng Seong](./tan-eng-seong.md) (pp. 114–117) [Review]
 
 ## Contributors
+* [John Gastin](./john-gastin.md)
 * [D.K. Bassett](./dk-bassett.md)
 * [Anthony Reid](./anthony-reid.md)
 * [J. Ongkili](./j-ongkili.md)

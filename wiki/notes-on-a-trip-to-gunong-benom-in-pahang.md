@@ -26,7 +26,7 @@ publication_type: note
 
 # Notes on a trip to Gunong Benom in Pahang
 
-[W.D. Barnes](./wd-barnes.md), a Government surveyor, published in 1903 a detailed account of his August 1900 expedition to Gunong Benom in Ulu [Pahang](./pahang.md) to erect a trigonometrical beacon, accompanied by a botanical catalogue compiled by [H.N. Ridley](./henry-nicholas-ridley.md), Director of the [Singapore](./singapore.md) [Botanical Gardens](./botanists-and-botanical-gardens.md). The narrative documents both the practical difficulties of colonial-era field surveying in the [Malay](./malay.md) Peninsula and the [natural history](./natural-history.md) of a granite massif at approximately 5,000 feet elevation.
+[W.D. Barnes](./warren-delabere-barnes.md), a Government surveyor, published in 1903 a detailed account of his August 1900 expedition to Gunong Benom in Ulu [Pahang](./pahang.md) to erect a trigonometrical beacon, accompanied by a botanical catalogue compiled by [H.N. Ridley](./henry-nicholas-ridley.md), Director of the [Singapore](./singapore.md) [Botanical Gardens](./botanists-and-botanical-gardens.md). The narrative documents both the practical difficulties of colonial-era field surveying in the [Malay](./malay.md) Peninsula and the [natural history](./natural-history.md) of a granite massif at approximately 5,000 feet elevation.
 
 ## Summary
 

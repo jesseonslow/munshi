@@ -48,7 +48,7 @@ The final section provides a detailed narrative of the events leading to the Por
 
 ### Conclusion
 
-MacGregor's definitive historical takeaway is that Johore Lama's career as a royal capital was both later in origin and shorter in duration than the received tradition had supposed. The site cannot have served as capital before approximately 1540, and its tenure ended permanently with the Portuguese destruction of 15 August 1587, after which the Johore court relocated to Batu Sawar, where it remained until 1617. The article thus corrects a historiographical error that had persisted, in [various](./various.md) forms, from Valentijn's *Oud en Nieuw Oost-Indien* through the early twentieth century.
+MacGregor's definitive historical takeaway is that Johore Lama's career as a royal capital was both later in origin and shorter in duration than the received tradition had supposed. The site cannot have served as capital before approximately 1540, and its tenure ended permanently with the Portuguese destruction of 15 August 1587, after which the Johore court relocated to Batu Sawar, where it remained until 1617. The article thus corrects a historiographical error that had persisted, in various forms, from Valentijn's *Oud en Nieuw Oost-Indien* through the early twentieth century.
 
 ## Context
 

@@ -120,7 +120,7 @@ articles:
 **Date:** June 1977
 
 ## Table of Contents
-* [Tusut](./tusut.md) — [B. Sandin](./b-sandin.md) (pp. 1–3)
+* [Tusut](./tusut.md) — [B. Sandin](./benedict-sandin.md) (pp. 1–3)
 * [Tom Harrisson and the ancient iron industry of the Sarawak River delta](./tom-harrisson-and-the-ancient-iron-industry-of-the-sarawak-r.md) — [S.J. O'Connor](./sj-oconnor.md) (pp. 4–7)
 * [Tom Harrisson and Indian influences in early Southeast Asia](./tom-harrisson-and-indian-influences-in-early-southeast-asia.md) — [A. Lamb](./a-lamb.md) (pp. 8–13)
 * [The ancient domestic dogs of Malaysia](./the-ancient-domestic-dogs-of-malaysia.md) — [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md) (pp. 14–27)
@@ -134,7 +134,7 @@ articles:
 
 ## Contributors
 * [A. Lamb](./a-lamb.md)
-* [B. Sandin](./b-sandin.md)
+* [B. Sandin](./benedict-sandin.md)
 * [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md)
 * [H.H.E. Loofs](./hhe-loofs.md)
 * [Harrisson B](./harrisson-b.md)

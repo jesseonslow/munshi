@@ -41,12 +41,12 @@ articles:
 **Date:** None 1909
 
 ## Table of Contents
-* [An index to Journals Nos 1–50 and to Notes and Queries I―IV](./an-index-to-journals-nos-150-and-to-notes-and-queries-iiv.md) — [W.D. Barnes](./wd-barnes.md)
+* [An index to Journals Nos 1–50 and to Notes and Queries I―IV](./an-index-to-journals-nos-150-and-to-notes-and-queries-iiv.md) — [W.D. Barnes](./warren-delabere-barnes.md)
 * [An index to Journals nos. 1 to 50 of the Straits Branch of the Royal Asiatic Society and to Notes and Queries I to IV](./an-index-to-journals-nos-1-to-50-of-the-straits-branch-of-th.md) — [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (pp. 1–93)
 
 ## Contributors
 * [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md)
-* [W.D. Barnes](./wd-barnes.md)
+* [W.D. Barnes](./warren-delabere-barnes.md)
 
 ## References
 <!-- Grounded occurrences and citations -->

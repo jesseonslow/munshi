@@ -5,7 +5,6 @@ canonical_name: Carl Alexander Gibson-Hill
 aliases:
 - C. A. Gibson-Hill
 - C.A. Gibson-Hill
-- C.A. GibsonHill
 - Carl A. Gibson-Hill
 - Gibson-Hill
 - Gibson-Hill, C.A
@@ -58,8 +57,8 @@ The Gibson-Hill correspondence is held at the Asian Civilisations Museum Library
 
 ## MBRAS Sources
 
-- Clark, K. Obituary. MB 38(2)
-- Hodgson, C. Memoir. MB 38(2)
+- Clark, K. [Obituary](./carl-gibson-hill.md). MB 38(2)
+- Hodgson, C. [Memoir](./memoir-of-ca-gibson-hill.md). MB 38(2)
 - [B. Luyt](./brendan-luyt.md) (2019). [Producing Malaya : the photography of Carl A. Gibson-Hill](./producing-malaya-the-photography-of-carl-a-gibson-hill.md). *JMBRAS* 92: 1–20
 - [B. Luyt](./brendan-luyt.md) (2022). [An Excerpt from Carl Gibson-Hill: Boats, Birds, Photography, and History in LateColonial Malaya. With a note P. Kratoska](./an-excerpt-from-carl-gibson-hill-boats-birds-photography-and.md). *JMBRAS* 95: 89–94
 - [B. Luyt](./brendan-luyt.md). [Carl A. Gibson-Hill: Photography, History, Boats, and Birds in Late-Colonial Malaya and Singapore](./carl-a-gibson-hill-photography-history-boats-and-birds-in-late-colonial-malaya-and-singapore.md). *Monograph* 53

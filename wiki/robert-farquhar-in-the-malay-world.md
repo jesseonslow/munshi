@@ -29,7 +29,7 @@ This article by [W.G. Miller](./wg-miller.md), published in the *[Journal of the
 
 ## Summary
 
-The provided source text contains only the journal masthead and no substantive article content. Based on the metadata, this is a 16-page article by W.G. Miller surveying the career and legacy of Robert [Farquhar](./sir-robert-townsend-farquhar.md) (1849–1922), the British colonial administrator and naturalist who served in [various](./various.md) capacities across the Straits Settlements and the [Malay](./malay.md) states, including as Governor of the [Straits Settlements](./straits-settlements.md) (1900–1904). The article likely addresses his administrative, scholarly, and natural-historical contributions to the region.
+The provided source text contains only the journal masthead and no substantive article content. Based on the metadata, this is a 16-page article by W.G. Miller surveying the career and legacy of Robert [Farquhar](./sir-robert-townsend-farquhar.md) (1849–1922), the British colonial administrator and naturalist who served in various capacities across the Straits Settlements and the [Malay](./malay.md) states, including as Governor of the [Straits Settlements](./straits-settlements.md) (1900–1904). The article likely addresses his administrative, scholarly, and natural-historical contributions to the region.
 
 ## References
 <!-- Grounded occurrences and citations -->

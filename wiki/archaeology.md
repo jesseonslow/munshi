@@ -143,9 +143,9 @@ The 1970s and 1980s witness the full emergence of multi-disciplinary and scienti
 - [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1940). [Report on excavation in Kelantan](./report-on-excavation-in-kelantan.md). *JMBRAS* 18(2): 1–22
 - [Hamilton A.W](./hamilton-aw.md) (1947). [The first Dutch–Malay vocabulary](./the-first-dutchmalay-vocabulary.md). *JMBRAS* 20(2): 20–25
 - [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1953). [Objects from the Tui gold mine, Pahang](./objects-from-the-tui-gold-mine-pahang.md). *JMBRAS* 26: 219–220
-- Wales, H.G.Q. Ancient Indian colonisation in Malaya. MB 18(1)
+- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) [Ancient Indian colonization in Malaya](./ancient-india-colonization-in-malaya.md). MB 18(1)
 - [D.C. Wales](./dc-wales.md) and [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1947). [Further work on Indian sites in Malaya](./further-work-on-indian-sites-in-malaya.md). *JMBRAS* 20: 1–11
-- [Wales, H.G.Q](./horace-geoffrey-quaritch-wales.md). The “Hindu period” of Malayan archaeology. MB 43(1)
+- [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md). The “Hindu period” of Malayan archaeology. MB 43(1)
 - [Wang Gungwu](./wang-gungwu.md) (1958). [The University of Malaya Archaeological Society’s survey of Central Kedah in May 1958](./the-university-of-malaya-archaeological-societys-survey-of-c.md). *JMBRAS* 31: 220–223
 - [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (1948). [Notes on archaeology from the air in Malaya](./notes-on-archaeology-from-the-air-in-malaya.md). *JMBRAS* 21: 150–156
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1928). [Gold ornaments dug up at Fort Canning, Singapore](./gold-ornaments-dug-up-at-fort-canning-singapore.md). *JMBRAS* 6(4): 1–4

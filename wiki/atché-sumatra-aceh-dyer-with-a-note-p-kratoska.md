@@ -47,7 +47,7 @@ The paper closes with a passage on the Dutch colonial infrastructure at Oulele a
 
 ### Conclusion
 
-Brau de Saint-Pol Lias presents Aceh as a region of extraordinary natural beauty and human complexity, whose proud and bellicose population resisted Dutch conquest with a ferocity that distinguished it from other parts of the [Malay](./malay.md) world. His definitive historical takeaway is that the Dutch would ultimately prevail not through superior force alone but through the "complete absence of cohesion among the [various](./various.md) tiny States" that composed the Aceh region, which had been at war with one another under the sultans (p. 220). The paper thus serves as both an ethnographic record of a vanishing political order and a contemporary justification for [European](./european.md) colonial expansion.
+Brau de Saint-Pol Lias presents Aceh as a region of extraordinary natural beauty and human complexity, whose proud and bellicose population resisted Dutch conquest with a ferocity that distinguished it from other parts of the [Malay](./malay.md) world. His definitive historical takeaway is that the Dutch would ultimately prevail not through superior force alone but through the "complete absence of cohesion among the various tiny States" that composed the Aceh region, which had been at war with one another under the sultans (p. 220). The paper thus serves as both an ethnographic record of a vanishing political order and a contemporary justification for [European](./european.md) colonial expansion.
 
 ## Context
 

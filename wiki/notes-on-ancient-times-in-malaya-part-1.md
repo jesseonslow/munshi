@@ -42,7 +42,7 @@ publication_type: journal_article
 
 # Notes on ancient times in Malaya. Part 1
 
-[Roland Braddell](./dato-sir-roland-st-john-braddell.md) published this first instalment of his *Notes on Ancient Times in [Malaya](./malaya.md)* in 1947, continuing a project begun in 1935 that had been interrupted by the Japanese occupation. Writing from the position of a veteran scholar of Malayan antiquity, Braddell addresses the pre-history and proto-history of the [Malay](./malay.md) Peninsula, arguing that the region's ancient past is far richer than the "no history" narrative suggests and that the slab-[graves](./graves.md) of [Perak](./perak.md) represent the work of South Indian gold-mining communities dating to the early first millennium A.D.
+[Roland Braddell](./dato-sir-roland-st-john-braddell.md) published this first instalment of his *Notes on Ancient Times in [Malaya](./malaya.md)* in 1947, continuing a project begun in 1935 that had been interrupted by the Japanese occupation. Writing from the position of a veteran scholar of Malayan antiquity, Braddell addresses the pre-history and proto-history of the [Malay](./malay.md) Peninsula, arguing that the region's ancient past is far richer than the "no history" narrative suggests and that the slab-graves of [Perak](./perak.md) represent the work of South Indian gold-mining communities dating to the early first millennium A.D.
 
 ## Summary
 

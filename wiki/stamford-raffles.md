@@ -77,6 +77,10 @@ The "sleepy fishing village" metaphor, first evoked by [John Crawfurd](./john-cr
 
 The Society's own archival record reflects the long-running programme of publishing Raffles's collected manuscripts and translations. His "The Maritime Code of the Malays" appeared in the *[Journal of the Straits Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* in 1879, more than fifty years after his death [[10, p. 1]](#ref-10). His letter of 10 June 1819 was published in the same journal in 1878, presented to the Raffles Museum by W. W. Willans on 3 December 1878 [[5, p. 175]](#ref-5). Bastin's 1981 edition of twenty-four letters from Raffles to Nathaniel Wallich (1819–1824) provides the most intimate surviving record of Raffles's final years, drawn from two archival collections now held at the Calcutta Botanic Garden and the Koninklijke Bibliotheek, The Hague [[6, p. 1]](#ref-6). The 1929 presentation of a bronze bust of Raffles to the Royal Batavian Society of Arts and Sciences in Batavia fulfilled a promise he had made to that Society in 1816, an interval of 114 years caused by the restoration of Java to Dutch rule, after which Raffles was politically unpopular [[4, p. 290]](#ref-4). Schrieke proposed that the two Societies undertake a joint publication of the unpublished documents of the British occupation period, including the complete set of the *Java Government Gazette* held by the Batavian Society, as a "monumentum aere perennius" for Raffles [[4, p. 305]](#ref-4).
 
+## Bibliography
+- (1878) [The founding of Singapore](./the-founding-of-singapore.md). *JSBRAS* 2: 175–182
+- (1879) [The maritime code of the Malays](./the-maritime-code-of-the-malays.md). *JSBRAS* 4: 1–20
+
 ## MBRAS Sources
 
 - [Abdullah bin Abdul Kadir](./munshi-abdullah.md) and [A.H. Hill](./anthony-haydock-hill.md) (1955). [The Hikayat Abdullah; an annotated translation. A.H. Hill](./the-hikayat-abdullah-an-annotated-translation-ah-hill.md). *JMBRAS* 28(3): 1–354
@@ -100,9 +104,9 @@ The Society's own archival record reflects the long-running programme of publish
 - [Ng Paul Seen](./ng-paul-seen.md). Marking Singapore’s sesquicentenary in 1969. MB 92(2)
 - [H.A. O'Brien](./henry-arthur-obrien.md) (1891). [An old minute by Sir Stamford Raffles](./an-old-minute-by-sir-stamford-raffles.md). *JSBRAS* 24: 1–12
 - [C.N. Parkinson](./cn-parkinson.md) (1953). [Napoleon and Raffles](./napoleon-and-raffles.md). *JMBRAS* 26: 213–216
-- [T.S. Raffles](./ts-raffles.md) (1878). [The founding of Singapore](./the-founding-of-singapore.md). *JSBRAS* 2: 175–182
+- [T.S. Raffles](./stamford-raffles.md) (1878). [The founding of Singapore](./the-founding-of-singapore.md). *JSBRAS* 2: 175–182
 - Anon (1977). [A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976](./a-centenary-volume-30-articles-selected-from-jsbras-and-jmbras-1878-1976.md). ** : 358
-- [T.S. Raffles](./ts-raffles.md) (1879). [The maritime code of the Malays](./the-maritime-code-of-the-malays.md). *JSBRAS* 4: 1–20
+- [T.S. Raffles](./stamford-raffles.md) (1879). [The maritime code of the Malays](./the-maritime-code-of-the-malays.md). *JSBRAS* 4: 1–20
 - [Raimy Ché-Ross](./raimy-ché-ross.md) (1998). [“Di dalam nama dan kerananya kita”: A pair of Malay and Javanese letters by Sir Thomas Stamford Raffles](./di-dalam-nama-dan-kerananya-kita-a-pair-of-malay-and-javanes.md). *JMBRAS* 71(2): 1–27
 - [Raimy Ché-Ross](./raimy-ché-ross.md) (2003). [Syair Peri Tuan Raffles pergi ke Minangkabau: a Malay account of Raffles’ second expedition to the Sumatran highlands in 1818](./syair-peri-tuan-raffles-pergi-ke-minangkabau-a-malay-account.md). *JMBRAS* 76(2): 25–80
 - [W.H. Read](./wh-read.md) (1883). [Landing of Raffles in Singapore](./landing-of-raffles-in-singapore.md). *JSBRAS* 12: 282–283

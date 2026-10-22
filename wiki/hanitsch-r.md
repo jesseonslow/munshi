@@ -1,9 +1,9 @@
 ---
 id: hanitsch-r
-title: Hanitsch R
-canonical_name: Hanitsch R
+title: R. Hanitsch
+canonical_name: R. Hanitsch
 aliases:
-- Hanitsch, R
+- Hanitsch, R.
 type: person
 is_contributor: true
 status: stub
@@ -28,6 +28,10 @@ published: false
 - (1915) [Malayan Blattidae](./malayan-blattidae.md). *JSBRAS* 69: 17–178
 - (1918) [On a serow from Annam](./on-a-serow-from-annam.md). *JSBRAS* 78: 59–65
 - (1923) [Malayan Blattidae. Part II](./malayan-blattidae.md). *JMBRAS* 1(3): 393–474
+
+### Obituary
+
+- (1911) [Obituary. Warren D. Barnes](./obituary-warren-d-barnes.md). *JSBRAS* 60
 
 ## References
 <!-- Grounded occurrences and citations -->

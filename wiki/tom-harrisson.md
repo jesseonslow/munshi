@@ -72,7 +72,7 @@ Harrisson's major publications include *The Prehistory of [Sabah](./sabah.md)* (
 - [A. Lamb](./a-lamb.md) (1977). [Tom Harrisson and Indian influences in early Southeast Asia](./tom-harrisson-and-indian-influences-in-early-southeast-asia.md). *JMBRAS* 50: 8–13
 - [Gathorne Gathorne-Hardy, Lord (Earl of Cranbrook) Medway](./gathorne-gathorne-hardy-lord-earl-of-cranbrook-medway.md) (1976). [Tom Harrisson, ornithologist](./tom-harrisson-ornithologist.md). *JMBRAS* 49: 143–144
 - [S.J. O'Connor](./sj-oconnor.md) (1977). [Tom Harrisson and the ancient iron industry of the Sarawak River delta](./tom-harrisson-and-the-ancient-iron-industry-of-the-sarawak-r.md). *JMBRAS* 50: 4–7
-- [B. Sandin](./b-sandin.md) (1976). [Tom as I knew him](./tom-as-i-knew-him.md). *JMBRAS* 49: 147–148
+- [B. Sandin](./benedict-sandin.md) (1976). [Tom as I knew him](./tom-as-i-knew-him.md). *JMBRAS* 49: 147–148
 - [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1976). [Tom Harrisson, archaeologist](./tom-harrisson-archaeologist.md). *JMBRAS* 49: 149–150
 
 ## Bibliography

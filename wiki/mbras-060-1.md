@@ -81,7 +81,7 @@ articles:
   pages: 97–98
   is_review: false
 - id: jmbras-60-1-p99
-  slug: null
+  slug: cyril-skinner-obituary
   title: Cyril Skinner (1924–1986). Obituary
   authors:
   - V. Matheson
@@ -151,14 +151,17 @@ articles:
 * [English language fiction relating to Malaysia, Singapore and Brunei: a supplementary check-list and comments](./english-language-fiction-relating-to-malaysia-singapore-and-.md) — [L. Hill](./l-hill.md) (pp. 45–74)
 * [Some old Penang tombstones: a sequel](./some-old-penang-tombstones-a-sequel.md) — [D. Ch'ng](./d-chng.md), [M.W. Mintz](./mw-mintz.md) (pp. 75–80)
 * [John Mills. Obituary](./john-mills-obituary.md) — [Mubin Sheppard](./mubin-sheppard.md) (pp. 97–98)
-* *Cyril Skinner (1924–1986). Obituary* — [V. Matheson](./virginia-matheson.md) (pp. 99–102) [Review]
+* [Cyril Skinner (1924–1986). Obituary](./cyril-skinner-obituary.md) — [V. Matheson](./virginia-matheson.md), Paul Tichell (pp. 99–102)
+* [A survey of the literature on Chinese Peranakans and the case for a regional resource centre](./a-survey-of-the-literature-on-chinese-peranakans-and-the-cas.md) — [Ch'ng Kim See](./chng-kim-see.md) (pp. 179–191)
+
+### Reviews
 * *Coleman’s Singapore. T.H.H. Hancock* — [Lee Kip Lin](./lee-kip-lin.md) (pp. 103–104) [Review]
 * *Malaysian world-view ed Mohd Taib Osman* — [V. Lowe](./v-lowe.md) (pp. 104–105) [Review]
 * *The tiger and the Trojan horse. D. Bloodworth* — [W. Cheah](./w-cheah.md) (pp. 106–108) [Review]
 * *Islam and society in Southeast Asia* — [C.S. Kessler](./cs-kessler.md) (pp. 109–111) [Review]
 * *Malay politics in Sarawak 1946–1966: search for unity and political ascendancy. Sanib Said* — [M. Clark](./mc-clark.md) (pp. 111–112) [Review]
 * *Travellers’ tales of old Singapore. (Comp.) M. Wise* — [P.C. Wicks](./pc-wicks.md) (pp. 113–114) [Review]
-* [A survey of the literature on Chinese Peranakans and the case for a regional resource centre](./a-survey-of-the-literature-on-chinese-peranakans-and-the-cas.md) — [Ch'ng Kim See](./chng-kim-see.md) (pp. 179–191)
+
 
 ## Contributors
 * [C.M. Turnbull](./constance-mary-turnbull.md)

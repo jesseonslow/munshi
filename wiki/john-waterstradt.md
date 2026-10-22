@@ -7,7 +7,7 @@ broader: []
 narrower: []
 related: []
 is_cluster: false
-is_contributor: false
+is_contributor: true
 status: stub
 published: false
 ---
@@ -15,6 +15,9 @@ published: false
 # John Waterstradt
 
 <!-- Synthesis engine: Insert introductory synthesis for John Waterstradt here -->
+
+## Bibliography
+- (1902) [Kelantan and my trip to Gunong Tahan](./kelantan-and-my-trip-to-gunong-tahan.md). *JSBRAS* 37: 1–27
 
 ## MBRAS Sources
 

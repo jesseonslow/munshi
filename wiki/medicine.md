@@ -88,8 +88,8 @@ The Society's literature on medicine reveals a shifting set of priorities across
 - [M.C. Clark](./mc-clark.md) (1954). [Kalatong: the Murut treatment of chronic disease](./kalatong-the-murut-treatment-of-chronic-disease.md). *JMBRAS* 27: 68–72
 - [F.C. Colley](./fc-colley.md) (1978). [Traditional Indian medicine in Malaysia](./traditional-indian-medicine-in-malaysia.md). *JMBRAS* 51: 77–109
 - [A.H. Everett](./alfred-hart-everett.md) (1879). [On the guliga of Borneo](./on-the-guliga-of-borneo.md). *JSBRAS* 4: 56–58
-- [J.D. Gimlette](./jd-gimlette.md) (1913). [Some superstitious beliefs occurring in theory and practice of Malay medicine](./some-superstitious-beliefs-occurring-in-theory-and-practice-.md). *JSBRAS* 65: 29–35
-- [J.D. Gimlette](./jd-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md). *JMBRAS* 4(3): 421–422
+- [J.D. Gimlette](./john-desmond-gimlette.md) (1913). [Some superstitious beliefs occurring in theory and practice of Malay medicine](./some-superstitious-beliefs-occurring-in-theory-and-practice-.md). *JSBRAS* 65: 29–35
+- [J.D. Gimlette](./john-desmond-gimlette.md) (1926). [A bee bomor](./a-bee-bomor.md). *JMBRAS* 4(3): 421–422
 - [Hanitsch R](./hanitsch-r.md) (1918). [On a serow from Annam](./on-a-serow-from-annam.md). *JSBRAS* 78: 59–65
 - Hose, G.F. Contents of a Dyak medicine chest. SB 39
 - [H. Marriott](./h-marriott.md) (1903). [Malay witchcraft](./malay-witchcraft.md). *JSBRAS* 39: 209–210

@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41561141
 
 # An old royal cemetery at Pekan in Pahang
 
-[W.D. Barnes](./wd-barnes.md)'s short note describes the "Makam Chondong," an old royal cemetery at Pekan, [Pahang](./pahang.md), and discusses the possible identity of its occupants, most notably Sultan Mahmud of [Pahang](./pahang.md).
+[W.D. Barnes](./warren-delabere-barnes.md)'s short note describes the "Makam Chondong," an old royal cemetery at Pekan, [Pahang](./pahang.md), and discusses the possible identity of its occupants, most notably Sultan Mahmud of [Pahang](./pahang.md).
 
 ## Summary
 

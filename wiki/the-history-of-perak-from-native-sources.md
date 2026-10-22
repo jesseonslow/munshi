@@ -46,7 +46,7 @@ The chronicle then traces a succession of rulers through periods of usurpation, 
 
 ### Conclusion
 
-Maxwell's definitive takeaway is that the *Marong Mahawangsa*, despite its heavy mythological accretion, preserves a politically coherent genealogy of Perak's rulers that aligns with the *Sajarah Melayu* and the Acheh annals, particularly in the identification of key figures such as Iskandar Muda and Mansur Shah. The chronicle thus serves as a critical native-source complement to the [Malay annals](./malay-annals.md), confirming that Perak's sovereignty derived from the Johor royal house and that its political organization—chiefs of [various](./various.md) ranks with definite duties—was established under the first Johor-line sultan.
+Maxwell's definitive takeaway is that the *Marong Mahawangsa*, despite its heavy mythological accretion, preserves a politically coherent genealogy of Perak's rulers that aligns with the *Sajarah Melayu* and the Acheh annals, particularly in the identification of key figures such as Iskandar Muda and Mansur Shah. The chronicle thus serves as a critical native-source complement to the [Malay annals](./malay-annals.md), confirming that Perak's sovereignty derived from the Johor royal house and that its political organization—chiefs of various ranks with definite duties—was established under the first Johor-line sultan.
 
 ## Context
 

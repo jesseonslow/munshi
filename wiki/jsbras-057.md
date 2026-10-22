@@ -36,8 +36,7 @@ published: false
 articles:
 - id: jsbras-57-1-p1
   slug: right-revd-george-frederick-hose-dd-bishop-of-singapore-and-
-  title: Right Revd. George Frederick Hose, D.D. Bishop of Singapore and Sarawak,
-    1881–1908
+  title: Right Revd. George Frederick Hose, D.D. Bishop of Singapore and Sarawak, 1881–1908
   authors:
   - R.N. Bland
   - H.N. Ridley

@@ -28,7 +28,7 @@ contributors:
   name: J.M. Gullick
 - id: m-topley
   name: M. Topley
-- id: mwf-tweedie
+- id: michael-wilmer-forbes-tweedie
   name: M.W.F. Tweedie
 - id: pdr-williams-hunt
   name: P.D.R. Williams-Hunt

@@ -32,8 +32,6 @@ contributors:
   name: S. Hudd
 - id: theophilus-kwek
   name: Theophilus Kwek
-- id: various
-  name: Various
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
@@ -129,11 +127,13 @@ articles:
 **Date:** June 2019
 
 ## Table of Contents
+* [Obituary. Khoo Kay Kim](./obituary-khoo-kay-kim.md) — Anon (pp. viii-ix)
 * [Producing Malaya : the photography of Carl A. Gibson-Hill](./producing-malaya-the-photography-of-carl-a-gibson-hill.md) — [B. Luyt](./brendan-luyt.md) (pp. 1–20)
 * [Revisiting Christian missionaries in colonial Malaya and Singapore: blurring the boundaries between empire, mission and development](./revisiting-christian-missionaries-in-colonial-malaya-and-sin.md) — [S. Hudd](./s-hudd.md) (pp. 21–40)
 * [Boo Chih Fu and the first Malaysian Communist Party split](./boo-chih-fu-and-the-first-malaysian-communist-party-split.md) — [M. Opper](./m-opper.md) (pp. 41–66)
 * [(Trans)national service: reconfiguring citizenship through conscription in Singapore](./transnational-service-reconfiguring-citizenship-through-cons.md) — [Theophilus Kwek](./theophilus-kwek.md) (pp. 67–90)
-* [The “highly interesting” settlement of “Sincapore”, 1819–1825. Comp. P.H. Kratoska](./the-highly-interesting-settlement-of-sincapore-18191825-comp.md) — [Various](./various.md) (pp. 91–110)
+* [The “highly interesting” settlement of “Sincapore”, 1819–1825. Comp. P.H. Kratoska](./the-highly-interesting-settlement-of-sincapore-18191825-comp.md) — Various (pp. 91–110)
+### Reviews
 * *Through turbulent terrain: trade of the Straits port of Penang. Loh Wei Leng with J. Seow* — [D. Brunero](./d-brunero.md) (pp. 111–112) [Review]
 * *Diaries of F.W. Foxworthy: Malaysia’s first forest research officer, ed F.S.P. Ng* — [H.S. Barlow](./henry-sackville-barlow.md) (pp. 112–114) [Review]
 * *Islam in Southeast Asia: negotiating modernity* — [Nazirah binti Lee](./n-lee.md) (pp. 114–117) [Review]
@@ -153,7 +153,6 @@ articles:
 * [Ooi Keat Gin](./ooi-keat-gin.md)
 * [S. Hudd](./s-hudd.md)
 * [Theophilus Kwek](./theophilus-kwek.md)
-* [Various](./various.md)
 
 ## References
 <!-- Grounded occurrences and citations -->
