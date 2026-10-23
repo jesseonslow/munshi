@@ -23,7 +23,7 @@ summarized: true
 publication_type: note
 ---
 
-# Notes on kayu gharu
+# Notes on *kayu gharu*
 
 [R.N. Bland](./rn-bland.md)'s "Notes on Kayu Gharu" (JSBRAS Vol. 18, 1886, pp. 359–361) documents the ethnobotanical and commercial aspects of agarwood (*kayu gharu*) as gathered from [Malay](./malay.md) and *Pawang* informants in Ulu [Muar](./muar.md) and Johol.
 

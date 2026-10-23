@@ -2,7 +2,7 @@
 id: note-on-the-kelantan-rejang
 work_id: jmbras-9-1-p139
 title: Note on the Kelantan rejang
-canonical_name: Note on the Kelantan _rejang._
+canonical_name: Note on the Kelantan _rejang_
 type: publication
 authors:
 - A. Rentse
@@ -24,7 +24,7 @@ publication_type: note
 jstor: https://www.jstor.org/stable/41559777
 ---
 
-# Note on the Kelantan rejang
+# Note on the Kelantan *rejang*
 
 A short note by [Anker Rentse](./anker-rentse.md) documenting a traditional Kelantanese almanac (rejang) text, transcribed from an old book attributed to Nik Wan Hamad, a former secretary to Sultan Muhammad IV of [Kelantan](./kelantan.md).
 

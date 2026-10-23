@@ -69,6 +69,41 @@ The Society's publications have been indexed at various points: [C.E. Wurtzburg]
 
 The Society's Rules, preserved in the appendices to Choy Chee Meh's history, document its constitutional evolution from the Straits Branch through the Malayan Branch to the Malaysian Branch, including provisions for membership, officers, council, general meetings, publications, and dissolution [[1, pp. 129–137]](#ref-1). The Rules confirm that the Society's activities cover Malaysia, the State of Brunei, and other neighbouring territories, and that its objects are "the increase and diffusion of knowledge" concerning those territories, including the publication of a journal devoted to this end [[1, p. 135]](#ref-1). Members when temporarily resident in the United Kingdom are entitled to use the library and attend the monthly meetings of the Royal Asiatic Society of Great Britain and Ireland, and when visiting [India](./india.md), to attend the monthly meetings of the Asiatic Society of Bengal [[1, pp. 131–132]](#ref-1).
 
+## Patrons
+
+- Duli Yang Maha Mulia Sultan Sharafuddin Idris Shah ibni Almarhum Sultan Salahuddin Abdul Aziz Shah Alhajj, Sultan Selangor **(Malaysia)**
+- Duli Yang Teramat Mulia Paduka Seri Pengiran Perdana Wazir Sahibul Himmah Wal-Waqar Pengiran Muda Mohamed Bolkiah **(Brunei)**
+- Chan Sek Keong, Esq. **(Singapore)**
+
+## COUNCIL FOR THE YEAR (2026 - 2027)
+
+### President
+* YM Tengku Mohamed Fauzi bin Tengku Abdul Hamid
+
+### Vice Presidents
+* Dr Chey Vun Khen
+* Datin Dr Kobkua Suwannathat-Pian
+* Dr Paul H. Kratoska
+* Pehin Dato' Seri Setia Lim Jock Seng
+* Dr Loh Wei Leng
+
+### Councillors
+* YAM Tunku Zain Al'Abidin ibni Tuanku Muhriz
+* Ms Mary Elizabeth Cardosa
+* Mr Chua Siow Leng
+* Dr Sandra Khor Manickam
+* Dr Helen Ting Mu Hung
+
+### Officers & Editors
+
+* **Hon. Secretary:** Prof Datuk Dr Danny Wong Tze Ken
+* **Hon. Treasurer:** Dato' Henry Sackville Barlow
+* **Hon. Editor (JMBRAS):** Dr Helen Ting Mu Hung
+* **Hon. Book Review Editor (JMBRAS):** Dr Loh Wei Ling
+* **Hon. Associate Book Review Editor:** Dr Liew Kai Khuin
+* **Hon. Editor (Monographs and Reprints):** Dr Paul H. Kratoska
+* **Hon. Digital Administrator:** Mr Jesse Onslow Norton
+
 ## Publications
 
 ### Journal of the Malaysian Branch of the Royal Asiatic Society
@@ -85,13 +120,14 @@ See [Journal of the Malaysian Branch of the Royal Asiatic Society](./journal-of-
 
 ### History
 
-- [Gullick, J.M.](./john-michael-gullick.md) A short history of the Society. MB 68(2)
+- [Gullick, J.M.](./john-michael-gullick.md) (1995). [A short history of the Society](./a-short-history-of-the-society.md). *JMBRAS* 68(2): 67-79
+- Choy Chee Meh (1995). [History of the Malaysian Branch of the Royal Asiatic Society](./history-of-the-malaysian-branch-of-the-royal-asiatic-society.md) *JMBRAS* 68(2): 81–148.
 - [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (1930). [Delegation to Java: presentation of Sir Stamford Raffles’ bust to the Royal Batavian Society of Arts and Sciences](./delegation-to-java-presentation-of-sir-stamford-raffles-bust.md). *JMBRAS* 8(2): 289–306
 - [Khor, N.](./neil-khor-jin-keong.md) MBRAS visit to Sg Batu archaeological site, Kuala Muda, Kedah. MB 85(1)
 - [N. Khor Jin Keong](./neil-khor-jin-keong.md) (2013). [MBRAS visit to Bandar Seri Begawan](./mbras-visit-to-bandar-seri-begawan.md). *JMBRAS* 86(2): 89–92
-- Sheppard, M. MBRAS Council meets in Sabah. MB 57(2)
-- [Mubin Sheppard](./mubin-sheppard.md) (1991). [Welcome to our new patron {HH Idris Shah Raja Muda of Selangor](./welcome-to-our-new-patron-hh-idris-shah-raja-muda-of-selango.md). *JMBRAS* 64(2): 1–6
-- [P.H. Kratoska](./paul-h-kratoska.md) and [Mubin Sheppard](./mubin-sheppard.md) (2022). [Dato Haji Mubin Sheppard. With a note P. Kratoska](./dato-haji-mubin-sheppard-with-a-note-p-kratoska.md). *JMBRAS* 95: 95–103
+- [Mubin Sheppard](./mubin-sheppard.md) (1984). [MBRAS Council meets in Sabah](./mbras-council-meets-in-sabah.md). *JMBRAS* 57(2): 119-124
+- [Mubin Sheppard](./mubin-sheppard.md) (1991). [Welcome to our new patron {HH Idris Shah Raja Muda of Selangor}](./welcome-to-our-new-patron-hh-idris-shah-raja-muda-of-selango.md). *JMBRAS* 64(2): 1–6
+- [P.H. Kratoska](./paul-h-kratoska.md) and [Mubin Sheppard](./mubin-sheppard.md) (2022). [Dato Haji Mubin Sheppard](./dato-haji-mubin-sheppard-with-a-note-p-kratoska.md). *JMBRAS* 95: 95–103
 
 ### Indices
 

@@ -88,13 +88,17 @@ Sheppard's own memoir, *Taman Budiman: Memoirs of an Unorthodox Civil Servant* (
 - (1982) [Hsu-Yun-Tsiao, 1905–1981. Obituary](./hsu-yun-tsiao-19051981-obituary.md). *JMBRAS* 55(1): 95
 - (1983) [Papers Relating to Trengganu (Previously published as JMBRAS Volume XXII Part 3 June 1949](./papers-relating-to-trengganu-previously-published-as-jmbras-volume-xxii-part-3-june-1949.md). *Reprint* 10: 125
 - (1984) [The sources of Abd’ Al-Rauf ‘s Tarjumān Al-Mustafid](./the-sources-of-abd-al-rauf-s-tarjumān-al-mustafid.md). *JMBRAS* 57(2): 113–118
-- (1987) [John Mills. Obituary](./john-mills-obituary.md). *JMBRAS* 60(1): 97–98
-- (1991) [Welcome to our new patron {HH Idris Shah Raja Muda of Selangor](./welcome-to-our-new-patron-hh-idris-shah-raja-muda-of-selango.md). *JMBRAS* 64(2): 1–6
+- (1984) [MBRAS Council meets in Sabah](./mbras-council-meets-in-sabah.md) *JMBRAS* 57(2): 119-124
+- (1991) [Welcome to our new patron {HH Idris Shah Raja Muda of Selangor}](./welcome-to-our-new-patron-hh-idris-shah-raja-muda-of-selango.md). *JMBRAS* 64(2): 1–6
 - (1991) [A patriot’s memorial in Kuching](./a-patriots-memorial-in-kuching.md). *JMBRAS* 64(1): 119–126
 - (1994) [Malay woodcarving and the new pulpit in the National Mosque](./malay-woodcarving-and-the-new-pulpit-in-the-national-mosque.md). *JMBRAS* 67(1): 95–97
 - (1995) [A note on the fishing industry in Kelantan, 1933](./a-note-on-the-fishing-industry-in-kelantan-1933.md). *JMBRAS* 68(2): 7–8
 - (2011) [Malay Arts and Crafts](./malay-arts-and-crafts.md). *Reprint* 30: 264
 - (2022) [Dato Haji Mubin Sheppard. With a note P. Kratoska](./dato-haji-mubin-sheppard-with-a-note-p-kratoska.md). *JMBRAS* 95(1): 95–103
+
+### Obituaries
+
+- (1987) [John Mills. Obituary](./john-mills-obituary.md). *JMBRAS* 60(1): 97–98
 
 ### Reviews
 - (1972) The prehistory of Sabah. *JMBRAS* 45(1): 122–123

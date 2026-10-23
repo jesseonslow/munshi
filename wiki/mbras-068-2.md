@@ -81,9 +81,8 @@ articles:
   pages: 59–66
   is_review: false
 - id: jmbras-68-2-p67
-  slug: selections-from-the-selangor-journal-18921897-m-gullick-repr
-  title: Selections from the Selangor Journal (1892–1897). .M. Gullick. Reprint 26.
-    A short history of the Society
+  slug: a-short-history-of-the-society
+  title: A Short History of the Society
   authors:
   - J.M. Gullick
   pages: 67–79
@@ -141,8 +140,10 @@ articles:
 * [Teluk Anson, 1882–1941: port, agriculture and erosion](./teluk-anson-18821941-port-agriculture-and-erosion.md) — [Khoo Kay Kim](./khoo-kay-kim.md) (pp. 33–52)
 * [Some perspectives on Southeast Asian historiography](./some-perspectives-on-southeast-asian-historiography.md) — [N. Tarling](./nicholas-tarling.md) (pp. 53–57)
 * [Bibliography of Tan Sri Dato Dr Haji Mubin Sheppard](./bibliography-of-tan-sri-dato-dr-haji-mubin-sheppard.md) — [H.S. Barlow](./henry-sackville-barlow.md) (pp. 59–66)
-* [Selections from the Selangor Journal (1892–1897). .M. Gullick. Reprint 26. A short history of the Society](./selections-from-the-selangor-journal-18921897-m-gullick-repr.md) — [J.M. Gullick](./john-michael-gullick.md) (pp. 67–79)
+* [A Short History of the Society](./a-short-history-of-the-society.md) — [J.M. Gullick](./john-michael-gullick.md) (pp. 67–79)
 * [History of the Malaysian Branch of the Royal Asiatic Society](./history-of-the-malaysian-branch-of-the-royal-asiatic-society.md) — [Choy Chee Meh](./choy-chee-meh.md) (pp. 81–148)
+
+### Reviews
 * *British colonial rule and the resistance of the Malay peasantry, 1900–1957. D.M. Nonini* — [A.B. Shamsul](./ab-shamsul.md) (pp. 149–151) [Review]
 * *Nomads of the Borneo rain forest: the economics, politics, and ideology of settling down. B. Sellato* — [C. Sather](./c-sather.md) (pp. 154–156) [Review]
 * *Indonesian music and dance: traditional music and its interaction with the West. J. Kunst* — [J. Peters](./j-peters.md) (pp. 156–158) [Review]

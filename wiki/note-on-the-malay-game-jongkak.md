@@ -2,7 +2,7 @@
 id: note-on-the-malay-game-jongkak
 work_id: jsbras-49-1-p93
 title: Note on the Malay game ‘jongkak’
-canonical_name: Note on the Malay game _‘jongkak’._
+canonical_name: Note on the Malay game _‘jongkak’_
 type: publication
 authors:
 - M. Hellier

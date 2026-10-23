@@ -14,6 +14,7 @@ price: 0
 out_of_print: true
 status: stub
 published: false
+cover_image: https://cdn.mbras.org.my/REPRINTS/Reprint1.jpg
 ---
 
 # 150th Anniversary of the Founding of Singapore Commemorative Reprint

@@ -23,6 +23,7 @@ published: false
 source_path: jmalayanras-125-linehan-historypahang-1936-e92db4e812ea
 source_docs: ../sources/jmalayanras-125-linehan-historypahang-1936-e92db4e812ea/chapter-01.md
 jstor: http://www.jstor.com/stable/41585562
+cover_image: "https://cdn.mbras.org.my/REPRINTS/Reprint2.jpg"
 reprints:
   - sku: R02
     year: 1974
@@ -30,7 +31,6 @@ reprints:
     price: 0
     out_of_print: true
     isbn: null
-    cover_image: "R02.jpg"
 ---
 
 This monograph by [W. Linehan](./w-linehan.md) was originally published in the [Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) volume 14, issue 2. It was republished as *MBRAS Reprint 02* in 1974.

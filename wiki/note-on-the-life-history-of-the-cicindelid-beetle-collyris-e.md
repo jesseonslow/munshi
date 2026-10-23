@@ -1,10 +1,8 @@
 ---
 id: note-on-the-life-history-of-the-cicindelid-beetle-collyris-e
 work_id: jsbras-45-1-p283
-title: '{Note on the life-history of the Cicindelid beetle, Collyris emarginatus,
-  Dej.'
-canonical_name: '{Note on the life-history of the Cicindelid beetle, _Collyris emarginatus,_
-  Dej.}'
+title: '{Note on the life-history of the Cicindelid beetle, Collyris emarginatus, Dej'
+canonical_name: '{Note on the life-history of the Cicindelid beetle, _Collyris emarginatus_ Dej'
 type: publication
 authors:
 - R.S. Shelford
@@ -22,7 +20,7 @@ published: false
 publication_type: note
 ---
 
-# {Note on the life-history of the Cicindelid beetle, Collyris emarginatus, Dej.
+# Note on the life-history of the Cicindelid beetle, *Collyris emarginatus*, Dej.
 
 ## Summary
 <!-- Summarizer: Insert publication smmary here -->

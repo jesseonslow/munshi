@@ -24,6 +24,7 @@ published: false
 jstor: https://www.jstor.org/stable/41559831
 source_path: jmalayanras-118-winstedt-historyperak-1934-52947e4361bc
 source_docs: ../sources/jmalayanras-118-winstedt-historyperak-1934-52947e4361bc/frontmatter.md
+cover_image: "https://cdn.mbras.org.my/REPRINTS/Reprint3.jpg"
 reprints:
   - sku: R03
     year: 1974
@@ -31,7 +32,6 @@ reprints:
     price: 0
     out_of_print: true
     isbn: null
-    cover_image: "R03.jpg"
 ---
 
 This monograph by [R.O. Winstedt](./richard-olaf-winstedt.md) and [R.J. Wilkinson](./richard-james-wilkinson.md) was originally published in the [Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) volume 12, issue 1. It was republished as *MBRAS Reprint 03* in 1974.

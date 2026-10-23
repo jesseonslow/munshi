@@ -2,7 +2,7 @@
 id: note-on-a-pair-of-batu-aceh-in-rembau
 work_id: jmbras-68-1-p81
 title: Note on a pair of batu aceh in Rembau
-canonical_name: Note on a pair _of batu aceh_ in Rembau. . f
+canonical_name: Note on a pair _of batu aceh_ in Rembau
 type: publication
 authors:
 - Zakaria Ali

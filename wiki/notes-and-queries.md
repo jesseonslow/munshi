@@ -5,7 +5,7 @@ sku: R15
 title: Notes and Queries
 canonical_name: Notes and Queries
 type: reprint_volume
-authors:
+editors:
 - W.E. Maxwell
 editors: []
 year: 1997
@@ -16,13 +16,9 @@ status: stub
 published: false
 ---
 
-# Notes and Queries
-
-**SKU:** R15 | **Year:** 1997 | **Pages:** 146
+Members of the [Straits Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (the precursor to the MBRAS) received a supplementary booklet alongside their copies of Vols. 14-17 of its Journal (JSBRAS) between 1885 and 1887. The entire contents of these separate publications have now been compiled in a single volume under their original title. This reprint now comes with a special introduction penned by the indefatigable [J.M. Gullick](./john-michael-gullick.md) (1916 - 2012) in which he outlined the original purposes of the publication and identified the various contributors whose only form of attribution hitherto was a set of initials which appeared at the end of every entry in the booklets.
 
 ## About
-
-Members of the [Straits Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (the precursor to the MBRAS) received a supplementary booklet alongside their copies of Vols. 14-17 of its Journal (JSBRAS) between 1885 and 1887. The entire contents of these separate publications have now been compiled in a single volume under their original title. This reprint now comes with a special introduction penned by the indefatigable [J.M. Gullick](./john-michael-gullick.md) (1916 - **– **2012) in which he outlined the original purposes of the publication and identified the various contributors whose only form of attribution hitherto was a set of initials which appeared at the end of every entry in the booklets.
 
 A glance at the range of topics covered in this reprint reveals astonishing breadth and diversity, from Malay birth practices in 19th century [Perak](./perak.md) to nationwide legends about an unfilial son and his retinue petrified in stone. Though the modern academic may turn his nose up in scorn at this collection, this remarkable but short-lived enterprise reveals an inquisitive spirit and intellectual curiosity displayed by an extinct class of colonial officers known - for want of a better description - as scholar-administrators, many of whom were but amateurs of a superior breed. The contributors to this volume must have had a pretty sound grasp of the [Malay](./malay.md) language to enable them to pursue their investigations into these local legends and practices, much of which must have been picked up in the course of conversation with the local [population](./population.md). As cultural documentation is but a recent phenomenon among the Malays, much of their lores and legends have been irretrievably lost except for those which have been preserved in aspic, so to speak, by these British administrators many of whom were later subjected to revulsion and contempt in the nationalistic fervour that afflicted post-independence [Malaysia](./malaysia.md).
 
@@ -32,7 +28,7 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
 
 ## The Editor
 
-[Sir William Edward Maxwell](./sir-william-edward-maxwell.md), KCMG was born 5 August 1846, the fourth son of [Sir Peter Benson Maxwell](./sir-peter-benson-maxwell.md), chief justice of the Straits Settlements. He was educated at Repton and later served at the supreme court of Penang and Singapore between 1865 and 1869. In 1867, he qualified as advocate at the local bar and in September 1869, appointed a [police](./police.md) magistrate and commissioner of the court of requests at Penang. He served in the same capacity at Malacca, Singapore and [Province Wellesley](./province-wellesley.md) respectively. Maxwell was a Barrister-at-Law of the Inner Temple in London, having qualified in 1881 following admission as a student in 1872. He was a high ranking colonial officer based in the Straits Settlements, becoming among others, the Lieutenant-Governor of [Malacca](./melaka.md) in 1870, and later became Acting Resident Councillor of Penang from 1884-1889. In 1889, Maxwell was made the Resident of [Selangor](./selangor.md). Maxwell was further promoted to colonial secretary in 1892 before becoming acting governor of the [Straits Settlements](./straits-settlements.md) between 1893-1895. His official residence as Governor in Singapore was known as Government House (now known as the Istana, the official residence of the President of Singapore). In March 1895, Maxwell was offered the governorship of the Gold Coast and was advanced to K.C.M.G. in 1896, having received the companionship of the order in 1884. Maxwell's health became increasingly fragile during his tenure at the Gold Coast where he worked tirelessly to establish order in the turbulent colony. Maxwell died at sea, possibly due to malarial infection, off Grand Canary on 14 December 1897 while returning to England from the Gold Coast. At an earlier point in his career, Maxwell was Assistant Resident of Perak to [Sir Hugh Low](./sir-hugh-low.md), during which the former wrote A Manual of the Malay Language (1881). Sir William had extensively studied the manuscript of Misa Melayu before it was translated to English by [R.O. Winstedt](./richard-olaf-winstedt.md). Amongst his contribution to the [JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) included [A History of Perak](./a-history-of-perak.md) (a collaborative effort between R.J. Wilkinson, R.O. Winstedt and himself) and Notes and Queries (the current reprint). Maxwell Roads in [Penang](./penang.md) and [Singapore](./singapore.md) were named after him, but not the hill in Taiping, currently known as Bukit [Larut](./larut.md).
+[Sir William Edward Maxwell](./sir-william-edward-maxwell.md), KCMG was born 5 August 1846, the fourth son of [Sir Peter Benson Maxwell](./sir-peter-benson-maxwell.md), chief justice of the Straits Settlements. He was educated at Repton and later served at the supreme court of Penang and Singapore between 1865 and 1869. In 1867, he qualified as advocate at the local bar and in September 1869, appointed a [police](./police.md) magistrate and commissioner of the court of requests at Penang. He served in the same capacity at Malacca, Singapore and [Province Wellesley](./province-wellesley.md) respectively. Maxwell was a Barrister-at-Law of the Inner Temple in London, having qualified in 1881 following admission as a student in 1872. He was a high ranking colonial officer based in the Straits Settlements, becoming among others, the Lieutenant-Governor of [Malacca](./melaka.md) in 1870, and later became Acting Resident Councillor of Penang from 1884-1889. In 1889, Maxwell was made the Resident of [Selangor](./selangor.md). Maxwell was further promoted to colonial secretary in 1892 before becoming acting governor of the [Straits Settlements](./straits-settlements.md) between 1893-1895. His official residence as Governor in Singapore was known as Government House (now known as the Istana, the official residence of the President of Singapore). In March 1895, Maxwell was offered the governorship of the Gold Coast and was advanced to K.C.M.G. in 1896, having received the companionship of the order in 1884. Maxwell's health became increasingly fragile during his tenure at the Gold Coast where he worked tirelessly to establish order in the turbulent colony. Maxwell died at sea, possibly due to malarial infection, off Grand Canary on 14 December 1897 while returning to England from the Gold Coast. At an earlier point in his career, Maxwell was Assistant Resident of Perak to [Sir Hugh Low](./sir-hugh-low.md), during which the former wrote A Manual of the Malay Language (1881). Sir William had extensively studied the manuscript of Misa Melayu before it was translated to English by [R.O. Winstedt](./richard-olaf-winstedt.md). Amongst his contribution to the [JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) included [A History of Perak](./a-history-of-perak.md) (a collaborative effort between R.J. Wilkinson, R.O. Winstedt and himself) and Notes and Queries (the current reprint). Maxwell Roads in [Penang](./penang.md) and [Singapore](./singapore.md) were named after him, but not the hill in Taiping, currently known as Bukit Larut.
 
 ## Contents
 
@@ -51,14 +47,14 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
     8. Johor
   - **Natural History**
     9. Sumatran Mawar
-    10. [Turtles](./turtles.md)
+    10. Turtles
     11. Breeding Pearls and Bacteria in Rice
     12. Are Cockatoos Carnivorous?
     13. The Octopus&lt;
     14. Tiger Traps
     15. Man Eaters
     16. Tigers eating Frogs
-    17. [Charms](./charms.md)
+    17. Charms
   - **Malay Folklore**
     18. Signs and Omens
     19. Legends of Changkat Rambia
@@ -112,7 +108,7 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
   - **History**
     4. The Stone Age in Perak
     5. Letter of the King of Achin to King James I
-    6. [Rembau](./rembau.md)
+    6. Rembau
     7. Sang Kelambu
     8. The title "Sang"
   - **Language**
@@ -151,9 +147,9 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
     11. The Sakai Language
   - **History**
     12. English Trade with Perak
-    13. [The Founding of Singapore](./the-founding-of-singapore.md)
+    13. The Founding of Singapore
     14. Seals of Johor and Pahang in 1819
-    15. [Date of the Foundation of Singapore](./date-of-the-foundation-of-singapore.md)
+    15. Date of the Foundation of Singapore
   - **Biography**
     16. The Light Family
   - **Medicine**
@@ -171,9 +167,3 @@ The style used is perhaps gently archaic, recalling to mind mid-Victorian prose 
   - **Miscellaneous**
     26. Land Revenue System in China
     27. The Indian Notes and Queries
-
-## Summary
-<!-- Synthesis engine: Insert chapter summaries or overview here -->
-
-## References
-<!-- Grounded occurrences and citations -->

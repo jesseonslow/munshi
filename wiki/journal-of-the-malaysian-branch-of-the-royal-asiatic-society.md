@@ -16,17 +16,7 @@ status: stub
 published: false
 ---
 
-# Journal of the Malaysian Branch of the Royal Asiatic Society
 
-<!-- Synthesis engine: Insert introductory synthesis for Journal of the Malaysian Branch of the Royal Asiatic Society here -->
-
-## History
-
-### Journal of the Straits Branch of the Royal Asiatic Society (JSBRAS)
-
-### Journal of the Malayan Branch of the Royal Asiatic Society (JMBRAS)
-
-### Journal of the Malaysian Branch of the Royal ASiatic Society (JMRAS)
 
 ## List of publications
 
@@ -366,7 +356,12 @@ published: false
 
 ## MBRAS Sources
 
-<!-- Seed entries or targeted retrieval for Journal of the Malaysian Branch of the Royal Asiatic Society -->
+- [Gullick, J.M.](./john-michael-gullick.md) (1995). [A short history of the Society](./a-short-history-of-the-society.md). *JMBRAS* 68(2): 67-79
+- [Choy Chee Meh](./choy-chee-meh.md) (1995). [History of the Malaysian Branch of the Royal Asiatic Society](./history-of-the-malaysian-branch-of-the-royal-asiatic-society.md) *JMBRAS* 68(2): 81–148.
+
+## External Sources
+
+- Wai Sin Tiew, (1998). [History of the Journal of the Malaysian Branch of the Royal Asiatic Society (JMBRAS) 1878-1997: An Overview](./history-of-the-journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md). MJLIS 3(1): 43-60
 
 ## References
 <!-- Grounded occurrences and citations -->
