@@ -4,21 +4,36 @@ work_id: mbras-r02
 sku: R02
 title: A History of Pahang
 canonical_name: A History of Pahang
-type: reprint_volume
+type: publication
+publication_type: monograph
 authors:
 - W. Linehan
 editors: []
-year: 1974
-pages: 256
-price: 0
+journal_code: JMBRAS
+volume: 14
+issue: '2'
+has_bibliography: false
+has_footnotes: true
+PublishedByMBRAS: true
+year: 1936
+pages: 1-257
 out_of_print: true
 status: stub
 published: false
+source_path: jmalayanras-125-linehan-historypahang-1936-e92db4e812ea
+source_docs: ../sources/jmalayanras-125-linehan-historypahang-1936-e92db4e812ea/chapter-01.md
+jstor: http://www.jstor.com/stable/41585562
+reprints:
+  - sku: R02
+    year: 1974
+    pages: 256
+    price: 0
+    out_of_print: true
+    isbn: null
+    cover_image: "R02.jpg"
 ---
 
-# A History of Pahang
-
-**SKU:** R02 | **Year:** 1974 | **Pages:** 256
+This monograph by [W. Linehan](./w-linehan.md) was originally published in the [Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) volume 14, issue 2. It was republished as *MBRAS Reprint 02* in 1974.
 
 ## The Author
 

@@ -1,25 +1,40 @@
 ---
 id: a-history-of-perak
-work_id: mbras-r03
-sku: R03
+work_id: jmbras-12-1-p1
 title: A History of Perak
 canonical_name: A History of Perak
-type: reprint_volume
+type: publication
+publication_type: monograph
 authors:
 - R.O. Winstedt
 - R.J. Wilkinson
 editors: []
-year: 1974
-pages: 226
+journal_code: JMBRAS
+volume: 12
+issue: '1'
+has_bibliography: false
+has_footnotes: true
+PublishedByMBRAS: true
+year: 1934
+pages: 1-180
 price: 0
 out_of_print: true
 status: stub
 published: false
+jstor: https://www.jstor.org/stable/41559831
+source_path: jmalayanras-118-winstedt-historyperak-1934-52947e4361bc
+source_docs: ../sources/jmalayanras-118-winstedt-historyperak-1934-52947e4361bc/frontmatter.md
+reprints:
+  - sku: R03
+    year: 1974
+    pages: 226
+    price: 0
+    out_of_print: true
+    isbn: null
+    cover_image: "R03.jpg"
 ---
 
-# A History of Perak
-
-**SKU:** R03 | **Year:** 1974 | **Pages:** 226
+This monograph by [R.O. Winstedt](./richard-olaf-winstedt.md) and [R.J. Wilkinson](./richard-james-wilkinson.md) was originally published in the [Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md) volume 12, issue 1. It was republished as *MBRAS Reprint 03* in 1974.
 
 ## Contents
 
@@ -48,9 +63,3 @@ published: false
   - j. The *Chiri* or Coronation Address
   - k. Bibliography
 - Illustrations
-
-## Summary
-<!-- Synthesis engine: Insert chapter summaries or overview here -->
-
-## References
-<!-- Grounded occurrences and citations -->
