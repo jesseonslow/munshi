@@ -1,7 +1,7 @@
 ---
 id: recent-archaeological-discoveries-in-malaya-1957
 work_id: jmbras-31-1-p180
-title: Recent archaeological discoveries in Malaya (1957
+title: Recent archaeological discoveries in Malaya (1957)
 canonical_name: Recent archaeological discoveries in Malaya (1957)
 type: publication
 authors:
@@ -22,9 +22,18 @@ source_path: ../sources/jmalayanras-181-peacock-recentarchaeologicaldiscoveries-
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41503131
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1957 (Malaya)"
+  period_covered: 1957
+  region: "Malaya"
+  previous: "recent-archaeological-discoveries-in-malaya-1956"
+  next: "recent-archaeological-work-in-kedah-1958"
 ---
 
-# Recent archaeological discoveries in Malaya (1957
+# Recent archaeological discoveries in Malaya (1957)
 
 B. A. V. Peacock, Curator of [Museums](./museums.md) for the Federation of Malaya, published this interim report in 1958 to document significant archaeological discoveries made during 1957 across the [Malay](./malay.md) Peninsula. The article addresses two distinct chronological horizons: Pleistocene palaeontological finds in [Perak](./perak.md) that bear on the long-standing problem of dating the Tampanian Lower Palaeolithic industry, and historical-period material culture from [Kedah](./kedah.md) and [Malacca](./melaka.md) that illuminates early modern maritime trade networks. Peacock's overarching contribution is to demonstrate how the 1957 finds collectively advance the archaeological chronology of [Malaya](./malaya.md) at both its deepest and its most recent temporal extremes.
 

@@ -1,7 +1,7 @@
 ---
 id: recent-archaeological-discoveries-in-malaya-1954
 work_id: jmbras-28-1-p196
-title: Recent archaeological discoveries in Malaya (1954
+title: Recent archaeological discoveries in Malaya (1954)
 canonical_name: Recent archaeological discoveries in Malaya (1954)
 type: publication
 authors:
@@ -22,9 +22,18 @@ source_path: ../sources/jmalayanras-169-sieveking-recentarchaeologicaldiscoverie
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41503183
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1954 (Malaya)"
+  period_covered: 1954
+  region: "Malaya"
+  previous: "recent-archaeological-discoveries-in-malaya-1951"
+  next: "recent-archaeological-discoveries-in-malaya-1955"
 ---
 
-# Recent archaeological discoveries in Malaya (1954
+# Recent archaeological discoveries in Malaya (1954)
 
 [G. de G. Sieveking](./g-de-g-sieveking.md), Curator of [Museums](./museums.md) for the Federation of [Malaya](./malaya.md), published this fourth annual report on archaeological discoveries in 1955, documenting fieldwork and finds from 1954 across the [Malay](./malay.md) Peninsula. The article spans the full depth of Malayan [prehistory](./prehistory.md) and early historic periods, from Lower Paleolithic river-terrace industries to a sixteenth-century hoard of [Chinese](./chinese.md) imperial porcelain and Moslem bronze wares at [Johore](./johor.md) Lama, presenting a comprehensive snapshot of the state of Malayan [archaeology](./archaeology.md) at mid-century.
 

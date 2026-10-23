@@ -22,6 +22,14 @@ source_path: ../sources/jmalayanras-158-williamshunt-recentarchaeologicaldiscove
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41502945
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1951 (Malaya)"
+  period_covered: 1951
+  region: "Malaya"
+  next: "recent-archaeological-discoveries-in-malaya-1954"
 ---
 
 # Recent archaeological discoveries in Malaya (1951)

@@ -35,6 +35,15 @@ source_path: ../sources/jmbras-209-harrisson-eastmalaysiaand-1966-610ffffa6c76.m
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41491887
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1965 (Borneo)"
+  period_covered: '1965'
+  region: "Borneo"
+  previous: "recent-archaeological-discoveries-in-malaysia-1964-malaya"
+  next: "recent-archaeological-discoveries-in-malaysia-1965-malaya"
 ---
 
 # Recent archaeological discoveries in Malaysia, 1965: East Malaysia and Brunei

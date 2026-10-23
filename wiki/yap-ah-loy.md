@@ -48,11 +48,11 @@ Ernest Chew's 1984 article in the *[JMBRAS](./journal-of-the-malaysian-branch-of
 ## MBRAS Sources
 
 - [E. Chew](./e-chew.md) (1984). [Frank Swettenham and Yap Ah Loy: the increase of British political influence in Kuala Lumpur](./frank-swettenham-and-yap-ah-loy-the-increase-of-british-poli.md). *JMBRAS* 57: 70–88
-- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md). : 1–127
+- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-1837-1885.md). : 1–127
 - [S.M. Middlebrook](./sm-middlebrook.md) and [J.M. Gullick](./john-michael-gullick.md) (1989). [Yap Ah Loy 1837 - 1885](./yap-ah-loy-1837-1885.md). *Reprint 9*: 1-127
 - [George L. Peet](./george-l-peet.md) (2017). [A Journal in the Federal Capital](./a-journal-in-the-federal-capital.md). ** : 180
 
 ## References
 
-1. <span id="ref-1"></span> S.M. Middlebrook (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text)](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md) *JMBRAS* 24(2): 1–127.
+1. <span id="ref-1"></span> S.M. Middlebrook (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text)](./yap-ah-loy-1837-1885.md) *JMBRAS* 24(2): 1–127.
 2. <span id="ref-2"></span> E. Chew (1984). [Frank Swettenham and Yap Ah Loy: the increase of British political influence in Kuala Lumpur](./frank-swettenham-and-yap-ah-loy-the-increase-of-british-poli.md) *JMBRAS* 57(1): 70–88. <a href="https://www.jstor.org/stable/41492974" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>

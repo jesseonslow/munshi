@@ -1,7 +1,7 @@
 ---
 id: recent-archaeological-discoveries-in-malaya-1956
 work_id: jmbras-32-1-p205
-title: Recent archaeological discoveries in Malaya (1956
+title: Recent archaeological discoveries in Malaya (1956)
 canonical_name: Recent archaeological discoveries in Malaya (1956)
 type: publication
 authors:
@@ -22,9 +22,18 @@ source_path: ../sources/jmalayanras-185-sieveking-recentarchaeologicaldiscoverie
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41503156
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1956 (Malaya)"
+  period_covered: 1956
+  region: "Malaya"
+  previous: "recent-archaeological-discoveries-in-malaya-1955"
+  next: "recent-archaeological-discoveries-in-malaya-1957"
 ---
 
-# Recent archaeological discoveries in Malaya (1956
+# Recent archaeological discoveries in Malaya (1956)
 
 [G. de G. Sieveking](./g-de-g-sieveking.md)'s 1959 summary of archaeological discoveries in Malaya for the first half of 1956 documents a range of prehistoric and historic-period finds across [Perak](./perak.md), [Perlis](./perlis.md), [Trengganu](./terengganu.md), and [Johore](./johor.md), reflecting the active fieldwork programme of the Federation of Malaya [Museums](./museums.md) department and the University of [Malaya](./malaya.md) in the years immediately preceding independence. The article serves as both a record of specific excavations and a working assessment of unresolved questions in Malayan [prehistory](./prehistory.md), particularly the nature of [Iron Age](./iron-age.md) cist grave burials and the chronological relationship between Neolithic and later ceramic [traditions](./traditions.md).
 

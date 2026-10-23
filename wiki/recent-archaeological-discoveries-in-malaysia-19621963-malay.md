@@ -23,6 +23,15 @@ source_doc: jmbras-206-harrison-recentarchaeologicaldiscoveries-1964-133c44acc36
 source_path: ../sources/jmbras-206-harrison-recentarchaeologicaldiscoveries-1964-133c44acc366.md
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41492206
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1962-1963 (Malaysia)"
+  period_covered: 1962-1963
+  region: "Malaysia"
+  previous: "recent-archaeological-discoveries-in-malaysia-19621963-borne"
+  next: "recent-archaeological-discoveries-in-malaysia-1964-borneo"
 ---
 
 # Recent archaeological discoveries in Malaysia 1962–1963: Malaya

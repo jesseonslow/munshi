@@ -78,7 +78,7 @@ The records also reveal a persistent concern with attribution and erasure. Van W
 - [L. Comber](./l-comber.md) (2010). [‘Traitor of all traitors’― secret agent extraordinaire : Lai Teck, secretary-general, Communist Party of Malaya](./traitor-of-all-traitors-secret-agent-extraordinaire-lai-teck.md). *JMBRAS* 83(2): 1–25
 - [R. Forrest](./robert-forrest.md) (2018). [William George Stirling (1887–1951): civil servant and artist](./william-george-stirling-18871951-civil-servant-and-artist.md). *JMBRAS* 91(2): 135–141
 - [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (1959). [George Samuel Windsor Earl](./george-samuel-windsor-earl.md). *JMBRAS* 32: 105–153
-- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md). *JMBRAS* 24(2): 1–127
+- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-1837-1885.md). *JMBRAS* 24(2): 1–127
 - [J.M. Gullick](./john-michael-gullick.md) (1978). [Syers and the Selangor Police, 1875–1897](./syers-and-the-selangor-police-18751897.md). *JMBRAS* 51(2): 1–57
 - [J.M. Gullick](./john-michael-gullick.md) (1993). [Glimpses of Selangor 1860 - 1898](./glimpses-of-selangor-1860-1898.md). ** : 247
 - [J.M. Gullick](./john-michael-gullick.md) (1982). [Emily Innes, 1843–1927](./emily-innes-18431927.md). *JMBRAS* 55(2): 87–114
@@ -88,7 +88,7 @@ The records also reveal a persistent concern with attribution and erasure. Van W
 - [J.M. Gullick](./john-michael-gullick.md) (1991). [William Maxwell and the study of Malay society](./william-maxwell-and-the-study-of-malay-society.md). *JMBRAS* 64(2): 5–46
 - [J.M. Gullick](./john-michael-gullick.md) (2001). [Richard James Wilkinson: a man of parts](./richard-james-wilkinson-a-man-of-parts.md). *JMBRAS* 74: 19–42
 - [J.M. Gullick](./john-michael-gullick.md) (2008). [The making of a monarch: Raja Muda Sulaiman of Selangor 1865-98](./the-making-of-a-monarch-raja-muda-sulaiman-of-selangor-1865-.md). *JMBRAS* 81(2): 1–18
-- [J.M. Gullick](./john-michael-gullick.md) (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451948-part-1.md). *JMBRAS* 86(2): 59–76
+- [J.M. Gullick](./john-michael-gullick.md) (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451956-part-1.md). *JMBRAS* 86(2): 59–76
 - [J.M. Gullick](./john-michael-gullick.md) (2014). [Recollections of my time in Malaya (1945–1956) Part 2](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87: 53–81
 - [J.M. Gullick](./john-michael-gullick.md) (2014). [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87(2): 47–89
 - [J.M. Gullick](./john-michael-gullick.md) (2017). [William George Maxwell: a biographical note](./william-george-maxwell-a-biographical-note.md). *JMBRAS* 90(2): 117–126
@@ -102,7 +102,7 @@ The records also reveal a persistent concern with attribution and erasure. Van W
 - [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. T.J. Newbold. *Reprint* 15
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1890). [Raja Haji](./raja-haji.md). *JSBRAS* 22: 173–224
 - [L. Metzger](./l-metzger.md) (1996). [Joseph Ducroix, a French agent of the Comintern in Singapore (1931–1932](./joseph-ducroix-a-french-agent-of-the-comintern-in-singapore-.md). *JMBRAS* 69: 1–20
-- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md). *JMBRAS* 24(2): 1–127
+- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-1837-1885.md). *JMBRAS* 24(2): 1–127
 - [S.M. Middlebrook](./sm-middlebrook.md) and [J.M. Gullick](./john-michael-gullick.md) (1989). [Yap Ah Loy 1837 - 1885](./yap-ah-loy-1837-1885.md). ** : 127
 - [Mohamed Amin Hassan](./mohamed-amin-hassan.md) (1967). [Raja Bot bin Raja Jumaat](./raja-bot-bin-raja-jumaat.md). *JMBRAS* 40(2): 68–93
 - Mohamad Rashidi Pakri. The [W.E. Maxwell](./sir-william-edward-maxwell.md)‒[F.A. Swettenham](./sir-frank-swettenham.md) rivalry. MB 84(2)

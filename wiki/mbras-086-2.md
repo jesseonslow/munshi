@@ -63,7 +63,7 @@ articles:
   pages: 33–58
   is_review: false
 - id: jmbras-86-2-p59
-  slug: recollections-of-my-time-in-malaya-19451948-part-1
+  slug: recollections-of-my-time-in-malaya-19451956-part-1
   title: Recollections of my time in Malaya (1945–1948) Part 1
   authors:
   - J.M. Gullick
@@ -166,7 +166,7 @@ articles:
 ## Table of Contents
 * [Seals as sources for the history of Negri Sembilan](./seals-as-sources-for-the-history-of-negri-sembilan.md) — [A.T. Gallop](./at-gallop.md) (pp. 1–32)
 * [Muslims merchants and traders in Penang, 1860s–1970s. Mahani Musa and Badriyah Haji Salleh](./muslims-merchants-and-traders-in-penang-1860s1970s-mahani-mu.md) — [Badriyah Haji Salleh](./badriyah-haji-salleh.md), [Mahani Musa](./mahani-musa.md) (pp. 33–58)
-* [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451948-part-1.md) — [J.M. Gullick](./john-michael-gullick.md) (pp. 59–76)
+* [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451956-part-1.md) — [J.M. Gullick](./john-michael-gullick.md) (pp. 59–76)
 * [The Tageh sing ritual of the Kensiw, Kedah, Malaysia](./the-tageh-sing-ritual-of-the-kensiw-kedah-malaysia.md) — [S. Nagata](./s-nagata.md) (pp. 77–82)
 * [William R. Roff (1929–2013). Obituary](./william-r-roff-19292013-obituary.md) — [M. Laffan](./m-laffan.md) (pp. 83–88)
 * [A personal recollection by Malaysian historian Dr Badriyah Haji Salleh who studied under Professor William R. Roff](./a-personal-recollection-by-malaysian-historian-dr-badriyah-h.md) — [Badriyah Haji Salleh](./badriyah-haji-salleh.md) (pp. 86)

@@ -1,7 +1,7 @@
 ---
 id: recent-archaeological-work-in-kedah-1958
 work_id: jmbras-32-1-p214
-title: Recent archaeological work in Kedah (1958
+title: Recent archaeological work in Kedah (1958)
 canonical_name: Recent archaeological work in Kedah (1958)
 type: publication
 authors:
@@ -22,9 +22,16 @@ source_path: ../sources/jmalayanras-185-lamb-recentarchaeologicalwork-1959-4c83f
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41503158
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1958 (Kedah)"
+  period_covered: 1958
+  region: "Kedah"
+  previous: "recent-archaeological-discoveries-in-malaya-1957"
+  next: "recent-archaeological-discoveries-in-malaysia-19621963-borne"
 ---
-
-# Recent archaeological work in Kedah (1958
 
 Alastair Lamb's 1959 field report documents four visits to Kedah in 1957–58, centred on a detailed re-investigation of [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md)'s Site 8, a granite temple on the west bank of the Sungei Batu Pahat. Lamb's overarching thesis challenges Wales's identification of the temple as a product of Pallava colonisation, arguing instead that its architectural and ritual features—particularly the nine-chambered reliquary—point to Javanese rather than Indian origins, and that the dating of [Kedah](./kedah.md)'s Indian sites rests on an insecure evidential foundation.
 

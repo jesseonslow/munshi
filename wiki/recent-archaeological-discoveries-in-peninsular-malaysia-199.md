@@ -1,7 +1,7 @@
 ---
 id: recent-archaeological-discoveries-in-peninsular-malaysia-199
 work_id: jmbras-66-1-p67
-title: Recent archaeological discoveries in Peninsular Malaysia (1991–1993
+title: Recent archaeological discoveries in Peninsular Malaysia (1991–1993)
 canonical_name: Recent archaeological discoveries in Peninsular Malaysia (1991–1993)
 type: publication
 authors:
@@ -10,7 +10,7 @@ year: 1993
 journal_code: JMBRAS
 volume: 66
 issue: '1'
-pages: 67–83
+pages: 67–73
 has_bibliography: true
 has_footnotes: true
 PublishedByMBRAS: true
@@ -22,9 +22,18 @@ source_path: ../sources/jmbras-264-taha-recentarchaeologicaldiscoveries-1993-26d
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41486190
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1991-1993 (Malaya)"
+  period_covered: '1991-1993'
+  region: "Malaya"
+  previous: "recent-archaeological-discoveries-in-malaysia-1967-west-mala"
+  next: "recent-archaeological-discoveries-in-sungai-mas-kedah-nik-ha"
 ---
 
-# Recent archaeological discoveries in Peninsular Malaysia (1991–1993
+# Recent archaeological discoveries in Peninsular Malaysia (1991–1993)
 
 [Adi Haji Taha](./adi-haji-taha.md), a senior officer in the Antiquity Division of the [Museums](./museums.md) Department, published this comprehensive field survey in 1993 documenting archaeological discoveries and research activities across Peninsular [Malaysia](./malaysia.md) between 1991 and 1993. The article serves as both a progress report on the professionalization of Malaysian [archaeology](./archaeology.md) and a catalogue of significant new finds, ranging from the earliest confirmed *Homo sapiens* in the peninsula to votive tablets that provide material evidence for [Kelantan](./kelantan.md)'s role in the Srivijaya sphere.
 

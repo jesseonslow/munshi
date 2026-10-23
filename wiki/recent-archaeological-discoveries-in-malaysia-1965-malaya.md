@@ -22,6 +22,15 @@ source_path: ../sources/jmbras-209-peacock-malaya-1966-3fd580218e92.md
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41491888
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1965 (Malaya)"
+  period_covered: '1965'
+  region: "Malaya"
+  previous: "recent-archaeological-discoveries-in-malaysia-1964-east-mala"
+  next: "recent-archaeological-discoveries-in-malaysia-1967-west-mala"
 ---
 
 # Recent archaeological discoveries in Malaysia 1965: Malaya

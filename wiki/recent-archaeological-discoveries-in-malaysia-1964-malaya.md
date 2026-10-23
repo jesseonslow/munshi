@@ -23,6 +23,15 @@ source_doc: jmbras-207-harrisson-recentarchaeologicaldiscoveries-1965-9bd1be43f7
 source_path: ../sources/jmbras-207-harrisson-recentarchaeologicaldiscoveries-1965-9bd1be43f728.md
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41491845
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1964 (Malaya)"
+  period_covered: '1964'
+  region: "Malaya"
+  previous: "recent-archaeological-discoveries-in-malaysia-1964-borneo"
+  next: "recent-archaeological-discoveries-in-malaysia-1965-east-mala"
 ---
 
 # Recent archaeological discoveries in Malaysia 1964: Malaya

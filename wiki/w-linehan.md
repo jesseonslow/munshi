@@ -10,11 +10,9 @@ status: stub
 published: false
 ---
 
-# W. Linehan
+W.A. Linehan C.M.G., M.A., D. Litt., was born on 6 August 1892 at Whitechurch, County Cork, Ireland. The son of Senator Thomas Linehan, he received his early [education](./education.md) at the Christian Brothers College from which he proceeded to University College, County Cork. Linehan was married to Mary O'Sullivan and had three sons. In 1916, Linehan joined the Malayan Civil Service as a Cadet and rose steadily up the ranks by the 1930s. In 1931, he was Assistant Adviser in [Kelantan](./kelantan.md) and in 1934, he was made Assistant Adviser at [Johore](./johor.md). In 1937, Linehan was appointed Secretary to the British Resident of [Perak](./perak.md) and in 1938, appointed Director of Education, [Straits Settlements](./straits-settlements.md) and Adviser on [Education](./education.md) for the Malay States. In that same year, Linehan added another feather in his cap when he was made President of the International Conference of Pre-Historians of the Far East.
 
-<!-- Synthesis engine: Insert biographical synthesis and research focus here -->
-
-## Biography
+During the Japanese Occupation, Linehan was interned in [Singapore](./singapore.md), first at Changi and later at Sime Road. In 1946, when the controversial Malayan Union scheme was floated, Linehan was its Constitutional Adviser. Linehan retired from the Civil Service in 1948 and on 19 January 1949, was re-employed as Director of [Museums](./museums.md), Federation of Malaya, a post he held until 1951. In 1955, Linehan became Assistant Director of Research in oriental [Languages](./languages.md) at the University of Cambridge but the appointment was a short-lived one as he died on 19 October the same year.
 
 ## Bibliography
 - (1926) [Reinstatement of an orang hulur](./reinstatement-of-an-orang-hulur.md). *JMBRAS* 4(2): 184–186
@@ -39,7 +37,6 @@ published: false
 - (1948) [Langkasuka, the island of Asoka](./langkasuka-the-island-of-asoka.md). *JMBRAS* 21(1): 119–123
 - (1949) [The earliest word-lists and dictionaries of the Malay language](./the-earliest-word-lists-and-dictionaries-of-the-malay-langua.md). *JMBRAS* 22(1): 183–187
 - (1950) [An inscribed tin-ingot from Kuala Dipang, district of Kinta](./an-inscribed-tin-ingot-from-kuala-dipang-district-of-kinta.md). *JMBRAS* 23(3): 102–104
-- (1950) [C.O. Blagden. Obituary](./co-blagden-obituary.md). *JMBRAS* 23(1): 156
 - (1951) [Traces of a Bronze Age culture associated with Iron Age implements in the region of Klang and the Tembeling, Malaya](./traces-of-a-bronze-age-culture-associated-with-iron-age-impl.md). *JMBRAS* 24(3): 1–59
 - (1951) [The nobat and the Orang Kalau of Perak](./the-nobat-and-the-orang-kalau-of-perak.md). *JMBRAS* 24(3): 60–68
 - (1951) [Ancient tin ingots in the Perak Museum](./ancient-tin-ingots-in-the-perak-museum.md). *JMBRAS* 24(3): 69–72
@@ -49,7 +46,10 @@ published: false
 - (1951) [Shields in the Perak Museum](./shields-in-the-perak-museum.md). *JMBRAS* 24(3): 104–113
 - (1951) [Keramat Seri Benian](./keramat-seri-benian.md). *JMBRAS* 24(3): 151–153
 - (1951) [A stave of 16th century Malay poetry](./a-stave-of-16th-century-malay-poetry.md). *JMBRAS* 24(3): 153–154
-- (1974) [A History of Pahang](./a-history-of-pahang.md). *Reprint* 2: 256
+
+### Obituaries
+
+- (1950) [C.O. Blagden. Obituary](./co-blagden-obituary.md). *JMBRAS* 23(1): 156
 
 ## References
 <!-- Grounded occurrences and citations -->

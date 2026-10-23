@@ -29,6 +29,15 @@ source_path: ../sources/jmbras-306-gullick-recollectionstimemalaya-2014-34ebb5fd
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/10.2307/26527663
+project_muse: https://muse.jhu.edu/pub/126/article/544060
+series:
+  name: "Recollections of my time in Malaya"
+  slug: "recollections-of-my-time-in-malaya"
+  part: 2
+  label: "1946-1948"
+  period_covered: '1946-1948'
+  previous: "recollections-of-my-time-in-malaya-19451956-part-1"
+  next: "recollections-of-my-time-in-malaya-19451956-part-3"
 ---
 
 # Recollections of my time in Malaya (1945–1956) Part 2

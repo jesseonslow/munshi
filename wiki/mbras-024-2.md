@@ -19,7 +19,7 @@ status: stub
 published: false
 articles:
 - id: jmbras-24-2-p1
-  slug: yap-ah-loy-18371885-with-an-introduction-and-three-final-cha
+  slug: yap-ah-loy-1837-1885
   title: Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M.
     Gullick (and notes on the text). S.M. Middlebrook
   authors:
@@ -35,7 +35,7 @@ articles:
 **Date:** July 1951
 
 ## Table of Contents
-* [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md) — [J.M. Gullick](./john-michael-gullick.md), [S.M. Middlebrook](./sm-middlebrook.md) (pp. 1–127)
+* [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-1837-1885.md) — [J.M. Gullick](./john-michael-gullick.md), [S.M. Middlebrook](./sm-middlebrook.md) (pp. 1–127)
 
 ## Contributors
 * [J.M. Gullick](./john-michael-gullick.md)

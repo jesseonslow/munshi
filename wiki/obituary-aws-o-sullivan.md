@@ -9,7 +9,7 @@ authors:
 year: 1904
 journal_code: JSBRAS
 volume: 41
-pages: 1
+pages: x
 has_bibliography: false
 has_footnotes: false
 PublishedByMBRAS: true

@@ -1,5 +1,5 @@
 ---
-id: recollections-of-my-time-in-malaya-19451948-part-1
+id: recollections-of-my-time-in-malaya-19451956-part-1
 work_id: jmbras-86-2-p59
 title: Recollections of my time in Malaya (1945–1948) Part 1
 canonical_name: Recollections of my time in Malaya (1945–1948) Part 1
@@ -22,6 +22,13 @@ source_path: ../sources/jmbras-305-gullick-recollectionstimemalaya-2013-1c7ba709
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/10.2307/26527647
+series:
+  name: "Recollections of my time in Malaya"
+  slug: "recollections-of-my-time-in-malaya"
+  part: 1
+  label: "1945-1946"
+  period_covered: '1945-1946'
+  next: "recollections-of-my-time-in-malaya-19451956-part-1"
 ---
 
 # Recollections of my time in Malaya (1945–1948) Part 1

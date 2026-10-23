@@ -27,13 +27,13 @@ type: person
 - [J.M. Gullick](./john-michael-gullick.md) (1999). [List of publications. {J.M. Gullick](./list-of-publications-jm-gullick.md). *JMBRAS* 72(2): 183–16
 - [J.M. Gullick](./john-michael-gullick.md) (1999). [List of publications. {J.M. Gullick](./list-of-publications-jm-gullick.md). *JMBRAS* 72(2): 183–16
 - [H.S. Barlow](./henry-sackville-barlow.md) (2012). [Dato’ John M. Gullick JSM (1916–2012). Obituary](./dato-john-m-gullick-jsm-19162012-obituary.md) *JMBRAS* 85(1): 123-125
-- [J.M. Gullick](./john-michael-gullick.md) (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451948-part-1.md). *JMBRAS* 86(2): 59–76
+- [J.M. Gullick](./john-michael-gullick.md) (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451956-part-1.md). *JMBRAS* 86(2): 59–76
 - [J.M. Gullick](./john-michael-gullick.md) (2014). [Recollections of my time in Malaya (1945–1956) Part 2](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87: 53–81
 - [J.M. Gullick](./john-michael-gullick.md) (2014). [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-3.md). *JMBRAS* 87(2): 47–89
 
 ## Bibliography
 - (1949) [Sungei Ujong](./sungei-ujong.md). *JMBRAS* 22(2): 1–69
-- (1951) [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md). *JMBRAS* 24(2): 1–127
+- (1951) [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-1837-1885.md). *JMBRAS* 24(2): 1–127
 - (1951) [The Negri Sembilan economy of the 1890s](./the-negri-sembilan-economy-of-the-1890s.md). *JMBRAS* 24(1): 38–55
 - (1952) [A survey of Malay weavers and silversmiths in Kelantan in 1951](./a-survey-of-malay-weavers-and-silversmiths-in-kelantan-in-19.md). *JMBRAS* 25(1): 134–148
 - (1953) [Captain Speedy of Larut](./captain-speedy-of-larut.md). *JMBRAS* 26(3): 1–103
@@ -83,7 +83,7 @@ type: person
 - (2008) [Economic recovery in the Selangor River valley in the late nineteenth century](./economic-recovery-in-the-selangor-river-valley-in-the-late-n.md). *JMBRAS* 81(1): 83–98
 - (2010) [The economy of Perak in the mid-1870s](./the-economy-of-perak-in-the-mid-1870s.md). *JMBRAS* 83(2): 27–46
 - (2012) [The builders](./the-builders.md). *JMBRAS* 85(2): 79–98
-- (2013) [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451948-part-1.md). *JMBRAS* 86(2): 59–76
+- (2013) [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451956-part-1.md). *JMBRAS* 86(2): 59–76
 - (2014) [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87(2): 47–89
 - (2014) [Recollections of my time in Malaya (1945–1956) Part 2](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87(1): 53–81
 - (2017) [William George Maxwell: a biographical note](./william-george-maxwell-a-biographical-note.md). *JMBRAS* 90(2): 117–126
@@ -108,5 +108,5 @@ type: person
 
 1. <span id="ref-1"></span> J.M. Gullick (1999). [List of publications. {J.M. Gullick}](./list-of-publications-jm-gullick.md) *JMBRAS* 72(2): 183–16.
 2. <span id="ref-2"></span> J.M. Gullick (2014). [Recollections of my time in Malaya (1945–1956) Part 2](./recollections-of-my-time-in-malaya-19451956-part-2.md) *JMBRAS* 87(1): 53–81. <a href="https://www.jstor.org/stable/10.2307/26527663" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
-3. <span id="ref-3"></span> J.M. Gullick (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451948-part-1.md) *JMBRAS* 86(2): 59–76. <a href="https://www.jstor.org/stable/10.2307/26527647" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
+3. <span id="ref-3"></span> J.M. Gullick (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451956-part-1.md) *JMBRAS* 86(2): 59–76. <a href="https://www.jstor.org/stable/10.2307/26527647" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
 4. <span id="ref-4"></span> H.S. Barlow (1999). [Foreword (J.M. Gullick Festschrift)](./foreword-jm-gullick-festschrift.md) *JMBRAS* 72(2): 1.

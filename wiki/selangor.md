@@ -126,7 +126,7 @@ More recent scholarship has extended the narrative to the pre-colonial period an
 - [Khoo Kay Kim](./khoo-kay-kim.md) (1985). [Raja Lumu – Sultan Salehudin: the founding of the Selangor dynasty](./raja-lumu-sultan-salehudin-the-founding-of-the-selangor-dyna.md). *JMBRAS* 58(2): 1–24
 - [Kratoska, P.H.](./paul-h-kratoska.md) Selangor and Perak in 1942. MB 88(1)
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1890). [The ruling family of Selangor](./the-ruling-family-of-selangor.md). *JSBRAS* 22: 321–324
-- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md). *JMBRAS* 24(2): 1–127
+- [J.M. Gullick](./john-michael-gullick.md) and [S.M. Middlebrook](./sm-middlebrook.md) (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text). S.M. Middlebrook](./yap-ah-loy-1837-1885.md). *JMBRAS* 24(2): 1–127
 - [S.M. Middlebrook](./sm-middlebrook.md) and [J.M. Gullick](./john-michael-gullick.md) (1989). [Yap Ah Loy 1837 - 1885](./yap-ah-loy-1837-1885.md). ** : 127
 - [Mohamed Amin Hassan](./mohamed-amin-hassan.md) (1967). [Raja Bot bin Raja Jumaat](./raja-bot-bin-raja-jumaat.md). *JMBRAS* 40(2): 68–93
 - [George L. Peet](./george-l-peet.md) (2017). [A Journal in the Federal Capital](./a-journal-in-the-federal-capital.md). ** : 180
@@ -136,7 +136,7 @@ More recent scholarship has extended the narrative to the pre-colonial period an
 
 ## References
 
-1. <span id="ref-1"></span> S.M. Middlebrook (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text)](./yap-ah-loy-18371885-with-an-introduction-and-three-final-cha.md) *JMBRAS* 24(2): 1–127.
+1. <span id="ref-1"></span> S.M. Middlebrook (1951). [Yap Ah Loy, 1837–1885, with an introduction and three final chapters by J.M. Gullick (and notes on the text)](./yap-ah-loy-1837-1885.md) *JMBRAS* 24(2): 1–127.
 2. <span id="ref-2"></span> J.M. Gullick (2008). [Economic recovery in the Selangor River valley in the late nineteenth century](./economic-recovery-in-the-selangor-river-valley-in-the-late-n.md) *JMBRAS* 81(1): 83–98. <a href="https://www.jstor.org/stable/41493713" class="aggregator-link" target="_blank" rel="noopener noreferrer">Read on JSTOR</a>
 3. <span id="ref-3"></span> B.W. Andaya (1974). [The installation of the first Sultan of Selangor in 1766. ,](./the-installation-of-the-first-sultan-of-selangor-in-1766-.md) *JMBRAS* 47(1): 41–57.
 4. <span id="ref-4"></span> Khoo Kay Kim (1985). [Raja Lumu – Sultan Salehudin: the founding of the Selangor dynasty](./raja-lumu-sultan-salehudin-the-founding-of-the-selangor-dyna.md) *JMBRAS* 58(2): 1–24.

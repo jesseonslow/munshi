@@ -22,6 +22,15 @@ source_path: ../sources/jmbras-207-harrisson-recentarchaeologicaldiscoveries-196
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41491845
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1964 (Borneo)"
+  period_covered: '1964'
+  region: "Borneo"
+  previous: "recent-archaeological-discoveries-in-malaysia-19621963-malay"
+  next: "recent-archaeological-discoveries-in-malaysia-1964-malaya"
 ---
 
 # Recent archaeological discoveries in Malaysia, 1964: Borneo

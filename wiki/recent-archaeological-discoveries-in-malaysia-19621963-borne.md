@@ -1,8 +1,8 @@
 ---
 id: recent-archaeological-discoveries-in-malaysia-19621963-borne
 work_id: jmbras-37-2-p192
-title: 'Recent archaeological discoveries in Malaysia 1962–1963: Borneo,'
-canonical_name: 'Recent archaeological discoveries in Malaysia 1962–1963: Borneo,'
+title: 'Recent archaeological discoveries in Malaysia 1962–1963: Borneo'
+canonical_name: 'Recent archaeological discoveries in Malaysia 1962–1963: Borneo'
 type: publication
 authors:
 - Tom Harrisson
@@ -22,9 +22,18 @@ source_doc: jmbras-206-harrison-recentarchaeologicaldiscoveries-1964-133c44acc36
 source_path: ../sources/jmbras-206-harrison-recentarchaeologicaldiscoveries-1964-133c44acc366.md
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41492206
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1962-1963 (Borneo)"
+  period_covered: 1962-1963
+  region: "Borneo"
+  previous: "recent-archaeological-work-in-kedah-1958"
+  next: "recent-archaeological-discoveries-in-malaysia-19621963-malay"
 ---
 
-# Recent archaeological discoveries in Malaysia 1962–1963: Borneo,
+# Recent archaeological discoveries in Malaysia 1962–1963: Borneo
 
 Barbara Harrisson and B. A. V. Peacock published this annual report in 1964, summarising the principal archaeological work undertaken in Borneo and [Malaya](./malaya.md) during 1962–1963. The article's overarching thesis is that the accumulated evidence from Niah [Caves](./caves.md), the [Sarawak](./sarawak.md) River Delta, and newly investigated [Kelantan](./kelantan.md) rock shelters demonstrates that west [Borneo](./borneo.md) and the [Malay](./malay.md) Peninsula possessed a far deeper, more complex, and more economically significant [prehistory](./prehistory.md) than the scholarly consensus of the time had acknowledged.
 

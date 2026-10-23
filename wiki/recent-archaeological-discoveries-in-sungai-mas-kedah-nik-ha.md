@@ -1,10 +1,8 @@
 ---
 id: recent-archaeological-discoveries-in-sungai-mas-kedah-nik-ha
 work_id: jmbras-66-2-p73
-title: Recent archaeological discoveries in Sungai Mas, Kedah. Nik Hassan Suhaimi
-  bin Nik Abd. Rahman and Kamaruddin bin Zakaria
-canonical_name: Recent archaeological discoveries in Sungai Mas, Kedah. Nik Hassan
-  Suhaimi bin Nik Abd. Rahman and Kamaruddin bin Zakaria
+title: Recent archaeological discoveries in Sungai Mas, Kedah.
+canonical_name: Recent archaeological discoveries in Sungai Mas, Kedah.
 type: publication
 authors:
 - Hassan Shuhaimi Nik, bin Nik Abdul Rahman
@@ -24,9 +22,17 @@ source_doc: jmbras-265-rahman-recentarchaeologicaldiscoveries-1993-a287927c2f3d
 source_path: ../sources/jmbras-265-rahman-recentarchaeologicaldiscoveries-1993-a287927c2f3d.md
 summarized: true
 publication_type: journal_article
+series:
+  name: "Recent Archaeological Discoveries"
+  slug: "recent-archaeological-discoveries"
+  part: null
+  label: "1993 (Kedah)"
+  period_covered: '1993'
+  region: "Kedah"
+  previous: "recent-archaeological-discoveries-in-peninsular-malaysia-199"
 ---
 
-# Recent archaeological discoveries in Sungai Mas, Kedah. Nik Hassan Suhaimi bin Nik Abd. Rahman and Kamaruddin bin Zakaria
+# Recent archaeological discoveries in Sungai Mas, Kedah
 
 Nik Hassan Shuhaimi bin Nik Abd. Rahman and Kamaruddin bin Zakaria (1993) report on the archaeological discoveries at Kampung Sungai Mas, Kuala Muda, [Kedah](./kedah.md), which since 1980 have fundamentally challenged the prevailing view—established by Alastair Lamb in the 1960s—that the Muda River Valley only came to prominence after the 14th century A.D. The article documents a range of finds including a 5th/6th-century Sanskrit Buddhist inscription, a life-size Buddha head, and extensive ceramic and bead assemblages that push the site's antiquity back to the early first millennium.
 
