@@ -4,7 +4,8 @@ work_id: mbras-r11
 sku: R11
 title: Political and Commercial Considerations Relative to the Malayan Peninsula
 canonical_name: Political and Commercial Considerations Relative to the Malayan Peninsula
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - John Anderson
 editors: []

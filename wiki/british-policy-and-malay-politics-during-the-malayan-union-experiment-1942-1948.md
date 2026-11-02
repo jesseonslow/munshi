@@ -44,7 +44,7 @@ Professor Anthony John Stockwell is one of the leading historians specialising i
 - Glossary
 - Bibliography
 - Selected list of persons interviewed
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

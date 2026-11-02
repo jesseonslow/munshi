@@ -43,7 +43,7 @@ Human remains were found in eleven caves, always near entrances on steep cliff f
 - Last marine submergence of north-west Borneo estimated at a minimum of 500 feet, evidenced by marine denudation on inland hills and cinnabar pebbles on the Busan Hills' summit (pp. 278, 282).
 - Mean annual rainfall at [Kuching](./kuching.md) over three years: 165 inches; limestone hills in Sarawak typically 300–800 feet in height, maximum 1,800 feet (pp. 274–275).
 - Cape Sirik advancing seawards at approximately three fathoms per year, with one elder Paloh Malanau identifying nearly two miles of new land within his memory (p. 283).
-- Busk's cranial measurements: calvaria circumference 20 inches, longitudinal diameter 7 inches, width 5.25 inches, height 5.7 inches; orbital index 0.83; nasal [index](./index.md) 0.61 (pp. 285–286).
+- Busk's cranial measurements: calvaria circumference 20 inches, longitudinal diameter 7 inches, width 5.25 inches, height 5.7 inches; orbital index 0.83; nasal index 0.61 (pp. 285–286).
 - A single Neolithic-type stone celt, found in Siniawan river gravel and examined by Sir C. Lyell, constitutes the only known evidence of stone-tool manufacture in Borneo (p. 279).
 
 ### Conclusion

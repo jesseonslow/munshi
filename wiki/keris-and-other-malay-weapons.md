@@ -4,7 +4,8 @@ work_id: mbras-r16
 sku: R16
 title: Keris and other Malay Weapons
 canonical_name: Keris and other Malay Weapons
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - A.H. Hill
 - G.C. Woolley

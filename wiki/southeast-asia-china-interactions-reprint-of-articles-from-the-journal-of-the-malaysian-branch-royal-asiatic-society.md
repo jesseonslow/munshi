@@ -6,7 +6,8 @@ title: 'Southeast Asia - China Interactions: Reprint of articles from the Journa
   of the Malaysian Branch, Royal Asiatic Society'
 canonical_name: 'Southeast Asia - China Interactions: Reprint of articles from the
   Journal of the Malaysian Branch, Royal Asiatic Society'
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Paul Wheatley
 - Hsu Yun-ts'iao
@@ -64,7 +65,7 @@ Today, as we witness China's re-emergence as a global power, it is essential for
   1. **Chinese Settlement in Malacca** by Victor Purcell. JMBRAS Vol. XX Part 1 (1947), pp. 115-125</li>
   1. **Eighteenth and Nineteenth-century Chinese Accounts of the Malay Peninsula** by J.W. Cushman and A.C. Milner. JMBRAS Vol. LII Part 1 (1979), pp. 1-56</li>
   1. **Changes in the Trading Ties between China and Malaya, Prewar to Postwar** by Nie Dening. JMBRAS Vol. LXXII Part 1 (1999), pp. 95-112</li>
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

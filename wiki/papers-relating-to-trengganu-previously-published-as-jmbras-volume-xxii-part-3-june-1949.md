@@ -6,7 +6,8 @@ title: Papers Relating to Trengganu (Previously published as JMBRAS Volume XXII 
   3 June 1949)
 canonical_name: Papers Relating to Trengganu (Previously published as JMBRAS Volume
   XXII Part 3 June 1949)
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Mubin Sheppard
 - A.H. Hill

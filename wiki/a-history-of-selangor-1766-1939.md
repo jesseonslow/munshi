@@ -51,7 +51,7 @@ John Michael Gullick was born in February 1916 into an affluent Bristol [family]
   1. Malay vernacular and Islamic Education
 - Glossary
 - Sources and Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

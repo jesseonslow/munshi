@@ -4,7 +4,8 @@ work_id: mbras-r34
 sku: R34
 title: A Journal in the Federal Capital
 canonical_name: A Journal in the Federal Capital
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - George L. Peet
 editors: []
@@ -16,15 +17,13 @@ status: stub
 published: false
 ---
 
-# A Journal in the Federal Capital
 
-**SKU:** R34 | **Year:** 2017 | **Pages:** 180
 
 ## About
 
-When in 1930, [George L. Peet](./george-l-peet.md) arrived in [Kuala Lumpur](./kuala-lumpur.md) as the first correspondent for The Straits Times based in the city, the Federal capital was only a few decades old. Within living memory, it had been a [Chinese](./chinese.md) mining village, but grew prosperous on the back of trade in rubber and tin. [Kuala Lumpur](./kuala-lumpur.md)'s importance grew in stature as the administrative headquarters of the [Federated Malay States](./federated-malay-states.md), and by the first half of the 20th century, its pace had quickened to become the administrative and economic pulse of the entire peninsula.
+When in 1930, [George L. Peet](./george-l-peet.md) arrived in [Kuala Lumpur](./kuala-lumpur.md) as the first correspondent for *The Straits Times* based in the city, the Federal capital was only a few decades old. Within living memory, it had been a [Chinese](./chinese.md) mining village, but grew prosperous on the back of trade in rubber and tin. [Kuala Lumpur](./kuala-lumpur.md)'s importance grew in stature as the administrative headquarters of the [Federated Malay States](./federated-malay-states.md), and by the first half of the 20th century, its pace had quickened to become the administrative and economic pulse of the entire peninsula.
 
-It was in the buzzing, newly-emerging metropolis and against the subsequent gloom cast by the Great Depression that Peet worked tirelessly as the Straits Times' correspondent in Kuala Lumpur to secure for the newspaper a foothold in Malayan social and cultural life that would only slacken by the advent of the digital newsprint. Peet's charming kaleidoscopic accounts of Malayan life in Kuala Lumpur are some of the most authentic ever written and his observations curiously prophetic, as if Peet had the full measure of the country and its people despite having lived in [Malaya](./malaya.md) for less than ten years.
+It was in the buzzing, newly-emerging metropolis and against the subsequent gloom cast by the Great Depression that Peet worked tirelessly as *the Straits Times*' correspondent in Kuala Lumpur to secure for the newspaper a foothold in Malayan social and cultural life that would only slacken by the advent of the digital newsprint. Peet's charming kaleidoscopic accounts of Malayan life in Kuala Lumpur are some of the most authentic ever written and his observations curiously prophetic, as if Peet had the full measure of the country and its people despite having lived in [Malaya](./malaya.md) for less than ten years.
 
 Present-day readers will be thrilled by Peet's early description of Kampung Baru - or the [Malay](./malay.md) Agricultural Settlement (MAS), as it was known when it was first established in 1900 - along with a contemporary reference to its once-famous *Pekan Ahad* or *Pasar Minggu*(started just a fortnight before Peet wrote about it in 1932 and kept going for years afterwards), a Sunday market affair which remained a cultural institution for city Malays for many years though now, alas, largely forgotten. There are also numerous accounts of old Kuala Lumpur generously sprinkled with topographical details, among the most charming of which may be Peet's article describing the relatively isolated old [coffee](./coffee.md) estate on Weld Hill in what is now the prime commercial area around Jalan Raja Chulan and the Kuala Lumpur Tower. Exploring Kuala Lumpur's Chinatown on foot, Peet had captured not only quaint forgotten rites of the [Chinese](./chinese.md) community in the capital, but also the sights and sounds of this crowded section of the city.
 
@@ -50,39 +49,39 @@ George Lamb Peet was born in 1902 in Secunderabad, [India](./india.md), the son 
 
 - *Introduction*
 - Chapters
-  1. Echoes of Bukit Betong</li>
-  1. The Lights of Pudu Ulu</li>
-  1. Comparisons with Singapore</li>
-  1. Jungle on Jugra Hill</li>
-  1. A New Era on the East Coast</li>
-  1. A Midnight River Rite</li>
-  1. The Enchantment of Sri Menanti</li>
-  1. A Girls' Sports Meeting</li>
-  1. Old and New Chiefs of Selangor</li>
-  1. Morning on the Kelantan Plain</li>
-  1. Mud, Mangroves and Malaria</li>
-  1. The Multi-millionaire in a Rickshaw</li>
-  1. Kampong Life in the City</li>
-  1. The Kinta Valley in its Heyday</li>
-  1. A Festival at Bandar</li>
-  1. The Pawang</li>
-  1. Reflections on Bukit Kutu</li>
-  1. The Last Chinese Tin Smelter</li>
-  1. New Light on Yap Ah Loy</li>
-  1. A Red-Letter Day for Trengganu</li>
-  1. The Malays, the Only Happy People</li>
-  1. An Old Coffee Planter</li>
-  1. The Ghost of a Waterway</li>
-  1. Pigs in a Bungalow</li>
-  1. Lessons Learnt at Pekan</li>
-  1. Beyond the Main Range</li>
-  1. Lukut in History</li>
-  1. Selangor in the Melting Pot</li>
-  1. Two Chinese Generations</li>
-  1. The Oldest Town</li>
-  1. A Handbook of Early Perak</li>
-  1. The Eighth Moon in Petaling Street</li>
-  1. Half a Century at Rembau</li>
+  1. Echoes of Bukit Betong
+  1. The Lights of Pudu Ulu
+  1. Comparisons with Singapore
+  1. Jungle on Jugra Hill
+  1. A New Era on the East Coast
+  1. A Midnight River Rite
+  1. The Enchantment of Sri Menanti
+  1. A Girls' Sports Meeting
+  1. Old and New Chiefs of Selangor
+  1. Morning on the Kelantan Plain
+  1. Mud, Mangroves and Malaria
+  1. The Multi-millionaire in a Rickshaw
+  1. Kampong Life in the City
+  1. The Kinta Valley in its Heyday
+  1. A Festival at Bandar
+  1. The Pawang
+  1. Reflections on Bukit Kutu
+  1. The Last Chinese Tin Smelter
+  1. New Light on Yap Ah Loy
+  1. A Red-Letter Day for Trengganu
+  1. The Malays, the Only Happy People
+  1. An Old Coffee Planter
+  1. The Ghost of a Waterway
+  1. Pigs in a Bungalow
+  1. Lessons Learnt at Pekan
+  1. Beyond the Main Range
+  1. Lukut in History
+  1. Selangor in the Melting Pot
+  1. Two Chinese Generations
+  1. The Oldest Town
+  1. A Handbook of Early Perak
+  1. The Eighth Moon in Petaling Street
+  1. Half a Century at Rembau
 - *Notes*
 - *Index*
 

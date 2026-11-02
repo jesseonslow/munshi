@@ -4,7 +4,8 @@ work_id: mbras-r29
 sku: R29
 title: Hikayat Abdullah
 canonical_name: Hikayat Abdullah
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Munshi Abdullah
 editors: []
@@ -38,7 +39,7 @@ Employed as a <i>munshi</i> or language teacher for most of his life, Abdullah 
 - References
 - Work Consulted
 - Maps
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

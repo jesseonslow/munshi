@@ -20,7 +20,7 @@ published: false
 source_doc: jmalayanras-105-mee-incidenthistorymalacca-1928-22007a63d9a4
 source_path: ../sources/jmalayanras-105-mee-incidenthistorymalacca-1928-22007a63d9a4.md
 summarized: true
-publication_type: reprint
+publication_type: historical_document
 ---
 
 # An incident in the history of Malacca under Portuguese rule

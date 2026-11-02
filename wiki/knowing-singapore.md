@@ -44,7 +44,7 @@ What was Singapore before T. S. [Raffles](./stamford-raffles.md) set up an [East
 - Expansion and Fragmentation (1750–1819)
 - Some Conclusions
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

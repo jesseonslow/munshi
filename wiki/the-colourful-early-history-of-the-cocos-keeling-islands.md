@@ -4,7 +4,8 @@ work_id: mbras-r31
 sku: R31
 title: The Colourful Early History of the Cocos-Keeling Islands
 canonical_name: The Colourful Early History of the Cocos-Keeling Islands
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors: []
 year: 2011

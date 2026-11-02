@@ -56,7 +56,7 @@ published: false
 - Notes
 - List of Illustrations
 - Bibliographiy
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

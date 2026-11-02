@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41492213
 
 # Numbers of mammals on the Malaysian islands
 
-J.L. Harrison (1965) applies the logarithmic series model of Fisher, Corbet and Williams to mammal collections from the islands surrounding the [Malay](./malay.md) Peninsula, asking whether the number of species on an island can be predicted from its area alone. Working from [Gibson-Hill](./carl-alexander-gibson-hill.md)'s unfinished check-list and museum expedition records, [Harrison](./brian-harrison.md) demonstrates that while mainland forest samples conform to a consistent [index](./index.md) of diversity (α ≈ 12), the offshore [islands](./islands.md) outside the 10-fathom contour carry a fundamentally impoverished fauna (α ≈ 7) that cannot be explained by the standard Sunda Shelf submergence model.
+J.L. Harrison (1965) applies the logarithmic series model of Fisher, Corbet and Williams to mammal collections from the islands surrounding the [Malay](./malay.md) Peninsula, asking whether the number of species on an island can be predicted from its area alone. Working from [Gibson-Hill](./carl-alexander-gibson-hill.md)'s unfinished check-list and museum expedition records, [Harrison](./brian-harrison.md) demonstrates that while mainland forest samples conform to a consistent index of diversity (α ≈ 12), the offshore [islands](./islands.md) outside the 10-fathom contour carry a fundamentally impoverished fauna (α ≈ 7) that cannot be explained by the standard Sunda Shelf submergence model.
 
 ## Summary
 

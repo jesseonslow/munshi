@@ -4,7 +4,8 @@ work_id: mbras-r19
 sku: R19
 title: The Prevention of Malaria in the Federated Malay States
 canonical_name: The Prevention of Malaria in the Federated Malay States
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Malcolm Watson
 editors: []

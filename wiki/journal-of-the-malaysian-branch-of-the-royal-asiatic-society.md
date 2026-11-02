@@ -170,7 +170,7 @@ published: false
 | **143** | MB | 20 | 2 | December | 1947 | [MB 20(2)](./mbras-020-2.md) |
 | **144** | MB | 21 | 1 | April | 1948 | [MB 21(1)](./mbras-021-1.md) |
 | **145** | MB | 21 | 2 | September | 1948 | [MB 21(2)](./mbras-021-2.md) |
-| **146** | MB | 21 | 3 | October | 1948 | [MB 21(3)](./mbras-021-3.md) - [Gibson-Hill](./carl-alexander-gibson-hill.md) 25-yr [Index](./index.md) |
+| **146** | MB | 21 | 3 | October | 1948 | [MB 21(3)](./mbras-021-3.md) - [Gibson-Hill](./carl-alexander-gibson-hill.md) 25-yr Index |
 | **147** | MB | 22 | 1 | March | 1949 | [MB 22(1)](./mbras-022-1.md) |
 | **148** | MB | 22 | 2 | May | 1949 | [MB 22(2)](./mbras-022-2.md) |
 | **149** | MB | 22 | 3 | June | 1949 | [MB 22(3)](./mbras-022-3.md) |

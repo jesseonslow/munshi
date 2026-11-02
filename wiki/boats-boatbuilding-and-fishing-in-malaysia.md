@@ -4,7 +4,8 @@ work_id: mbras-r27
 sku: R27
 title: Boats, Boatbuilding and Fishing in Malaysia
 canonical_name: Boats, Boatbuilding and Fishing in Malaysia
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors:
 - Dato' H.S. Barlow
@@ -56,7 +57,7 @@ This unique volume comes with numerous photographs and diagrams showing the vari
 - Appendix I: Glossary of Malay, Kadazan &amp; Chinese Words
 - Appendix II: Malay Names of Salt-water Fish
 - References
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

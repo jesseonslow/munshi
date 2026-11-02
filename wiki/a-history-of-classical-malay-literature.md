@@ -1,62 +1,32 @@
 ---
 id: a-history-of-classical-malay-literature
-work_id: mbras-r12
-sku: R12
-title: A History of Classical Malay Literature
-canonical_name: A History of Classical Malay Literature
-type: reprint_volume
+work_id: jmbras-31-3-p1
+title: A history of classical Malay literature
+canonical_name: A history of classical Malay literature
+type: publication
 authors:
-- Sir Richard Winstedt
-editors: []
-year: 1996
-pages: 266
-price: 0
-out_of_print: true
+- R.O. Winstedt
+year: 1958
+journal_code: JMBRAS
+volume: 31
+issue: '3'
+pages: 1–259
+has_bibliography: true
+has_footnotes: false
+PublishedByMBRAS: true
+amendments: []
 status: stub
 published: false
+source_doc: jmalayanras-183-winstedt-historyclassicalmalay-1958-657c2e2b305c
+source_path: ../sources/jmalayanras-183-winstedt-historyclassicalmalay-1958-657c2e2b305c/frontmatter.md
+publication_type: monograph
+jstor: https://www.jstor.org/stable/41561673
+reprints:
+  - sku: R12
+    year: 1989
+    pages: 127
+    price: 0
+    out_of_print: true
+    isbn: null
+    cover_image: "R09.jpg"
 ---
-
-# A History of Classical Malay Literature
-
-**SKU:** R12 | **Year:** 1996 | **Pages:** 266
-
-## Contents
-
-- Author's Preface
-- Abbreviations
-- Introduction
-1. The Malay Language and Literature
-1. Malay Folk Liteature: - (a) Mythology, Riddles, Proverbs and Clock-Stories; (b) Beast Fables and the Hikayat Pelandok Jenaka (c) Farcical Tales and the Hikayat Mahashodhak (d) Folk Romances
-1. The Hindu Period: - (a) Indian eprics (b) Shadow-play plots founded on the Indian epics (c) Romances of the Hindu period
-1. A Javanese Element: - Tales from the Majapahit Shadow-plays, and the Hikayat Hang Tuah
-1. From Hinuism to Islam: - Malay romances of the transition
-1. The Coming of Islam and Islamic literature
-1. Muslim Legends: - (a) Pre-Islamic Heroes, Iskandar Dhu'l-Karnaian, Amir Hamza, Raja Jumjumah, Saif Dhu'l-Yazan, Ibrahim ibn Adham (b) Tales of the Prophet (c) Adventures of People about Prophet, Muhammad Hanafiah, Tamim ad-Dari, Sama'un, Abu-Samah (d) the Malayo-Muslim story of raja Handak
-1. Cycles of Tales from Muslim Sources: -Hikayat Bayan Budiman, Hikayat Kalila dan Damina, The Bakhtiar cycle (Hikayat Bakhtiar and Hikayat Golam)
-1. Muslim Theology, Jurisprudence and History
-1. Malay Histories
-1. Digests of Law
-1. Munshi 'Abdu'llah
-1. Malay Poetry-Rhythmical verse; the Sha'ir; the Pantun
-- Appendix – Outlines of the following Malay works
-	- Hikayat Pandawa Jaya
-	- Hikayat Sang Boma (or Sang Samba)
-	- Hikayat Chekel-Waneng-Pati
-	- Hikayat Ahmad Muhammad
-	- Hikayat Shah-i Mardan
-	- Hikayat Amir Hamza (part)
-	- Hikayat Muhammad Hanafiah
-	- Hikayat Saif Dhu'l Yazan
-	- Hikayat Sama'un
-	- Hikayat Raja Handak
-	- Hikayat Bakhtiar
-	- Hikayat Kalila dan Damina
-	- Taj a's-salatin
-- Bibliography
-- [Index](./index.md)
-
-## Summary
-<!-- Synthesis engine: Insert chapter summaries or overview here -->
-
-## References
-<!-- Grounded occurrences and citations -->

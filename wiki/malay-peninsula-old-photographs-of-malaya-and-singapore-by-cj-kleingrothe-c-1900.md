@@ -38,7 +38,7 @@ This lavish and handsomely-mounted production, yet another prestigious publicati
 - Introduction by John Falconer
 - Kleingrothe's Portfolio
 - Selected Bibliography
-- [Index](./index.md)
+- Index
 - About the Authors
 
 ## Summary

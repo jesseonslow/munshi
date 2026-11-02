@@ -5,7 +5,8 @@ sku: R04
 title: 'A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976'
 canonical_name: 'A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878
   - 1976'
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors:
 - Tan Sri Datuk Mubin Sheppard
@@ -17,16 +18,12 @@ status: stub
 published: false
 ---
 
-# A Centenary Volume: 30 Articles selected from JSBRAS and JMBRAS 1878 - 1976
-
-**SKU:** R04 | **Year:** 1977 | **Pages:** 358
-
 ## Contents
 
-- [The Founding of Singapore](./the-founding-of-singapore.md)
-- [A Malay Nautch](./a-malay-nautch.md)
-- [Latah](./latah.md)
-- [Shamanism in Perak](./shamanism-in-perak.md)
+- The Founding of Singapore
+- A Malay Nautch
+- Latah
+- Shamanism in Perak
 - The Antiquity of Malacca
 - Baba Malay
 - Karamat: Sacred Places &amp; Persons in Malaya
@@ -34,12 +31,12 @@ published: false
 - Court Language &amp; Etiquette of the Malays
 - Pulai: An Early Chinese Settlement
 - Malaya in the Wu-Pei-Chi Charts
-- [The Malay Coins of Malacca](./the-malay-coins-of-malacca.md)
-- [Recent Malay Literature](./recent-malay-literature.md)
-- [Chinese Settlement in Malacca](./chinese-settlement-in-malacca.md)
+- The Malay Coins of Malacca
+- Recent Malay Literature
+- Chinese Settlement in Malacca
 - Notes Ancient Times in Malaya Parts 4&amp;5
 - Malay Festivals &amp; Some Aspects of Malaya Religious Life
-- [Singing Pre-History](./singing-pre-history.md)
+- Singing Pre-History
 - Weaving Industry in Trengganu
 - The Nobat &amp; the Orang Kalau of Perak
 - The Elimination of Slavery in North Borneo
@@ -50,13 +47,7 @@ published: false
 - Historial Sketch of Penang in 1794
 - Kuala Lumpur in 1884
 - Expedition to Trengganu and Kelantan in 1895
-- [Traditional Malay House Forms in Trengganu and Kelantan](./traditional-malay-house-forms-in-trengganu-and-kelantan.md)
+- Traditional Malay House Forms in Trengganu and Kelantan
 - Batu Tarsilah: The Genealogical Tablet of the Sultans of Brunei
-- [The Trengganu Inscription in Malayan Legal History](./the-trengganu-inscription-in-malayan-legal-history.md)
+- The Trengganu Inscription in Malayan Legal History
 - Brief Biographical Notes
-
-## Summary
-<!-- Synthesis engine: Insert chapter summaries or overview here -->
-
-## References
-<!-- Grounded occurrences and citations -->

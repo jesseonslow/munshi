@@ -6,7 +6,8 @@ title: 'Malay Magic: Being an Introduction to the Folklore and Popular Religion 
   the Malay Peninsula'
 canonical_name: 'Malay Magic: Being an Introduction to the Folklore and Popular Religion
   of the Malay Peninsula'
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Walter William Skeat
 editors: []
@@ -42,7 +43,7 @@ Walter Skeat (1866 – 1953) wrote Malay Magic as a description of the [Malay](.
 - Appendix
 - Notes on the word Kramat
 - List of Chief Authorities Quoted
-- [Index](./index.md)
+- Index
 - Appendix with W.W. Skeat's Annotations
 - List of Illustrations
 - Plates

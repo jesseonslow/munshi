@@ -67,7 +67,7 @@ Ahmat Adam was born in [Melaka](./melaka.md) on 24 March 1941 and is one of Mala
 	- XVIII. The Bali Letters
 - Appendices
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

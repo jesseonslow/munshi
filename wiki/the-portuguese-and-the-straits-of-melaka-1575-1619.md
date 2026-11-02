@@ -50,7 +50,7 @@ Following the fall of the Melaka Sultanate to the Portuguese in 1511, the sultan
 - Document Appendix
 - Glossary
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

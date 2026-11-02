@@ -43,7 +43,7 @@ The historical problems Overbeck addresses are modest but significant for their 
 - Dr. C. Snouck-Hurgronje records an Acehnese version ("Hikayat Sulutan Boseutaman") in *The Acehnese*, vol. II, pp. 143–155, gathered mainly in 1892, predating the first printed Malay edition (p. 35).
 - The Malay text contains an Arabic genealogy of the kings of Sematrani, tracing Sultan Yahya al-Ansari back through Ishak ibn Ja'far Madani to the Ansari lineage, with a historical narrative explaining the dynasty's founding through the intervention of "Sultan Kebir Shah of our country" (p. 117).
 - The story's political framework draws on the *Nitisatra* tradition; the viziers operate with the pragmatic sagacity characteristic of the *Mudraraksha*, guiding kings toward dynastic interests without moral scruple about means (pp. 35–36).
-- Overbeck was unable to trace the names of persons or countries in the Malay text in the [Index](./index.md) to *The Arabic History of Gujerat* (ed. Sir E. Denison Ross, London 1910–1928), leaving the Indian original unidentified (p. 36).
+- Overbeck was unable to trace the names of persons or countries in the Malay text in the Index to *The Arabic History of Gujerat* (ed. Sir E. Denison Ross, London 1910–1928), leaving the Indian original unidentified (p. 36).
 
 ### Conclusion
 

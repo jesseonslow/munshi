@@ -51,7 +51,7 @@ articles:
 ## Table of Contents
 * [Barnacles from deep-sea cables in the Malay Archipelago](./barnacles-from-deep-sea-cables-in-the-malay-archipelago.md) — [N. Annandale](./n-annandale.md) (pp. 281–302)
 * [A Kelantan glossary](./a-kelantan-glossary.md) — [W.E. Pepys](./we-pepys.md) (pp. 303–321)
-* [Index](./index.md) — [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (pp. 322–327)
+* Index — [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md) (pp. 322–327)
 
 ## Contributors
 * [Malaysian Branch of the Royal Asiatic Society](./malaysian-branch-of-the-royal-asiatic-society.md)

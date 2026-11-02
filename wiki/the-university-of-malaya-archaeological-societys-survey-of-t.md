@@ -49,7 +49,7 @@ The report also notes the vulnerability of several sites to modern development. 
 
 ### Conclusion
 
-Foong See Tonn's report establishes that the Kuala Muda area possesses a dense and diverse archaeological heritage spanning prehistoric, Hindu-Buddhist, and Islamic periods, much of it preserved in local memory under the unifying but misleading label of Raja Bersiong. The survey's principal historical takeaway is that the region warrants urgent and systematic excavation before further development destroys the remaining evidence, and that the local [traditions](./traditions.md), while unreliable as chronology, serve as a useful [index](./index.md) to the distribution of material remains.
+Foong See Tonn's report establishes that the Kuala Muda area possesses a dense and diverse archaeological heritage spanning prehistoric, Hindu-Buddhist, and Islamic periods, much of it preserved in local memory under the unifying but misleading label of Raja Bersiong. The survey's principal historical takeaway is that the region warrants urgent and systematic excavation before further development destroys the remaining evidence, and that the local [traditions](./traditions.md), while unreliable as chronology, serve as a useful index to the distribution of material remains.
 
 ## Context
 

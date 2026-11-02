@@ -68,7 +68,7 @@ John Michael Gullick was born in February 1916 into an affluent Bristol [family]
 - Appendices
 - Glossary
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

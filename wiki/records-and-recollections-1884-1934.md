@@ -4,7 +4,8 @@ work_id: mbras-r21
 sku: R21
 title: Records and Recollections 1884 -1934
 canonical_name: Records and Recollections 1884 -1934
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - J.H.M Robson
 editors:
@@ -48,7 +49,7 @@ John Henry Matthews Robson was born on 8 May 1870, the eldest son of the Rev. Dr
 - Appendices
 - References
 - Glossary
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

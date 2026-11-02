@@ -63,7 +63,7 @@ J.E.M. Cave was born in July 1913. He studied Modern History at Brasenose Colleg
 - Appendices
 - References
 - Sources and Authorities
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

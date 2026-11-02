@@ -4,7 +4,8 @@ work_id: mbras-r17
 sku: R17
 title: Sejarah Melayu (MS Raffles No. 18)
 canonical_name: Sejarah Melayu (MS Raffles No. 18)
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors:
 - Cheah Boon Kheng

@@ -1,10 +1,8 @@
 ---
-id: an-introduction-to-the-study-of-ancient-times-in-the-malay-p
+id: an-introduction-to-the-study-of-ancient-times-5
 work_id: jmbras-19-1-p21
-title: An introduction to the study of ancient times in the Malay Peninsula and the
-  Straits of Malacca
-canonical_name: An introduction to the study of ancient times in the Malay Peninsula
-  and the Straits of Malacca
+title: 'An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca. Part 5'
+canonical_name: 'An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca. Part 5'
 type: publication
 authors:
 - R. Braddell
@@ -19,20 +17,16 @@ PublishedByMBRAS: true
 amendments: []
 status: stub
 published: false
-aliases:
-- The Study of Ancient Times in the Malay Peninsula and Straits of Malacca
-reprints:
-- series: null
-  volume: R07
-  year: 1989
-  absorbed_slug: the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca
 source_doc: jmalayanras-139-braddell-introductionstudyancient-1941-0c83e1e5d160
 source_path: ../sources/jmalayanras-139-braddell-introductionstudyancient-1941-0c83e1e5d160.md
 summarized: true
 publication_type: journal_article
+series:
+  name: "The Study of Ancient Times in the Malay Peninsula and Straits of Malacca"
+  slug: "the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca"
+  part: 5
+  previous: "an-introduction-to-the-study-of-ancient-times-4"
 ---
-
-# An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca
 
 [Roland Braddell](./dato-sir-roland-st-john-braddell.md), a British colonial administrator in the [Straits Settlements](./straits-settlements.md), published this continuation of his multi-volume essay in 1941, covering the political [history](./history.md) of Funan from the fourth to the sixth centuries A.D. and mounting a sustained argument that the ancient toponyms *Yava-dvipa*, *Iabadiou*, *Ye-po-ti*, and their [Chinese](./chinese.md) variants referred to [Borneo](./borneo.md) rather than [Java](./java.md) or [Sumatra](./sumatra.md). The piece represents the most ambitious attempt in the English-language [literature](./literature.md) of its day to reconstruct the ancient geography of the [Malay](./malay.md) Archipelago from [Chinese](./chinese.md), Greek, and Indian sources.
 

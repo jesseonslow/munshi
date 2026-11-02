@@ -4,7 +4,8 @@ work_id: mbras-r08
 sku: R08
 title: The Letters of Sir Stamford Raffles to Nathaniel Wallich 1819 - 1824
 canonical_name: The Letters of Sir Stamford Raffles to Nathaniel Wallich 1819 - 1824
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors:
 - John Bastin

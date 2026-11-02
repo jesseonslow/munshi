@@ -4,7 +4,8 @@ work_id: mbras-r30
 sku: R30
 title: Malay Arts and Crafts
 canonical_name: Malay Arts and Crafts
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Tan Sri Dato' Mubin Sheppard
 editors: []
@@ -62,7 +63,7 @@ Tan Sri Datuk Haji Abdul [Mubin Sheppard](./mubin-sheppard.md) (1905-1994) was o
   1. Decorative Art and the Spirit World
 - Epilogue
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

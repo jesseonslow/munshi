@@ -47,7 +47,7 @@ The text itself is a practical manual: it prescribes remedial actions for evil o
 
 ### Conclusion
 
-Overbeck's definitive takeaway is that the *Shaer Ta'bir Mimpi* is a derivative, composite text of uncertain provenance that cannot be used as a reliable [index](./index.md) of Malay popular psychology. Its value lies in documenting the transmission and adaptation of Islamic mantic literature into Malay versified form, and in providing a comparative basis for studying the relationship between prose and verse traditions of dream-interpretation in the Malay world.
+Overbeck's definitive takeaway is that the *Shaer Ta'bir Mimpi* is a derivative, composite text of uncertain provenance that cannot be used as a reliable index of Malay popular psychology. Its value lies in documenting the transmission and adaptation of Islamic mantic literature into Malay versified form, and in providing a comparative basis for studying the relationship between prose and verse traditions of dream-interpretation in the Malay world.
 
 ## Context
 

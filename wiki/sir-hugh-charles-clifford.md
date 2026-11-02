@@ -101,7 +101,7 @@ The historiographical significance of Clifford as a subject of study lies in his
 - (1891) [Some notes on the Sakai dialects of the Malay Peninsula](./some-notes-on-the-sakai-dialects-of-the-malay-peninsula.md). *JSBRAS* 24: 13–29
 - (1891) [A new collection of Malay proverbs](./a-new-collection-of-malay-proverbs.md). *JSBRAS* 24: 87–120
 - (1922) [Through an unknown corner of Pahang with H. Clifford in 1897. F.W. Douglas](./through-an-unknown-corner-of-pahang-with-h-clifford-in-1897-.md). *JSBRAS* 85: 135–139
-- (1992) [An Expedition to Trengganu and Kelantan (previously published in JMBRAS Volume XXXIV Part 1 1961](./an-expedition-to-trengganu-and-kelantan-previously-published-in-jmbras-volume-xxxiv-part-1-1961.md). *Reprint* 13: 180
+- (1992) [An Expedition to Trengganu and Kelantan (previously published in JMBRAS Volume XXXIV Part 1 1961](./an-expedition-to-trengganu-and-kelantan.md). *Reprint* 13: 180
 
 ## References
 

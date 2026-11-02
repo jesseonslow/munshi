@@ -4,7 +4,8 @@ work_id: mbras-r23
 sku: R23
 title: The Trade of Singapore 1819 -1869
 canonical_name: The Trade of Singapore 1819 -1869
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Wong Lin Ken
 editors: []

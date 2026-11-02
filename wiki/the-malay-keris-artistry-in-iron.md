@@ -4,7 +4,8 @@ work_id: mbras-r35
 sku: R35
 title: 'The Malay Keris: Artistry in Iron'
 canonical_name: 'The Malay Keris: Artistry in Iron'
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors:
 - Paul H. Kratoska

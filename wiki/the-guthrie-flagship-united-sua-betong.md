@@ -35,7 +35,7 @@ published: false
 - Appendix
 - Map
 - Retrospect by Sir Andrew McFadyean
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

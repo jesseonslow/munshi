@@ -4,7 +4,8 @@ work_id: mbras-r28
 sku: R28
 title: Malay Annals
 canonical_name: Malay Annals
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors: []
 year: 2009
@@ -33,7 +34,7 @@ The late [C.C. Brown](./cc-brown.md)'s translation of [Raffles](./stamford-raffl
 - Appendix A
 - Appendix B (not published, see footnote, p.263)
 - Maps
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

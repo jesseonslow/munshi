@@ -39,7 +39,7 @@ published: false
   10. From War to Independence (1939 – 1957)
 - Glossary
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

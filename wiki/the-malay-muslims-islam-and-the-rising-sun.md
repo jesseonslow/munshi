@@ -43,7 +43,7 @@ Datuk Professor Dr [Abu Talib Ahmad](./abu-talib-ahmad.md) is Dean of the School
   1. The Religious Bureaucracy and Japanese Propaganda, The Johore Religious Bureaucracy in Wartime, The Religious Elite and Japanese Propaganda, The April 1943 Islamic Conference, The December 1944 Islamic Conference, The December 1944 Islamic Conference, Mosques, Surau and Japanese Propaganda
 - Conclusion
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

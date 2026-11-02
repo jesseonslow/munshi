@@ -4,7 +4,8 @@ work_id: mbras-r20
 sku: R20
 title: John Leyden's Translation of the Malay Annals, 1821
 canonical_name: John Leyden's Translation of the Malay Annals, 1821
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - John Leyden
 editors: []

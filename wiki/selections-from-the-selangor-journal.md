@@ -4,7 +4,8 @@ work_id: mbras-r26
 sku: R26
 title: Selections from the Selangor Journal
 canonical_name: Selections from the Selangor Journal
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors:
 - J.M. Gullick
@@ -42,7 +43,7 @@ Particularly enchanting is the section on People, devoted to a series of delecta
   1. **Public Services - Administration** - Education -Electricity - Lands - Legal - Medical - Military - Museum - Newspapers and magazines - Posts and telegraphs - Police - Public works - Sanitary board - State finances - Welfare
   1. **People** - The Malay community - Malay personalities - The Chinese - Old hands - The Aborigines - Recreation Clubs and sport
   1. **Problems - Fires** - Wild animals (as predators) - Crime
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

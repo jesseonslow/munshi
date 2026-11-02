@@ -43,7 +43,7 @@ As a two-page contribution, the list is necessarily selective, covering the comm
 - The list covers salt-water fish species of the Singapore Strait and the Kelantan–Trengganu coast, the two regions treated in the monograph's main papers (pp. 14–67 and 77–144).
 - It complements the monograph's glossary of Malay and Chinese fishing terms (pp. 70–76), which is explicitly scoped to exclude "local nomenclature of fish" (p. 70).
 - The fish names referenced throughout the monograph include species such as *tenggiri* (Spanish mackerel), *bilis* (*Stolephorus* spp.), *kerapu* (groupers), *selar kuning* (yellow trevally), *gelama* (jewfish), *tamban* (sardine), *merah* (snappers, *Lutjanus* spp.), *delah* (*Caesio* spp.), and *parang* (*Chirocentrus dorab*) (pp. 14–67, 77–144).
-- The contribution supports the monograph's broader aim of documenting Malayan fishing methods in a form accessible to both scientific and practical audiences, as stated in the classified [index](./index.md) (p. 179).
+- The contribution supports the monograph's broader aim of documenting Malayan fishing methods in a form accessible to both scientific and practical audiences, as stated in the classified index (p. 179).
 - Gibson-Hill's earlier work on Singapore fishing boats (JMBRAS, 23(3), 1950) and Burdon's annual Fisheries Department reports (1950–53) provided the empirical foundation for the species list (p. 164).
 
 ### Conclusion

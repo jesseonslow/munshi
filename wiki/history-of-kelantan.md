@@ -44,7 +44,7 @@ Dato' Dr [Shaharil Talib](./shaharil-talib.md) is one of [Malaysia](./malaysia.m
 - Appendices A-L
 - Tables
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

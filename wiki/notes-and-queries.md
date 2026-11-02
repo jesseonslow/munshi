@@ -4,7 +4,8 @@ work_id: mbras-r15
 sku: R15
 title: Notes and Queries
 canonical_name: Notes and Queries
-type: reprint_volume
+type: publication
+publication_type: reprint
 editors:
 - W.E. Maxwell
 editors: []

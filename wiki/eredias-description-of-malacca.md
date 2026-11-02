@@ -4,7 +4,8 @@ work_id: mbras-r14
 sku: R14
 title: Eredia’s Description of Malacca
 canonical_name: Eredia’s Description of Malacca
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - J.V. Mills
 - Godinho de Eredia

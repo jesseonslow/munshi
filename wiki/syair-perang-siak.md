@@ -38,7 +38,7 @@ Donald Goudie was born in Queensland, Australia in 1935. He trained as a teacher
 - Postscript
 - Appendices
 - References
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

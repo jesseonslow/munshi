@@ -73,7 +73,7 @@ published: false
     3. Cervidae
     4. Bovidae
 - References and Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

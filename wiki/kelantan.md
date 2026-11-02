@@ -145,7 +145,7 @@ The post-war period brought administrative
 - [W. Cheah](./w-cheah.md) (1995). [Hunting down the rebels in Kelantan, 1915: the Sultan’s ‘double game’](./hunting-down-the-rebels-in-kelantan-1915-the-sultans-double-.md). *JMBRAS* 68(2): 9–32
 - [W. Cheah](./w-cheah.md) and [Cheu Hock Tong](./cheu-hock-tong.md) (1999). [The romance of Tok Janggut: a Kelantan folk hero](./the-romance-of-tok-janggut-a-kelantan-folk-hero.md). *JMBRAS* 72(2): 49–64
 - Clifford, H.C. 1895 expedition to Kelantan and Trengganu. MB 34(1)
-- [Hugh Clifford](./sir-hugh-charles-clifford.md) (1992). [An Expedition to Trengganu and Kelantan (previously published in JMBRAS Volume XXXIV Part 1 1961)](./an-expedition-to-trengganu-and-kelantan-previously-published-in-jmbras-volume-xxxiv-part-1-1961.md). ** : 180
+- [Hugh Clifford](./sir-hugh-charles-clifford.md) (1992). [An Expedition to Trengganu and Kelantan](./an-expedition-to-trengganu-and-kelantan.md). ** : 180
 - [E. Levos](./e-levos.md) (1997). [Robert W. Duff: a British seigneur in Kelantan, 1892–1932](./robert-w-duff-a-british-seigneur-in-kelantan-18921932.md). *JMBRAS* 70: 1–19
 - [Marriott, H](./h-marriott.md). History of Trengganu and Kelantan: fragment. SB 72
 - [A. Rentse](./a-rentse.md) (1934). [History of Kelantan, Part I](./history-of-kelantan-part-i.md). *JMBRAS* 12(2): 44–62

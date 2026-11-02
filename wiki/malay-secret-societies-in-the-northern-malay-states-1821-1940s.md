@@ -34,7 +34,7 @@ Malay [secret societies](./secret-societies.md) operated in the northern Malay s
 6. Secret Societies in Perak, Kedah and Perlis
 7. Conclusion
 - Glossary
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

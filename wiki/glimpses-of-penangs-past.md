@@ -4,7 +4,8 @@ work_id: mbras-r33
 sku: R33
 title: Glimpses of Penang's Past
 canonical_name: Glimpses of Penang's Past
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors: []
 editors:
 - Loh Wei Leng

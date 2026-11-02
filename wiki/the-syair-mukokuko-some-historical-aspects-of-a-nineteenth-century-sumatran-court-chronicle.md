@@ -49,7 +49,7 @@ published: false
 -  map of west Sumatra
 - iew of Benkulen during the early nineteenth century
 - Bibliography
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

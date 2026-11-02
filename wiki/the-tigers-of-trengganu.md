@@ -40,7 +40,7 @@ Arthur Locke was born in 1910. At the outbreak of war in 1939, Locke enlisted in
   1. Man-Eating Tigers
   1. The Jerangau Man-Eater
   1. Superstitions and Legends
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

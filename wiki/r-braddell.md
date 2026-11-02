@@ -39,7 +39,7 @@ published: false
 - (1951) [Two notes: red gold and chiamassie](./two-notes-red-gold-and-chiamassie.md). *JMBRAS* 24(3): 157
 - (1959) [An Essex sailor](./an-essex-sailor.md). *JMBRAS* 32(1): 33–66
 - (1969) [Lung-yaumen and Tan-Mah-hsi](./lung-yaumen-and-tan-mah-hsi.md). *JMBRAS* 42(1): 10–24
-- (1980) [(‘Ancient times’ material in](./ancient-times-material-in.md). *MBRAS Reprint* 7
+- (1980) [(‘Ancient times’ material in](./an-introduction-to-the-study-of-ancient-times-in-the-malay-p.md). *MBRAS Reprint* 7
 - (1989) [The Study of Ancient Times in the Malay Peninsula and Straits of Malacca](./an-introduction-to-the-study-of-ancient-times-in-the-malay-p.md). *Reprint* 7: 522
 
 ### Reviews

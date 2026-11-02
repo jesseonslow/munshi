@@ -52,7 +52,7 @@ Gibson-Hill was a man out of sync with his times. His professional life took pla
 7. The Boats of Malaya
 8. Conclusion
 - Appendix
-- [Index](./index.md)
+- Index
 
 ## Summary
 <!-- Synthesis engine: Insert chapter summaries or overview here -->

@@ -50,7 +50,7 @@ Dr Peter Carey MBE, MA, PhD, FRHistS was born in Rangoon in 1948. Despite a chil
 - English Glossary of Javanese Words
 - Indonesian Malay Glossary
 - Bibliography
-- [Index](./index.md)
+- Index
 - Maps
 
 ## Summary

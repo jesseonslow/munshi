@@ -1,9 +1,8 @@
 ---
 id: an-account-of-affairs-in-larut-leading-to-british-interventi
 work_id: jmbras-94-1-p197
-title: An Account of Affairs in Larut Leading to British Intervention. Facsimile reprint
-canonical_name: An Account of Affairs in Larut Leading to British Intervention. Facsimile
-  reprint. f
+title: An Account of Affairs in Larut Leading to British Intervention
+canonical_name: An Account of Affairs in Larut Leading to British Intervention
 type: publication
 authors:
 - L. Wray
@@ -13,7 +12,7 @@ volume: 94
 issue: '1'
 pages: 197–202
 has_bibliography: false
-has_footnotes: false
+has_footnotes: true
 PublishedByMBRAS: true
 amendments: []
 status: stub
@@ -21,10 +20,10 @@ published: false
 source_doc: wray-an-account-of-affairs-in-larut-leading-to-british-intervention-449a4a05c6c0
 source_path: ../sources/wray-an-account-of-affairs-in-larut-leading-to-british-intervention-449a4a05c6c0.md
 summarized: true
-publication_type: reprint
+publication_type: historical_document
 ---
 
-# An Account of Affairs in Larut Leading to British Intervention. Facsimile reprint
+# An Account of Affairs in Larut Leading to British Intervention
 
 Leonard Wray, Jun. (1852–1942), a [Perak](./perak.md) civil servant and later Curator of the Perak Museum, compiled this account in 1894 from first-hand reports and official documents covering the period immediately preceding British intervention in [Larut](./larut.md) in 1874. The text, originally published in *The Tin Mines and the Mining Industries of [Perak](./perak.md) and Other Papers*, presents [Captain Speedy](./tristram-charles-sawyer-speedy.md)'s narrative of the [Larut](./larut.md) mining district's development from its 1848 discovery through the devastating faction wars of 1872–1873, supplemented by a full [Chinese](./chinese.md) miners' petition of May 1873 that provides a ground-level account of the violence.
 

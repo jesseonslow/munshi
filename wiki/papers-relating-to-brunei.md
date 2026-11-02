@@ -4,7 +4,8 @@ work_id: mbras-r18
 sku: R18
 title: Papers Relating to Brunei
 canonical_name: Papers Relating to Brunei
-type: reprint_volume
+type: publication
+publication_type: reprint
 authors:
 - Hugh Low
 - W.H. Treacher

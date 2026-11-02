@@ -48,7 +48,7 @@ The cumulative effect, the author contends, has been a narrowing of Malayness fr
 - The 1988 amendment to Article 121(1A) of the Federal Constitution barred federal courts from exercising jurisdiction over matters within sharia courts' purview, effectively placing sharia judges on par with civil judges and enabling civil courts to abdicate responsibility in conversion and custody disputes (p. 54).
 - Pew Research Center data (2008–2012) showed Malaysians significantly outnumbered Indonesian and Thai Muslims in favouring sharia as the law of the land and corporal punishments including stoning for adultery and death for apostasy (p. 63).
 - The CIMB Foundation survey (2016, n=1,504) confirmed that while all religious groups showed in-group favourability, Muslims displayed the most acute tendency toward exclusive religious worldviews and growing social distance from non-Muslims, with Malays and non-Malays failing to share a common conception of what it means to be Malaysian (p. 64).
-- The 2015 sharia [index](./index.md), developed by JAKIM, IIUM, and YADIM, purported to measure Malaysia's compliance with maqasid sharia across [education](./education.md), economy, politics, health, law, infrastructure, [environment](./environment.md), and culture — a metric with no constitutional basis (p. 59).
+- The 2015 sharia index, developed by JAKIM, IIUM, and YADIM, purported to measure Malaysia's compliance with maqasid sharia across [education](./education.md), economy, politics, health, law, infrastructure, [environment](./environment.md), and culture — a metric with no constitutional basis (p. 59).
 
 ### Conclusion
 

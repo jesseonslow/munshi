@@ -45,7 +45,7 @@ The Selinsing collection, comprising cranial fragments from fifteen individuals 
 - The Gunong Pondok No. 4 Box femora, with an oblique length of 467.5 mm, indicate a stature of nearly 5 ft. 7 in., placing this individual well above the Lenggong example and within the range of Australian aborigines (p. 157).
 - The Bukit Chuping No. 1 skull measures 175 mm in glabello-occipital length and 128 mm in biparietal width (cephalic index 73.1), yet is associated with femoral shafts estimating a maximum femoral length of 470 mm and a stature of approximately 1700 mm (pp. 158, 162–165).
 - Dental attrition in the Gunong Pondok specimens is so extreme in the anterior teeth that Duckworth attributes it to artificial filing, a practice known in south-east Asia, citing Koganei's 1922 study of artificial dental deformation among Jōmon peoples (p. 160).
-- Of the eight measurable Selinsing crania, only one has a cephalic [index](./index.md) over 80 (brachycephalic); one registers exactly 80, and the remainder fall below that figure, contradicting Evans's earlier characterization of the collection as brachycephalic (p. 167).
+- Of the eight measurable Selinsing crania, only one has a cephalic index over 80 (brachycephalic); one registers exactly 80, and the remainder fall below that figure, contradicting Evans's earlier characterization of the collection as brachycephalic (p. 167).
 
 ### Conclusion
 
