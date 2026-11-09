@@ -1,32 +1,41 @@
 ---
-id: eredias-description-of-malacca
-work_id: mbras-r14
-sku: R14
-title: Eredia’s Description of Malacca
-canonical_name: Eredia’s Description of Malacca
+id: eredias-description-of-malaca-meridional-india-and-cathay
+work_id: jmbras-8-1-p1
+title: Eredia’s description of Malaca, Meridional India, and Cathay
+canonical_name: Eredia’s description of Malaca, Meridional India, and Cathay
 type: publication
-publication_type: reprint
 authors:
+- E.G. de Eredia
 - J.V. Mills
-- Godinho de Eredia
-editors: []
-year: 1997
-pages: 347
-price: 0
-out_of_print: true
+year: 1930
+journal_code: JMBRAS
+volume: 8
+issue: '1'
+pages: 1–288
+has_bibliography: false
+has_footnotes: true
+PublishedByMBRAS: true
+amendments: []
 status: stub
 published: false
+source_doc: jmalayanras-109-mills-erediasdescriptionmalaca-1930-b23ee4519784
+source_path: ../sources/jmalayanras-109-mills-erediasdescriptionmalaca-1930-b23ee4519784/introduction.md
+publication_type: translation
+reprints:
+  - sku: R14
+    year: 1997
+    pages: 347
+    price: 0
+    out_of_print: true
+    isbn: null
+    cover_image: "https://cdn.mbras.org.my/REPRINTS/Reprint14.jpg"
 ---
-
-# Eredia’s Description of Malacca
-
-**SKU:** R14 | **Year:** 1997 | **Pages:** 347
 
 ## About
 
-This work by [Manuel Godinho de Eredia](./manuel-godinho-de-erédia.md), a cartographer of mixed [Bugis](./bugis.md) and Portuguese descent, retains its importance as one of the best early accounts of the Malay Peninsula as well as its significance in the proto-history of Australian discovery. Eredia wrote his <i>Description of Malaca</i> in 1613, about a century after the great Malay kingdom had been taken by the Portuguese. Besides maps depicting Melaka and the surrounding region "controlled" and "claimed" by the Portuguese around the city, Eredia's book contains fascinating information on the genealogy of the kings of [Melaka](./melaka.md) up to 1511, the burial place of its founder Parameswara, and on the traditional overland trails, namely the <i>penarican </i>(Malay <i>penarikan</i>) - a short route that separates the [Muar](./muar.md) River and the nearest navigable tributary of the [Pahang](./pahang.md) River that was once used by the local [Malay](./malay.md) [population](./population.md) in traversing parts of the Peninsula.
+This work by [Manuel Godinho de Eredia](./manuel-godinho-de-erédia.md), a cartographer of mixed [Bugis](./bugis.md) and Portuguese descent, retains its importance as one of the best early accounts of the Malay Peninsula as well as its significance in the proto-history of Australian discovery. Eredia wrote his *Description of Malaca* in 1613, about a century after the great Malay kingdom had been taken by the Portuguese. Besides maps depicting Melaka and the surrounding region "controlled" and "claimed" by the Portuguese around the city, Eredia's book contains fascinating information on the genealogy of the kings of [Melaka](./melaka.md) up to 1511, the burial place of its founder Parameswara, and on the traditional overland trails, namely the *penarican* (Malay *penarikan*) - a short route that separates the [Muar](./muar.md) River and the nearest navigable tributary of the [Pahang](./pahang.md) River that was once used by the local [Malay](./malay.md) [population](./population.md) in traversing parts of the Peninsula.
 
-> "...it is definitely useful to have the <i>Description of Malaca</i> available again, 68 years after it originally appeared. The core of the book's usefulness lies in its accounts of those areas which Eredia knew at first hand. Each new generation of students and scholars in the history and archaelogy of the southern Malay Peninsula will need to return to and familiarise themselves with it. This book could be mined for many details which could be integrated into future development and re-creation of Melakan history, and research into that history by archaelogical means, exploiting the maps and verbal descriptions contained herein. For example, the fortress which Eredia had built in 1604 at the mouth of the Muar River is described in sufficient detail that a major reconstruction could be undertaken. Eredia's map of Muar denotes the locations of the Harbour Master's Office, houses, fortress, and church."
+> "...it is definitely useful to have the *Description of Malaca* available again, 68 years after it originally appeared. The core of the book's usefulness lies in its accounts of those areas which Eredia knew at first hand. Each new generation of students and scholars in the history and archaelogy of the southern Malay Peninsula will need to return to and familiarise themselves with it. This book could be mined for many details which could be integrated into future development and re-creation of Melakan history, and research into that history by archaelogical means, exploiting the maps and verbal descriptions contained herein. For example, the fortress which Eredia had built in 1604 at the mouth of the Muar River is described in sufficient detail that a major reconstruction could be undertaken. Eredia's map of Muar denotes the locations of the Harbour Master's Office, houses, fortress, and church."
 
 - John N. [Miksic](./jn-miksic.md)
 
@@ -73,9 +82,3 @@ John Vivian Gottlieb Mills (1887-1987) began his career in [Malaya](./malaya.md)
 - May of Indostan
 - Map of India
 - Plates
-
-## Summary
-<!-- Synthesis engine: Insert chapter summaries or overview here -->
-
-## References
-<!-- Grounded occurrences and citations -->

@@ -26,7 +26,7 @@ published: false
 - (1956) [Crawfurd and Baud on free and forced labour in Java](./crawfurd-and-baud-on-free-and-forced-labour-in-java.md). *JMBRAS* 29(1): 195–199
 - (1958) [Five early watercolour sketches of Penang & Malacca. J. Bastin and C.A. Gibson-Hill](./five-early-watercolour-sketches-of-penang-malacca-j-bastin-a.md). *JMBRAS* 31(1): 163–171
 - (1959) [Historical sketch of Penang in 1794. With an appendix on the failure of Penang as a naval base and shipbuilding centre, M. Stubbs Brown. .S. Bastin](./historical-sketch-of-penang-in-1794-with-an-appendix-on-the-.md). *JMBRAS* 32(1): 1–32
-- (1961) [The Moluccan spice monopoly, 1770–1824. H.R.C. Wright. Passages concerning Bencoolen written in collaboration with J. Bastin](./the-moluccan-spice-monopoly-17701824-hrc-wright-passages-con.md). *JMBRAS* 34(4): 1–127
+- (1961) [The Moluccan spice monopoly, 1770–1824. H.R.C. Wright. Passages concerning Bencoolen written in collaboration with J. Bastin](./the-moluccan-spice-monopoly-17701824-passages-concerning-ben.md). *JMBRAS* 34(4): 1–127
 - (1964) [Some old Penang tombstones. C. Bastin and J. Bastin](./some-old-penang-tombstones-c-bastin-and-j-bastin.md). *JMBRAS* 37(1): 126–165
 - (1969) [The voyages and adventures of Fernand Mendez Pinto. . Cogan. {Book announcement J. Bastin](./the-voyages-and-adventures-of-fernand-mendez-pinto-cogan-boo.md). *JMBRAS* 42(2): 234
 - (1973) [The Java journal of Dr Joseph Arnold. .S. Bastin](./the-java-journal-of-dr-joseph-arnold-s-bastin.md). *JMBRAS* 46(1): 1–92

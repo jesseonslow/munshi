@@ -20,7 +20,7 @@ contributors:
   name: J.A. Baker
 - id: mr-henderson
   name: M.R. Henderson
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: rj-wilkinson
   name: R.J. Wilkinson
@@ -97,7 +97,7 @@ articles:
   pages: 144–145
   is_review: false
 - id: jmbras-17-1-p146
-  slug: an-introduction-to-the-study-of-ancient-times-in-the-malay-p
+  slug: an-introduction-to-the-study-of-ancient-times-4
   title: An introduction to the study of ancient times in the Malay Peninsula and
     the Straits of Malacca
   authors:
@@ -121,7 +121,7 @@ articles:
 * [Some “Sakai” problems](./some-sakai-problems.md) — [R.J. Wilkinson](./richard-james-wilkinson.md) (pp. 131–133)
 * [The Bernam slab-graves](./the-bernam-slab-graves.md) — [R.J. Wilkinson](./richard-james-wilkinson.md) (pp. 134–143)
 * [The Penarikan and Bernam land-routes](./the-penarikan-and-bernam-land-routes.md) — [H.D. Noone](./hd-noone.md) (pp. 144–145)
-* [An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca](./an-introduction-to-the-study-of-ancient-times-in-the-malay-p.md) — [R. Braddell](./r-braddell.md) (pp. 146–212)
+* [An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca](./an-introduction-to-the-study-of-ancient-times-4.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 146–212)
 
 ## Contributors
 * [A. Rentse](./a-rentse.md)
@@ -129,7 +129,7 @@ articles:
 * [H.D. Noone](./hd-noone.md)
 * [J.A. Baker](./ja-baker.md)
 * [M.R. Henderson](./mr-henderson.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.J. Wilkinson](./richard-james-wilkinson.md)
 * [S.G. Willimott](./sg-willimott.md)
 * [S.M. Middlebrook](./sm-middlebrook.md)

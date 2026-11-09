@@ -139,7 +139,7 @@ The most recent contributions have been methodological in character. Borschberg 
 - [P. Sodhy](./p-sodhy.md) (1983). [United States consuls in Singapore, 1859–1880](./united-states-consuls-in-singapore-18591880.md). *JMBRAS* 56: 12–32
 - [K.G. Tregonning](./kennedy-gordon-tregonning.md) (1965). [The origin of the Straits Steamship Company in 1890](./the-origin-of-the-straits-steamship-company-in-1890.md). *JMBRAS* 38(2): 274–289
 - [Wong Lin Ken](./wong-lin-ken.md) (1960). [The trade of Singapore, 1819–69](./the-trade-of-singapore-181969.md). *JMBRAS* 33(4): 1–315
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 
 ### History
 
@@ -207,7 +207,7 @@ The most recent contributions have been methodological in character. Borschberg 
 ### Temasek and Early History
 
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
-- [R. Braddell](./r-braddell.md) and [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (1951). [Two notes: red gold and chiamassie](./two-notes-red-gold-and-chiamassie.md). *JMBRAS* 24(3): 157
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) and [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (1951). [Two notes: red gold and chiamassie](./two-notes-red-gold-and-chiamassie.md). *JMBRAS* 24(3): 157
 - [Hsu Yun-ts'iao](./hsu-yun-tsiao.md) (1972). [Singapore in the remote past. Il](./singapore-in-the-remote-past-il.md). *JMBRAS* 45: 1–9
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
 - [H.N. Ridley](./henry-nicholas-ridley.md) (1891). [Discovery of a stone implement in Singapore](./discovery-of-a-stone-implement-in-singapore.md). *JSBRAS* 23: 141–142
@@ -216,7 +216,7 @@ The most recent contributions have been methodological in character. Borschberg 
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
 - [D. Heng Thiam Soon](./derek-heng-thiam-soon.md) (1999). [Temasik as an international and regional trading post in the thirteenth and fourteenth centuries: a reconstruction based on recent archaeological data](./temasik-as-an-international-and-regional-trading-post-in-the.md). *JMBRAS* 72: 113–124
 - [D. Heng Thiam Soon](./derek-heng-thiam-soon.md) (2002). [Reconstructing Banzu, a fourteenth century port settlement](./reconstructing-banzu-a-fourteenth-century-port-settlement.md). *JMBRAS* 75: 69–90
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - Anon (1973). [150th Anniversary of the Founding of Singapore Commemorative Reprint](./150th-anniversary-of-the-founding-of-singapore-commemorative-reprint.md). ** : 317
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1935). [Old Singapore](./old-singapore.md). *JMBRAS* 13(2): 17–21
 - Winstedt, R.O. The founder of old Singapore. SB 82

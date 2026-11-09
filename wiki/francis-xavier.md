@@ -18,7 +18,7 @@ published: false
 
 ## MBRAS Sources
 
-- [J.V. Mills](./jv-mills.md) (1932). [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md). *JMBRAS* 10: 14–15
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1932). [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md). *JMBRAS* 10: 14–15
 
 ## References
 <!-- Grounded occurrences and citations -->

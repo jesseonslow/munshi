@@ -34,7 +34,7 @@ contributors:
   name: M.S. Brown
 - id: nw-simmonds
   name: N.W. Simmonds
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
@@ -136,7 +136,7 @@ articles:
 
 ## Table of Contents
 * [Historical sketch of Penang in 1794. With an appendix on the failure of Penang as a naval base and shipbuilding centre, M. Stubbs Brown. .S. Bastin](./historical-sketch-of-penang-in-1794-with-an-appendix-on-the-.md) — [J.S. Bastin](./john-bastin.md), [M.S. Brown](./ms-brown.md) (pp. 1–32)
-* [An Essex sailor](./an-essex-sailor.md) — [R. Braddell](./r-braddell.md) (pp. 33–66)
+* [An Essex sailor](./an-essex-sailor.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 33–66)
 * [Archery in South-east Asia and the Pacific](./archery-in-south-east-asia-and-the-pacific.md) — [N.W. Simmonds](./nw-simmonds.md) (pp. 67–104)
 * [George Samuel Windsor Earl](./george-samuel-windsor-earl.md) — [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (pp. 105–153)
 * [Port Weld](./port-weld.md) — [M.E. Wayte](./me-wayte.md) (pp. 154–167)
@@ -161,7 +161,7 @@ articles:
 * [M.E. Wayte](./me-wayte.md)
 * [M.S. Brown](./ms-brown.md)
 * [N.W. Simmonds](./nw-simmonds.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 
 ## References
 <!-- Grounded occurrences and citations -->

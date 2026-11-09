@@ -22,7 +22,7 @@ contributors:
   name: I.H. Burkill
 - id: jc-moulton
   name: J.C. Moulton
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: rj-wilkinson
   name: R.J. Wilkinson
@@ -119,7 +119,7 @@ articles:
 * [Occurrence of the Malayan badger or teledu in Borneo](./occurrence-of-the-malayan-badger-or-teledu-in-borneo.md) — [J.C. Moulton](./john-coney-moulton.md) (pp. 142–146)
 * [Malaysian bearded pigs](./malaysian-bearded-pigs.md) — [C.B. Kloss](./cb-kloss.md) (pp. 147–150)
 * [A new squirrel from North Sarawak](./a-new-squirrel-from-north-sarawak.md) — [C.B. Kloss](./cb-kloss.md) (pp. 151–152)
-* [Chinese marriages, as regarded by the Supreme Court of the Straits Settlements](./chinese-marriages-as-regarded-by-the-supreme-court-of-the-st.md) — [R. Braddell](./r-braddell.md) (pp. 153–165)
+* [Chinese marriages, as regarded by the Supreme Court of the Straits Settlements](./chinese-marriages-as-regarded-by-the-supreme-court-of-the-st.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 153–165)
 * [Odoardo Beccari](./odoardo-beccari.md) — [I.H. Burkill](./ih-burkill.md), [J.C. Moulton](./john-coney-moulton.md) (pp. 166–173)
 
 ## Contributors
@@ -129,7 +129,7 @@ articles:
 * [H.B. Marshall](./hb-marshall.md)
 * [I.H. Burkill](./ih-burkill.md)
 * [J.C. Moulton](./john-coney-moulton.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.J. Wilkinson](./richard-james-wilkinson.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 

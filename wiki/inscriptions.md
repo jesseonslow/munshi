@@ -96,7 +96,7 @@ The Bugis inscription in Brunei, published by Noorduyn in 1993, represents the m
 - [C.O. Blagden](./co-blagden.md) (1913). [The Kota Kapur (Western Bangka) inscription](./the-kota-kapur-western-bangka-inscription.md). *JSBRAS* 64: 69–71
 - [C.O. Blagden](./co-blagden.md) (1924). [A note on the Trengganu inscription](./a-note-on-the-trengganu-inscription.md). *JMBRAS* 2(3): 258–263
 - [C.O. Blagden](./co-blagden.md) (1941). [A XVIIth century Malay cannon in London](./a-xviith-century-malay-cannon-in-london.md). *JMBRAS* 19: 122–124
-- [R. Braddell](./r-braddell.md) (1935). [The Perak “Pallava seal”](./the-perak-pallava-seal.md). *JMBRAS* 13(2): 110
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) (1935). [The Perak “Pallava seal”](./the-perak-pallava-seal.md). *JMBRAS* 13(2): 110
 - [J. Brandes](./j-brandes.md) (1932). [A letter from Dr. J. Brandes on the Kerimun inscription](./a-letter-from-dr-j-brandes-on-the-kerimun-inscription.md). *JMBRAS* 10: 21–22
 - [J.G. de Casparis](./jg-de-casparis.md) (1980). [Ahmat Majanu’s tombstone at Pengkalan Kempas and its Kawi inscription,](./ahmat-majanus-tombstone-at-pengkalan-kempas-and-its-kawi-ins.md). *JMBRAS* 53: 1–22
 - [M.B. Hooker](./mb-hooker.md) (1976). [The Trengganu inscription in Malayan legal history](./the-trengganu-inscription-in-malayan-legal-history.md). *JMBRAS* 49(2): 127–131

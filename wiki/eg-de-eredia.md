@@ -17,7 +17,7 @@ published: false
 ## Biography
 
 ## Bibliography
-- (1930) [Eredia’s description of Malaca, Meridional India, and Cathay; .V. Mills](./eredias-description-of-malaca-meridional-india-and-cathay-v-.md). *JMBRAS* 8(1): 1–288
+- (1930) [Eredia’s description of Malaca, Meridional India, and Cathay](./eredias-description-of-malaca-meridional-india-and-cathay.md). *JMBRAS* 8(1): 1–288
 
 ## References
 <!-- Grounded occurrences and citations -->

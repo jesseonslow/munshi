@@ -25,7 +25,7 @@ publication_type: note
 
 # Three of Eredia’s illustrations
 
-This short note by [J.V. Mills](./jv-mills.md) (Malayan Civil Service) presents three illustrations from the 1613 manuscript *Declaracam de Malaca e [India](./india.md) Meridional com o Cathay* by Emanuel [Godinho de Eredia](./godinho-de-eredia.md), born at [Malacca](./melaka.md) in 1563.
+This short note by [J.V. Mills](./john-vivien-gottlieb-mills.md) (Malayan Civil Service) presents three illustrations from the 1613 manuscript *Declaracam de Malaca e [India](./india.md) Meridional com o Cathay* by Emanuel [Godinho de Eredia](./godinho-de-eredia.md), born at [Malacca](./melaka.md) in 1563.
 
 ## Summary
 

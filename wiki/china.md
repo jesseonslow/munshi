@@ -62,23 +62,23 @@ A persistent historiographical tension runs through this literature: the degree 
 - [A.H. Akhtar](./ah-akhtar.md) (2022). [Malay Perspectives on Ming China during the Age of Exploration](./malay-perspectives-on-ming-china-during-the-age-of-explorati.md). *JMBRAS* 95(2): 1–21
 - [Naguib, Syed Al-Attas](./naguib-syed-al-attas.md) (1965). [Note on the opening of relations between China and Malacca, 1403–05](./note-on-the-opening-of-relations-between-china-and-malacca-1.md). *JMBRAS* 38: 260–264
 - Bresson, L. Odoric of Pordenone. MB 70(2)
-- [E.G. de Eredia](./eg-de-eredia.md) and [J.V. Mills](./jv-mills.md) (1930). [Eredia’s description of Malaca, Meridional India, and Cathay; .V. Mills](./eredias-description-of-malaca-meridional-india-and-cathay-v-.md). *JMBRAS* 8: 1–288
-- [J.V. Mills](./jv-mills.md) and [Godinho de Eredia](./godinho-de-eredia.md) (1997). [Eredia’s Description of Malacca](./eredias-description-of-malacca.md). ** : 347
+- [E.G. de Eredia](./eg-de-eredia.md) and [J.V. Mills](./john-vivien-gottlieb-mills.md) (1930). [Eredia’s description of Malaca, Meridional India, and Cathay](./eredias-description-of-malaca-meridional-india-and-cathay.md). *JMBRAS* 8: 1–288
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) and [Godinho de Eredia](./godinho-de-eredia.md) (1997). [Eredia’s Description of Malacca](./eredias-description-of-malaca-meridional-india-and-cathay.md). ** : 347
 - [Hsu Yun-ts'iao](./hsu-yun-tsiao.md) (1976). [Notes relating to Admiral Cheng Ho’s expeditions. Il](./notes-relating-to-admiral-cheng-hos-expeditions-il.md). *JMBRAS* 49: 134–140
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - [Muhammad Ali](./muhammad-ali.md) (1882). [Statement of Haji Mahomed Ali, a Mahomedan of Arabic extraction, born in the island of Hainan, China, regarding Mahomedans in China](./statement-of-haji-mahomed-ali-a-mahomedan-of-arabic-extracti.md). *JSBRAS* 9: 165–166
 - [P.J. Rivers](./pj-rivers.md) (2012). [New lamps for old: modern nautical terms for ancient marine practices and the navigation of the Zheng He voyages](./new-lamps-for-old-modern-nautical-terms-for-ancient-marine-p.md). *JMBRAS* 85: 85–98
 
 ### Commerce with Southeast Asia
 
 - [N. Dening](./nie-dening.md) (1999). [Changes in the trading ties between China and Malaya, prewar to postwar,](./changes-in-the-trading-ties-between-china-and-malaya-prewar-.md). *JMBRAS* 72: 95–112
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - [Hall K.R](./hall-kr.md) (1981). [Trade and statecraft in the western archipelago at the dawn of the European age](./trade-and-statecraft-in-the-western-archipelago-at-the-dawn-.md). *JMBRAS* 54: 21–47
 - [S.J.C. Liu](./sjc-liu.md) and [T.Y.H. Sim](./tyh-sim.md) (2015). [A Peranakan family between Singapore and Shanghai: business-making, networks and identity, 1870s‒1910s](./a-peranakan-family-between-singapore-and-shanghai-business-m.md). *JMBRAS* 88: 33–57
 - [Tan Miau Ing](./tan-miau-ing.md) (2017). [A Chinese labour broker in Malaya: Lee Kwai Lim and his Kam Lun Tai company](./a-chinese-labour-broker-in-malaya-lee-kwai-lim-and-his-kam-l.md). *JMBRAS* 90(2): 55–69
 - [Wang Gungwu](./wang-gungwu.md) (1958). [The Nanhai trade: a study of the early history of Chinese trade in the South China Sea](./the-nanhai-trade-a-study-of-the-early-history-of-chinese-tra.md). *JMBRAS* 31(2): 1–135
 - Wheatley, P. Commodities in Sung maritime trade. MB 32(2)
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 
 ### External relations with Southeast Asia
 

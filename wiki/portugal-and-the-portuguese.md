@@ -86,7 +86,7 @@ The key debates documented in the Society's literature concern: the dating of Jo
 - [Anon](./anon-and-unidentifiable-initials.md). Maxwell, W.E. Malay words of Portuguese origin. *Reprint* 15
 - [W.G. Maxwell](./sir-william-george-maxwell.md) (1911). [An account of De Siqueira’s voyage to Malacca](./an-account-of-de-siqueiras-voyage-to-malacca.md). *JSBRAS* 57: 193–195
 - [Barretto de Resende](./barretto-de-resende.md)’s account of Malacca. SB 60
-- [J.V. Mills](./jv-mills.md) (1938). [Two Dutch-Portuguese sea-fights](./two-dutch-portuguese-sea-fights.md). *JMBRAS* 16: 139–149
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1938). [Two Dutch-Portuguese sea-fights](./two-dutch-portuguese-sea-fights.md). *JMBRAS* 16: 139–149
 - [T.D. Hughes](./td-hughes.md) and [J. Tavares de Vallez Guerreiro](./j-tavares-de-vallez-guerreiro.md) (1935). [A Portuguese account of Johore. Joao Tavares de Vallez Guerreiro. {Extracts from Jornado de Antonio de Albuquerque Coelho](./a-portuguese-account-of-johore-joao-tavares-de-vallez-guerre.md). *JMBRAS* 13(2): 111–156
 - Texeira, M. Portuguese influence on Malay language. MB 35(1)
 - [D.F.A. Hervey](./dudley-francis-amelius-hervey.md) and [F. Valentijn](./f-valentijn.md) (1890). [Valentyn’s account of Malacca](./valentyns-account-of-malacca.md). *JSBRAS* 22: 225–246

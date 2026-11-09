@@ -36,11 +36,11 @@ contributors:
   name: I.W. Blelloch
 - id: jj-sheehan
   name: J.J. Sheehan
-- id: jv-mills
+- id: john-vivien-gottlieb-mills
   name: J.V. Mills
 - id: ka-nilakanta-sastri
   name: K.A. Nilakanta Sastri
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: rj-wilkinson
   name: R.J. Wilkinson
@@ -58,9 +58,8 @@ articles:
   pages: 1–9
   is_review: false
 - id: jmbras-14-3-p10
-  slug: an-introduction-to-the-study-of-ancient-times-in-the-malay-p
-  title: An introduction to the study of ancient times in the Malay Peninsula and
-    the Straits of Malacca. Pt. II
+  slug: an-introduction-to-the-study-of-ancient-times-2
+  title: An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca. Part 2
   authors:
   - R. Braddell
   pages: 10–71
@@ -235,7 +234,7 @@ articles:
 
 ## Table of Contents
 * [A propos d’une nouvelle théorie sur le site de Srivijaya](./a-propos-dune-nouvelle-théorie-sur-le-site-de-srivijaya.md) — [G. Coedès](./g-coedès.md) (pp. 1–9)
-* [An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca. Pt. II](./an-introduction-to-the-study-of-ancient-times-in-the-malay-p.md) — [R. Braddell](./r-braddell.md) (pp. 10–71)
+* [An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca. Part 2](./an-introduction-to-the-study-of-ancient-times-2.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 10–71)
 * [Onomatopoeia in Malay](./onomatopoeia-in-malay.md) — [R.J. Wilkinson](./richard-james-wilkinson.md) (pp. 72–88)
 * [Light in the Malay language: with a foreword by R.J. Wilkinson](./light-in-the-malay-language-with-a-foreword-by-rj-wilkinson.md) — [C.N. Maxwell](./cn-maxwell.md), [R.J. Wilkinson](./richard-james-wilkinson.md) (pp. 89–154)
 * [Notes on the history of Kedah](./notes-on-the-history-of-kedah.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 155–189)
@@ -244,7 +243,7 @@ articles:
 * [The installation of Tuanku Abdul-Rahman ibini Al-Marhum Tuanku Muhammad Shah as Yang di-Pertuan, Negri Sembilan](./the-installation-of-tuanku-abdul-rahman-ibini-al-marhum-tuan.md) — [J.J. Sheehan](./jj-sheehan.md) (pp. 230–242)
 * [The installation of Tengku Kursiah as Tengku Ampuan, Negri Sembilan](./the-installation-of-tengku-kursiah-as-tengku-ampuan-negri-se.md) — [J.J. Sheehan](./jj-sheehan.md) (pp. 243–246)
 * [The kangchu system in Johore](./the-kangchu-system-in-johore.md) — [A.E. Coope](./ae-coope.md) (pp. 247–263)
-* [Notes on the Armenian tombstones at Malacca](./notes-on-the-armenian-tombstones-at-malacca.md) — [J.V. Mills](./jv-mills.md) (pp. 264–271)
+* [Notes on the Armenian tombstones at Malacca](./notes-on-the-armenian-tombstones-at-malacca.md) — [J.V. Mills](./john-vivien-gottlieb-mills.md) (pp. 264–271)
 * [Record of the ceremonial followed at the death and funeral of Yang Di-Pertuan Besar, Tuanku Muhammad, G.C.M.G., K.C.V.O., ibni al-Marhum Yam Tuan Antah, and at the proclamation of his son Tunku Abdu’l Rahman as his successor](./record-of-the-ceremonial-followed-at-the-death-and-funeral-o.md) — [I.W. Blelloch](./iw-blelloch.md), [H.P. Bryson](./hp-bryson.md) (pp. 272–279)
 * [Notes on Malayan antiquities](./notes-on-malayan-antiquities.md) — [I.H.N. Evans](./ivor-hugh-norman-evans.md) (pp. 280–281)
 * [A note on an inscribed seal from Perak](./a-note-on-an-inscribed-seal-from-perak.md) — [K.A. Nilakanta Sastri](./ka-nilakanta-sastri.md) (pp. 282–283)
@@ -273,9 +272,9 @@ articles:
 * [I.H.N. Evans](./ivor-hugh-norman-evans.md)
 * [I.W. Blelloch](./iw-blelloch.md)
 * [J.J. Sheehan](./jj-sheehan.md)
-* [J.V. Mills](./jv-mills.md)
+* [J.V. Mills](./john-vivien-gottlieb-mills.md)
 * [K.A. Nilakanta Sastri](./ka-nilakanta-sastri.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.J. Wilkinson](./richard-james-wilkinson.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 

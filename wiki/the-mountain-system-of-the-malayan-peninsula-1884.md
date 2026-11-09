@@ -1,7 +1,7 @@
 ---
 id: the-mountain-system-of-the-malayan-peninsula-1884
 work_id: jmbras-93-1-p135
-title: The mountain system of the Malayan Peninsula (1884
+title: The mountain system of the Malayan Peninsula (1884)
 canonical_name: The mountain system of the Malayan Peninsula (1884)
 type: publication
 authors:
@@ -25,7 +25,7 @@ publication_type: reprint
 jstor: https://www.jstor.org/stable/10.2307/26928065
 ---
 
-# The mountain system of the Malayan Peninsula (1884
+# The mountain system of the Malayan Peninsula (1884)
 
 This is a reprint of a letter by [J. E. Tenison-Woods](./julian-edmond-tenison-woods.md), originally published in *Nature* on 17 July 1884 (p. 264), describing the mountain systems of the [Perak](./perak.md) region of the Malayan Peninsula based on his field observations.
 

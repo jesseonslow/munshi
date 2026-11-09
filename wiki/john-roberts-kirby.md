@@ -38,7 +38,7 @@ The principal source for Kirby's life is the unpublished *Life's Log*, a [family
 
 ## MBRAS Sources
 
-- [R. Braddell](./r-braddell.md) (1959). [An Essex sailor](./an-essex-sailor.md). *JMBRAS* 32: 33–66
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) (1959). [An Essex sailor](./an-essex-sailor.md). *JMBRAS* 32: 33–66
 
 ## References
 

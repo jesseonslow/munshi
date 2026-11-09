@@ -1,5 +1,5 @@
 ---
-id: mr-r-braddells-ancient-times
+id: mr-dato-sir-roland-st-john-braddells-ancient-times
 work_id: jmbras-15-3-p142
 title: Mr. R. Braddell’s ancient times
 canonical_name: Mr. R. Braddell’s ancient times
@@ -26,7 +26,7 @@ jstor: https://www.jstor.org/stable/41559899
 
 # Mr. R. Braddell’s ancient times
 
-[R.O. Winstedt](./richard-olaf-winstedt.md)'s brief note is a point-by-point rebuttal of [Roland Braddell](./dato-sir-roland-st-john-braddell.md)'s "Study of Ancient Times in the [Malay](./malay.md) Peninsula" (JMBRAS Vol. XIV, Part III), defending Winstedt's own interpretations in *[A History of Malaya](./a-history-of-malaya.md)* and *[A History of Johore](./a-history-of-johore.md)*.
+[R.O. Winstedt](./richard-olaf-winstedt.md)'s brief note is a point-by-point rebuttal of [Roland Braddell](./dato-sir-roland-st-john-braddell.md)'s "[Study of Ancient Times in the Malay Peninsula](./the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca.md)" (JMBRAS Vol. XIV, Part III), defending Winstedt's own interpretations in *[A History of Malaya](./a-history-of-malaya.md)* and *[A History of Johore](./a-history-of-johore.md)*.
 
 ## Summary
 

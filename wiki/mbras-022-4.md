@@ -14,7 +14,7 @@ contributors:
   name: H.G.Q. Wales
 - id: ka-nilakanta-sastri
   name: K.A. Nilakanta Sastri
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: tan-yeok-seong
   name: Tan Yeok-Seong
@@ -68,7 +68,7 @@ articles:
 **Date:** September 1949
 
 ## Table of Contents
-* [A note on Sambas and Borneo. {With notes T. Harrisson](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md) — [R. Braddell](./r-braddell.md), [Tom Harrisson](./tom-harrisson.md) (pp. 1–15)
+* [A note on Sambas and Borneo](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md), [Tom Harrisson](./tom-harrisson.md) (pp. 1–15)
 * [A note on the Sambas finds](./a-note-on-the-sambas-finds.md) — [K.A. Nilakanta Sastri](./ka-nilakanta-sastri.md) (pp. 16–19)
 * [The incense burner from the Sambas treasures](./the-incense-burner-from-the-sambas-treasures.md) — [Tan Yeok-Seong](./tan-yeok-seong.md) (pp. 19–22)
 * [The Sambas finds in relation to the problems of Indo-Malaysian art development](./the-sambas-finds-in-relation-to-the-problems-of-indo-malaysi.md) — [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (pp. 23–32)
@@ -77,7 +77,7 @@ articles:
 ## Contributors
 * [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md)
 * [K.A. Nilakanta Sastri](./ka-nilakanta-sastri.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [Tan Yeok-Seong](./tan-yeok-seong.md)
 * [Tom Harrisson](./tom-harrisson.md)
 

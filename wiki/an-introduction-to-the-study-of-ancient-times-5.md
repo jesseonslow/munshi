@@ -26,6 +26,7 @@ series:
   slug: "the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca"
   part: 5
   previous: "an-introduction-to-the-study-of-ancient-times-4"
+  next: "notes-on-ancient-times-in-malaya-part-1"
 ---
 
 [Roland Braddell](./dato-sir-roland-st-john-braddell.md), a British colonial administrator in the [Straits Settlements](./straits-settlements.md), published this continuation of his multi-volume essay in 1941, covering the political [history](./history.md) of Funan from the fourth to the sixth centuries A.D. and mounting a sustained argument that the ancient toponyms *Yava-dvipa*, *Iabadiou*, *Ye-po-ti*, and their [Chinese](./chinese.md) variants referred to [Borneo](./borneo.md) rather than [Java](./java.md) or [Sumatra](./sumatra.md). The piece represents the most ambitious attempt in the English-language [literature](./literature.md) of its day to reconstruct the ancient geography of the [Malay](./malay.md) Archipelago from [Chinese](./chinese.md), Greek, and Indian sources.

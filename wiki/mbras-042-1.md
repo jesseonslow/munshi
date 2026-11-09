@@ -20,7 +20,7 @@ contributors:
   name: C.C. Brown
 - id: ew-birch
   name: E.W. Birch
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: rb-raffles
   name: R.B. Raffles
@@ -32,8 +32,7 @@ published: false
 articles:
 - id: jmbras-42-1-p5
   slug: tumasik-or-old-singapore-extracts-from-a-history-of-malaya-p
-  title: Tumasik or old Singapore {extracts from A History of Malaya, published in
-    the Journal as Part I of Volume 13, 1935
+  title: Tumasik or old Singapore
   authors:
   - R.O. Winstedt
   pages: 5–9
@@ -96,8 +95,8 @@ articles:
 **Date:** August 1969
 
 ## Table of Contents
-* [Tumasik or old Singapore {extracts from A History of Malaya, published in the Journal as Part I of Volume 13, 1935](./tumasik-or-old-singapore-extracts-from-a-history-of-malaya-p.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 5–9)
-* [Lung-yaumen and Tan-Mah-hsi](./lung-yaumen-and-tan-mah-hsi.md) — [R. Braddell](./r-braddell.md) (pp. 10–24)
+* [Tumasik or old Singapore](./tumasik-or-old-singapore-extracts-from-a-history-of-malaya-p.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 5–9)
+* [Lung-yaumen and Tan-Mah-hsi](./lung-yaumen-and-tan-mah-hsi.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 10–24)
 * [Malay Annals, chapter III. .C. Brown](./malay-annals-chapter-iii-c-brown.md) — [C.C. Brown](./cc-brown.md) (pp. 25–33)
 * [The founder of old Singapore. SB 82: {127} S 1920. Reprinted](./the-founder-of-old-singapore-sb-82-127-s-1920-reprinted.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 42)
 * [Date of the foundation of Singapore](./date-of-the-foundation-of-singapore.md) — [R.B. Raffles](./rb-raffles.md) (pp. 83–84)
@@ -111,7 +110,7 @@ articles:
 * [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md)
 * [C.C. Brown](./cc-brown.md)
 * [E.W. Birch](./ew-birch.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.B. Raffles](./rb-raffles.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 

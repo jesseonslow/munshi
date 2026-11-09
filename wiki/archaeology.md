@@ -100,7 +100,7 @@ The 1970s and 1980s witness the full emergence of multi-disciplinary and scienti
 
 ### Borneo
 
-- [R. Braddell](./r-braddell.md) and [Tom Harrisson](./tom-harrisson.md) (1949). [A note on Sambas and Borneo. {With notes T. Harrisson](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) and [Tom Harrisson](./tom-harrisson.md) (1949). [A note on Sambas and Borneo](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
 - [Harrisson B](./harrisson-b.md) (1977). [Tom Harrisson’s unpublished legacy on Niah](./tom-harrissons-unpublished-legacy-on-niah.md). *JMBRAS* 50: 41–51
 - [Tom Harrisson](./tom-harrisson.md) (1949). [Gold and Indian influences in west Borneo](./gold-and-indian-influences-in-west-borneo.md). *JMBRAS* 22(4): 33–110
 - [Tom Harrisson](./tom-harrisson.md) (1967). [Recent archaeological discoveries in East Malaysia and Brunei](./recent-archaeological-discoveries-in-malaysia-1965-east-mala.md). *JMBRAS* 40: 140–148

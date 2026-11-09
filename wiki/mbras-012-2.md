@@ -20,11 +20,11 @@ contributors:
   name: H. Overbeck
 - id: jj-sheehan
   name: J.J. Sheehan
-- id: jv-mills
+- id: john-vivien-gottlieb-mills
   name: J.V. Mills
 - id: m-macdonald
   name: M. MacDonald
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: r-cardon
   name: R. Cardon
@@ -182,8 +182,8 @@ articles:
 * [Human remains from rock-shelters and caves in Perak, Pahang and Perlis and from Selinsing](./human-remains-from-rock-shelters-and-caves-in-perak-pahang-a.md) — [W.L.H. Duckworth](./wlh-duckworth.md) (pp. 149–167)
 * [The opening of the Johore dewan, 1875](./the-opening-of-the-johore-dewan-1875.md) — [Abdul Aziz](./abdul-aziz.md) (pp. 168)
 * [Marhum Muda Pahang](./marhum-muda-pahang.md) — [W. Linehan](./w-linehan.md) (pp. 171–172)
-* [The Perak “Pallava seal”](./the-perak-pallava-seal.md) — [R. Braddell](./r-braddell.md) (pp. 173–174)
-* [Polepon](./polepon.md) — [J.V. Mills](./jv-mills.md) (pp. 175–181)
+* [The Perak “Pallava seal”](./the-perak-pallava-seal.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 173–174)
+* [Polepon](./polepon.md) — [J.V. Mills](./john-vivien-gottlieb-mills.md) (pp. 175–181)
 * [Some Malay words and derivations](./some-malay-words-and-derivations.md) — [C.N. Maxwell](./cn-maxwell.md) (pp. 182–183)
 * [John Desmond Gimlette. Obituary](./john-desmond-gimlette-obituary.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 184)
 
@@ -193,9 +193,9 @@ articles:
 * [C.N. Maxwell](./cn-maxwell.md)
 * [H. Overbeck](./h-overbeck.md)
 * [J.J. Sheehan](./jj-sheehan.md)
-* [J.V. Mills](./jv-mills.md)
+* [J.V. Mills](./john-vivien-gottlieb-mills.md)
 * [M. MacDonald](./m-macdonald.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R. Cardon](./r-cardon.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 * [Schurhammer](./schurhammer.md)

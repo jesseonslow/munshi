@@ -31,7 +31,7 @@ publication_type: journal_article
 
 # On a collection of Malayan maps in the Raffles Library
 
-[J.V. Mills](./jv-mills.md), a Member of the Colonial Service, published this article in 1937 in the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* to document his 1934 commission to assemble a collection of early maps and charts of the [Malay](./malay.md) Peninsula, now housed in the [Raffles](./stamford-raffles.md) Library, [Singapore](./singapore.md). The article functions simultaneously as a catalogue introduction and a candid methodological statement on the nascent state of Malayan cartographic scholarship.
+[J.V. Mills](./john-vivien-gottlieb-mills.md), a Member of the Colonial Service, published this article in 1937 in the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* to document his 1934 commission to assemble a collection of early maps and charts of the [Malay](./malay.md) Peninsula, now housed in the [Raffles](./stamford-raffles.md) Library, [Singapore](./singapore.md). The article functions simultaneously as a catalogue introduction and a candid methodological statement on the nascent state of Malayan cartographic scholarship.
 
 ## Summary
 

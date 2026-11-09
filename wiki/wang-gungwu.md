@@ -24,7 +24,7 @@ published: false
 - (1985) [The entrepreneur in late nineteenth century Malay society](./the-entrepreneur-in-late-nineteenth-century-malay-society.md). *JMBRAS* 58(1): 43–57
 - (2000) [Political heritage and nation building](./political-heritage-and-nation-building.md). *JMBRAS* 73(2): 5–30
 - (2007) [Historians & Their Disciplines: The Call of Southeast Asian History](./historians-their-disciplines-the-call-of-southeast-asian-history.md). *Monograph* 40: 202
-- (2007) [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). *Reprint* 25: 620
+- (2007) [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). *Reprint* 25: 620
 
 ### Obituaries
 

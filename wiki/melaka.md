@@ -149,7 +149,7 @@ From the 1970s onwards, the emphasis moved towards quantitative economic analysi
 - [R.W. McRoberts](./rw-mcroberts.md) (1991). [A study in growth: an economic history of Melaka 1400–1510](./a-study-in-growth-an-economic-history-of-melaka-14001510.md). *JMBRAS* 64(2): 47–78
 - [Sejarah Melayu](./sejarah-melayu.md) and [R.O. Winstedt](./richard-olaf-winstedt.md) (1938). [The Malay annals; or, Sejarah Melayu. The earliest recension from MS. No. 18 of the Raffles Collection in the Library of the Royal Asiatic Society, London. .O. Winstedt](./the-malay-annals-or-sejarah-melayu-the-earliest-recension-fr.md). *JMBRAS* 16(3): 1–226
 - [Wang Gungwu](./wang-gungwu.md) (1968). [The first three rulers of Malacca](./the-first-three-rulers-of-malacca.md). *JMBRAS* 41: 11–22
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1935). [The Malacca sultanate](./the-malacca-sultanate.md). *JMBRAS* 13(2): 22–67 and MB 13(2)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1920). [The genealogy of Malacca’s kings from a copy of the Bustanu‘s-Salatin](./the-genealogy-of-malaccas-kings-from-a-copy-of-the-bustanus-.md). *JSBRAS* 81: 39–47
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1921). [Indian and Malay beliefs](./indian-and-malay-beliefs.md). *JSBRAS* 83: 88–93
@@ -169,7 +169,7 @@ From the 1970s onwards, the emphasis moved towards quantitative economic analysi
 - [R.W. McRoberts](./rw-mcroberts.md) (1984). [An examination of the fall of Malacca in 1511](./an-examination-of-the-fall-of-malacca-in-1511.md). *JMBRAS* 57: 26–39
 - [B.S. Mee](./bs-mee.md) (1928). [An incident in the history of Malacca under Portuguese rule](./an-incident-in-the-history-of-malacca-under-portuguese-rule.md). *JMBRAS* 6(4): 58–62
 - [E.M. Merewether](./em-merewether.md) (1900). [Inscriptions in St. Paul’s Church, Malacca](./inscriptions-in-st-pauls-church-malacca.md). *JSBRAS* 34: 1–21
-- [J.V. Mills](./jv-mills.md) (1938). [Two Dutch-Portuguese sea-fights](./two-dutch-portuguese-sea-fights.md). *JMBRAS* 16: 139–149
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1938). [Two Dutch-Portuguese sea-fights](./two-dutch-portuguese-sea-fights.md). *JMBRAS* 16: 139–149
 - [Schurhammer](./schurhammer.md) (1934). [The Church of St. Paul, Malacca](./the-church-of-st-paul-malacca.md). *JMBRAS* 12(2): 40–43
 - [D.F.A. Hervey](./dudley-francis-amelius-hervey.md) and [F. Valentijn](./f-valentijn.md) (1890). [Valentyn’s account of Malacca](./valentyns-account-of-malacca.md). *JSBRAS* 22: 225–246
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1935). [The fall of Malacca](./the-fall-of-malacca.md). *JMBRAS* 13(2): 68–69
@@ -219,11 +219,11 @@ From the 1970s onwards, the emphasis moved towards quantitative economic analysi
 - [M. MacDonald](./m-macdonald.md) (1934). [Notes on the translation of Bort’s report on Malacca in Journal M.B.R.A.S. 1927](./notes-on-the-translation-of-borts-report-on-malacca-in-journ.md). *JMBRAS* 12(2): 24–26
 - [W.P. Groeneveldt](./wp-groeneveldt.md) and [W.G. Maxwell](./sir-william-george-maxwell.md) (1909). [Groeneveldt’s notes on the Malay archipelago and Malacca. W.G. Maxwell](./groeneveldts-notes-on-the-malay-archipelago-and-malacca-wg-m.md). *JSBRAS* 52: 105–110
 - [W.G. Maxwell](./sir-william-george-maxwell.md) (1911). [Barrretto de Resende’s account of Malacca](./barrretto-de-resendes-account-of-malacca.md). *JSBRAS* 60: 1–24
-- [J.V. Mills](./jv-mills.md) (1932). [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md). *JMBRAS* 10: 14–15 and see Eredia supra
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1932). [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md). *JMBRAS* 10: 14–15 and see Eredia supra
 - [V. Purcell](./victor-purcell.md) (1947). [Chinese settlement in Malacca](./chinese-settlement-in-malacca.md). *JMBRAS* 20: 115–125
 - [J.J. Sheehan](./jj-sheehan.md) (1934). [Seventeenth century visitors to the Malay Peninsula](./seventeenth-century-visitors-to-the-malay-peninsula.md). *JMBRAS* 12(2): 71–107
 - [G. Wade](./geoff-wade.md) (1997). [Melaka in Ming dynasty texts](./melaka-in-ming-dynasty-texts.md). *JMBRAS* 70: 31–69
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 
 ## References
 

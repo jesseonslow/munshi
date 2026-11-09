@@ -25,7 +25,7 @@ publication_type: note
 
 # Notes on some Malayan place-names
 
-[J.V. Mills](./jv-mills.md), a Malayan Civil Service officer, published this compact etymological study in 1932, offering identifications and linguistic analyses for seven Malayan place-names drawn from [Chinese](./chinese.md), Portuguese, [Malay](./malay.md), and English sources. The article's overarching thesis is that many seemingly obscure or contradictory toponyms in the Strait of [Malacca](./melaka.md) region can be resolved through careful comparison of multilingual navigational texts and local oral tradition.
+[J.V. Mills](./john-vivien-gottlieb-mills.md), a Malayan Civil Service officer, published this compact etymological study in 1932, offering identifications and linguistic analyses for seven Malayan place-names drawn from [Chinese](./chinese.md), Portuguese, [Malay](./malay.md), and English sources. The article's overarching thesis is that many seemingly obscure or contradictory toponyms in the Strait of [Malacca](./melaka.md) region can be resolved through careful comparison of multilingual navigational texts and local oral tradition.
 
 ## Summary
 

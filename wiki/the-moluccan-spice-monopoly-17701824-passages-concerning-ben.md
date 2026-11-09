@@ -1,13 +1,12 @@
 ---
 id: the-moluccan-spice-monopoly-17701824-passages-concerning-ben
 work_id: jmbras-31-4-p1
-title: The Moluccan spice monopoly, 1770–1824. Passages concerning Bencoolen written
-  in collaboration with J. Bastin
-canonical_name: The Moluccan spice monopoly, 1770–1824. Passages concerning Bencoolen
-  written in collaboration with J. Bastin
+title: The Moluccan spice monopoly, 1770–1824
+canonical_name: The Moluccan spice monopoly, 1770–1824
 type: publication
 authors:
 - H.R.C. Wright
+- J. Bastin
 year: 1958
 journal_code: JMBRAS
 volume: 31
@@ -24,8 +23,6 @@ source_doc: jmalayanras-184-wright-moluccanspicemonopoly-1958-4a875899c54a
 source_path: ../sources/index.md
 publication_type: monograph
 ---
-
-# The Moluccan spice monopoly, 1770–1824. Passages concerning Bencoolen written in collaboration with J. Bastin
 
 [H.R.C. Wright](./hrc-wright.md)'s 1958 monograph-length article in the *[Journal of the Malayan Branch of the Royal Asiatic Society](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)* provides a comprehensive economic and administrative history of the Dutch spice monopoly in the [Moluccas](./moluccas.md) between 1770 and 1824, with a dedicated section on [Bencoolen](./bencoolen.md) written in collaboration with [J. Bastin](./john-bastin.md). Wright argues that the monopoly, once a source of enormous prestige and profit, became progressively unworkable and unprofitable under the combined pressures of declining [European](./european.md) demand, the 1778 Banda hurricane, British [military](./military.md) occupations, and the successful transplantation of spice [trees](./trees.md) to rival colonies.
 

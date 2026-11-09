@@ -24,7 +24,7 @@ contributors:
   name: Hulbert Gerard, baron Nahuijs van Burgst
 - id: k-gopinath
   name: K. Gopinath
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: tom-harrisson
   name: Tom Harrisson
@@ -122,7 +122,7 @@ articles:
 **Date:** August 1950
 
 ## Table of Contents
-* [Notes on ancient times in Malaya. {Part 7](./notes-on-ancient-times-in-malaya-part-1.md) — [R. Braddell](./r-braddell.md) (pp. 1–35)
+* [Notes on ancient times in Malaya. Part 7](./notes-on-ancient-times-in-malaya-part-7.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 1–35)
 * [The Savaeans and possible Egyptian influences in Indonesia](./the-savaeans-and-possible-egyptian-influences-in-indonesia.md) — [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (pp. 36–42)
 * [Malay manners and etiquette](./malay-manners-and-etiquette.md) — [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (pp. 43–74)
 * [The Malayan purse seine (pukat jerut) fishery](./the-malayan-purse-seine-pukat-jerut-fishery.md) — [K. Gopinath](./k-gopinath.md) (pp. 75–96)
@@ -142,7 +142,7 @@ articles:
 * [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md)
 * [Hulbert Gerard, baron Nahuijs van Burgst](./hulbert-gerard-baron-nahuijs-van-burgst.md)
 * [K. Gopinath](./k-gopinath.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [Tom Harrisson](./tom-harrisson.md)
 * [W. Linehan](./w-linehan.md)
 * [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md)

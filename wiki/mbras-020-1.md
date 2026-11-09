@@ -30,7 +30,7 @@ contributors:
   name: H.G.Q. Wales
 - id: hsu-yun-tsiao
   name: Hsu Yun-ts'iao
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: r-cardon
   name: R. Cardon
@@ -195,7 +195,7 @@ articles:
 * [A Murut fairy tale](./a-murut-fairy-tale.md) — [G.C. Woolley](./gc-woolley.md) (pp. 145–152)
 * [Megalithic remains in North Borneo](./megalithic-remains-in-north-borneo.md) — [H.G. Keith](./hg-keith.md) (pp. 153–155)
 * [Ancient history of Greater India](./ancient-history-of-greater-india.md) — [E.W. Hutchinson](./ew-hutchinson.md) (pp. 156–160)
-* [Notes on ancient times in Malaya. Part 1](./notes-on-ancient-times-in-malaya-part-1.md) — [R. Braddell](./r-braddell.md) (pp. 161–186)
+* [Notes on ancient times in Malaya. Part 1](./notes-on-ancient-times-in-malaya-part-1.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 161–186)
 * [The birthday of Sir Stamford Raffles](./the-birthday-of-sir-stamford-raffles.md) — [C.E. Wurtzburg](./ce-wurtzburg.md) (pp. 187)
 * [The old church on the Malacca hill](./the-old-church-on-the-malacca-hill.md) — [R. Cardon](./r-cardon.md) (pp. 188–234)
 
@@ -210,7 +210,7 @@ articles:
 * [H.G. Keith](./hg-keith.md)
 * [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md)
 * [Hsu Yun-ts'iao](./hsu-yun-tsiao.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R. Cardon](./r-cardon.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 * [V. Purcell](./victor-purcell.md)

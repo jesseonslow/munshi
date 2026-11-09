@@ -16,7 +16,7 @@ published: false
 ## Biography
 
 ## Bibliography
-- (1997) [Eredia’s Description of Malacca](./eredias-description-of-malacca.md). *Reprint* 14: 347
+- (1997) [Eredia’s Description of Malacca](./eredias-description-of-malaca-meridional-india-and-cathay.md). *Reprint* 14: 347
 
 ## References
 <!-- Grounded occurrences and citations -->

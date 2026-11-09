@@ -26,7 +26,7 @@ contributors:
   name: H.G.Q. Wales
 - id: k-sim
   name: K. Sim
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: ro-winstedt
   name: R.O. Winstedt
@@ -146,8 +146,8 @@ articles:
 **Date:** February 1950
 
 ## Table of Contents
-* [Notes on ancient times in Malaya. {Part 6](./notes-on-ancient-times-in-malaya-part-1.md) — [R. Braddell](./r-braddell.md)
-* [Lung-yaumen and Tan-Mah-hsi](./lung-yaumen-and-tan-mah-hsi.md) — [R. Braddell](./r-braddell.md) (pp. 37–51)
+* [Notes on ancient times in Malaya. Part 6](./notes-on-ancient-times-in-malaya-part-6.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md)
+* [Lung-yaumen and Tan-Mah-hsi](./lung-yaumen-and-tan-mah-hsi.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 37–51)
 * [Governor Bannerman and the Penang tin scheme, 1818–19](./governor-bannerman-and-the-penang-tin-scheme-181819.md) — [C.D. Cowan](./cd-cowan.md) (pp. 52–83)
 * [Munshi Abdullah’s account of the Malacca Fort. A.H. Hill](./munshi-abdullahs-account-of-the-malacca-fort-ah-hill.md) — [Abdullah bin Abdul Kadir](./munshi-abdullah.md), [A.H. Hill](./anthony-haydock-hill.md) (pp. 84–99)
 * [A note on early legislation in Penang](./a-note-on-early-legislation-in-penang.md) — [Tan Soo-Chye](./tan-soo-chye.md) (pp. 100–107)
@@ -170,7 +170,7 @@ articles:
 * [H.G. Keith](./hg-keith.md)
 * [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md)
 * [K. Sim](./k-sim.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 * [Tan Soo-Chye](./tan-soo-chye.md)
 * [W. Linehan](./w-linehan.md)

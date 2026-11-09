@@ -32,7 +32,7 @@ contributors:
   name: M.W.F. Tweedie
 - id: pdr-williams-hunt
   name: P.D.R. Williams-Hunt
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: teo-teng-hong
   name: Teo Teng-hong
@@ -194,7 +194,7 @@ articles:
 **Date:** February 1951
 
 ## Table of Contents
-* [Notes on ancient times in Malaya. {Part 8](./notes-on-ancient-times-in-malaya-part-1.md) — [R. Braddell](./r-braddell.md) (pp. 1–27)
+* [Notes on ancient times in Malaya. Part 8](./notes-on-ancient-times-in-malaya-part-8.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 1–27)
 * [The coming of Islam to the East Indies](./the-coming-of-islam-to-the-east-indies.md) — [G.E. Marrison](./ge-marrison.md) (pp. 28–37)
 * [The Negri Sembilan economy of the 1890s](./the-negri-sembilan-economy-of-the-1890s.md) — [J.M. Gullick](./john-michael-gullick.md) (pp. 38–55)
 * [Kelantan padi planting](./kelantan-padi-planting.md) — [A.H. Hill](./anthony-haydock-hill.md) (pp. 56–76)
@@ -227,7 +227,7 @@ articles:
 * [J.M. Gullick](./john-michael-gullick.md)
 * [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md)
 * [P.D.R. Williams-Hunt](./pdr-williams-hunt.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [Teo Teng-hong](./teo-teng-hong.md)
 * [W.Ph. Coolhaas](./wph-coolhaas.md)
 * [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md)

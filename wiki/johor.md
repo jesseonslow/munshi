@@ -121,7 +121,7 @@ More recent contributions have expanded the scope of inquiry. Borschberg's 2019 
 - [Anon](./anon-and-unidentifiable-initials.md). _Hikayat Negeri Johor_. MB 10(1)
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1979). [A History of Johore](./a-history-of-johore.md). ** : 240
 - [Husin Ali](./husin-ali.md) (1968). [Patterns of rural leadership in Malaya](./patterns-of-rural-leadership-in-malaya.md). *JMBRAS* 41: 95–145
-- [J.V. Mills](./jv-mills.md) (1932). [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md). *JMBRAS* 10: 14–15
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1932). [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md). *JMBRAS* 10: 14–15
 - [Raimy Ché-Ross](./raimy-ché-ross.md) (2004). [The ‘lost city’ of Kota Gelanggi: an exploratory essay based on textual evidence and an excursion into ‘aerial archaeology’](./the-lost-city-of-kota-gelanggi-an-exploratory-essay-based-on.md). *JMBRAS* 77(2): 27–58
 - [Shahriman bin Tunku Sulaiman Tunku Tan Sri Dato'](./shahriman-bin-tunku-sulaiman-tunku-tan-sri-dato.md) (2004). [The Johore Military Forces: the oldest army of Malay regulars in the Peninsula](./the-johore-military-forces-the-oldest-army-of-malay-regulars.md). *JMBRAS* 77(2): 95–105
 - [K. Sinclair](./k-sinclair.md) (1967). [The British advance in Johore, 1885–1914](./the-british-advance-in-johore-18851914.md). *JMBRAS* 40: 93–110

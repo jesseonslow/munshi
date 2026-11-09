@@ -30,7 +30,7 @@ The commercial network between Southern India and the Malay coast was of conside
 
 ### Ancient Maritime Connections and the Periplus
 
-The identification of ancient Indian Ocean ports with archaeological sites on the Indian coast represents a distinct strand of scholarship in the Society's [literature](./literature.md). [R. Braddell](./r-braddell.md)'s 1951 note addresses the long-standing question of whether the Greek toponym Oc-èo, named in the *Periplus of the Erythraean Sea*, corresponds to Arikamedu, a site on the Coromandel Coast of India known from excavations that revealed evidence of Roman trade contacts [[2, pp. 154–157]](#ref-2). Braddell's contribution is a focused intervention in the debate on ancient Indian Ocean port identifications, drawing on both the textual evidence of the *Periplus* and the archaeological record at Arikamedu [[2, p. 154]](#ref-2). As a four-page note, it is consistent with the format of short communications in the *JMBRAS* of this period and does not constitute a comprehensive study of the subject [[2, p. 157]](#ref-2). The note nonetheless underscores the depth of maritime exchange between the Indian subcontinent and the wider Indian Ocean world, a world in which the Malay Peninsula occupied a strategic position as a node of trans-oceanic commerce.
+The identification of ancient Indian Ocean ports with archaeological sites on the Indian coast represents a distinct strand of scholarship in the Society's [literature](./literature.md). [R. Braddell](./dato-sir-roland-st-john-braddell.md)'s 1951 note addresses the long-standing question of whether the Greek toponym Oc-èo, named in the *Periplus of the Erythraean Sea*, corresponds to Arikamedu, a site on the Coromandel Coast of India known from excavations that revealed evidence of Roman trade contacts [[2, pp. 154–157]](#ref-2). Braddell's contribution is a focused intervention in the debate on ancient Indian Ocean port identifications, drawing on both the textual evidence of the *Periplus* and the archaeological record at Arikamedu [[2, p. 154]](#ref-2). As a four-page note, it is consistent with the format of short communications in the *JMBRAS* of this period and does not constitute a comprehensive study of the subject [[2, p. 157]](#ref-2). The note nonetheless underscores the depth of maritime exchange between the Indian subcontinent and the wider Indian Ocean world, a world in which the Malay Peninsula occupied a strategic position as a node of trans-oceanic commerce.
 
 ### Wartime Internment in British India
 
@@ -58,9 +58,9 @@ The most recent contribution, de Matos's 2020 article, marks a significant shift
 
 ## MBRAS Sources
 
-- [R. Braddell](./r-braddell.md) (1951). [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md). *JMBRAS* 24(3): 154–157
-- [E.G. de Eredia](./eg-de-eredia.md) and [J.V. Mills](./jv-mills.md) (1930). [Eredia’s description of Malaca, Meridional India, and Cathay; .V. Mills](./eredias-description-of-malaca-meridional-india-and-cathay-v-.md). *JMBRAS* 8: 1–288
-- [J.V. Mills](./jv-mills.md) and [Godinho de Eredia](./godinho-de-eredia.md) (1997). [Eredia’s Description of Malacca](./eredias-description-of-malacca.md). ** : 347
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) (1951). [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md). *JMBRAS* 24(3): 154–157
+- [E.G. de Eredia](./eg-de-eredia.md) and [J.V. Mills](./john-vivien-gottlieb-mills.md) (1930). [Eredia’s description of Malaca, Meridional India, and Cathay](./eredias-description-of-malaca-meridional-india-and-cathay.md). *JMBRAS* 8: 1–288
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) and [Godinho de Eredia](./godinho-de-eredia.md) (1997). [Eredia’s Description of Malacca](./eredias-description-of-malaca-meridional-india-and-cathay.md). ** : 347
 - [C. de Matos](./christine-de-matos.md) (2020). [Three domestic workers, two internment camps and a war: a journey from Singapore to British India](./three-domestic-workers-two-internment-camps-and-a-war-a-jour.md). *JMBRAS* 93: 23–42
 - [A.W. O'Sullivan](./aw-osullivan.md) (1901). [The relations between Southern India and the Straits Settlements](./the-relations-between-southern-india-and-the-straits-settlem.md). *JSBRAS* 36: 67–74
 - [Wales, H.G.Q](./horace-geoffrey-quaritch-wales.md). Note on the “four main waves”. MB 23(1)

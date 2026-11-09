@@ -26,7 +26,7 @@ contributors:
   name: Hamilton A.W
 - id: muhammad-yusof-shibli
   name: Muhammad Yusof Shibli
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: w-linehan
   name: W. Linehan
@@ -157,7 +157,7 @@ articles:
 **Date:** December 1947
 
 ## Table of Contents
-* [Notes on ancient times in Malaya. Parts 2 and 3](./notes-on-ancient-times-in-malaya-parts-2-and-3.md) — [R. Braddell](./r-braddell.md) (pp. 1–19)
+* [Notes on ancient times in Malaya. Parts 2 and 3](./notes-on-ancient-times-in-malaya-parts-2-and-3.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 1–19)
 * [The first Dutch–Malay vocabulary](./the-first-dutchmalay-vocabulary.md) — [Hamilton A.W](./hamilton-aw.md) (pp. 20–25)
 * [Ancient times in Borneo](./ancient-times-in-borneo.md) — [E. Banks](./e-banks.md) (pp. 26–34)
 * [Malay cannon](./malay-cannon.md) — [G.C. Woolley](./gc-woolley.md) (pp. 35–38)
@@ -183,7 +183,7 @@ articles:
 * [G.T. MacBryan](./gt-macbryan.md)
 * [Hamilton A.W](./hamilton-aw.md)
 * [Muhammad Yusof Shibli](./muhammad-yusof-shibli.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [W. Linehan](./w-linehan.md)
 * [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md)
 

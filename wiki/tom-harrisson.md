@@ -76,7 +76,7 @@ Harrisson's major publications include *The Prehistory of [Sabah](./sabah.md)* (
 - [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1976). [Tom Harrisson, archaeologist](./tom-harrisson-archaeologist.md). *JMBRAS* 49: 149–150
 
 ## Bibliography
-- (1949) [A note on Sambas and Borneo. {With notes T. Harrisson](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
+- (1949) [A note on Sambas and Borneo](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
 - (1949) [Gold and Indian influences in west Borneo](./gold-and-indian-influences-in-west-borneo.md). *JMBRAS* 22(4): 33–110
 - (1949) [Singing pre-history](./singing-pre-history.md). *JMBRAS* 22(1): 123–142
 - (1950) [The Sarawak Turtle Islands “Semah”](./the-sarawak-turtle-islands-semah.md). *JMBRAS* 23(3): 105–126

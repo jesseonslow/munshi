@@ -18,7 +18,7 @@ contributors:
   name: E.O. Van Reijn
 - id: hgq-wales
   name: H.G.Q. Wales
-- id: jv-mills
+- id: john-vivien-gottlieb-mills
   name: J.V. Mills
 - id: lim-teck-ghee
   name: Lim Teck Ghee
@@ -96,7 +96,7 @@ articles:
 **Date:** December 1974
 
 ## Table of Contents
-* [Arab and Chinese navigators in Malaysian waters in about A.D. 1500](./arab-and-chinese-navigators-in-malaysian-waters-in-about-ad-.md) — [J.V. Mills](./jv-mills.md) (pp. 1–82)
+* [Arab and Chinese navigators in Malaysian waters in about A.D. 1500](./arab-and-chinese-navigators-in-malaysian-waters-in-about-ad-.md) — [J.V. Mills](./john-vivien-gottlieb-mills.md) (pp. 1–82)
 * [Nur al-Din al-Raniri’s Hujjat al-Siddiq li-daf al-Zindiq re-examined](./nur-al-din-al-raniris-hujjat-al-siddiq-li-daf-al-zindiq-re-e.md) — [Drewes G.W.J](./drewes-gwj.md) (pp. 83–104)
 * [Malayan peasant smallholders and the Stevenson Restriction Scheme, 1922–28](./malayan-peasant-smallholders-and-the-stevenson-restriction-s.md) — [Lim Teck Ghee](./lim-teck-ghee.md) (pp. 105–122)
 * [Some ethnographic notes on Semelai in northern Pahang](./some-ethnographic-notes-on-semelai-in-northern-pahang.md) — [R. Needham](./r-needham.md) (pp. 123–129)
@@ -110,7 +110,7 @@ articles:
 * [Drewes G.W.J](./drewes-gwj.md)
 * [E.O. Van Reijn](./eo-van-reijn.md)
 * [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md)
-* [J.V. Mills](./jv-mills.md)
+* [J.V. Mills](./john-vivien-gottlieb-mills.md)
 * [Lim Teck Ghee](./lim-teck-ghee.md)
 * [R. Needham](./r-needham.md)
 * [Tom Harrisson](./tom-harrisson.md)

@@ -88,7 +88,7 @@ A persistent historiographical tension runs through the literature: the question
 - [C.O. Blagden](./co-blagden.md) (1903). [A Buddhist votive tablet](./a-buddhist-votive-tablet.md). *JSBRAS* 39: 205–206
 - [R.J. Farrer](./rj-farrer.md) (1933). [A Buddhist purification ceremony](./a-buddhist-purification-ceremony.md). *JMBRAS* 11(2): 261–263
 - [A. Grimes](./a-grimes.md) (1941). [The journey of Fa-Hsien from Ceylon to Canton](./the-journey-of-fa-hsien-from-ceylon-to-canton.md). *JMBRAS* 19: 76–92
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - Hassan Suhaimi, Nik. Bukit Seguntang Buddha. MB 52(2)
 - Anon. Keane, A.H. Malayan antiquities — Buddhist influences. *Reprint* 15
 - [A. Lamb](./a-lamb.md) (1964). [Mahayana Buddhist votive tablets in Perlis](./mahayana-buddhist-votive-tablets-in-perlis.md). *JMBRAS* 37(2): 47–59

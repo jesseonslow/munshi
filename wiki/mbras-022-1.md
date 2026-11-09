@@ -26,7 +26,7 @@ contributors:
   name: J.B. Scrivenor
 - id: ka-nilakanta-sastri
   name: K.A. Nilakanta Sastri
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: ro-winstedt
   name: R.O. Winstedt
@@ -187,7 +187,7 @@ articles:
 **Date:** March 1949
 
 ## Table of Contents
-* [Notes on ancient times in Malaya. {Parts 4 & 5](./notes-on-ancient-times-in-malaya-parts-4-5.md) — [R. Braddell](./r-braddell.md) (pp. 1–14)
+* [Notes on ancient times in Malaya. Parts 4 & 5](./notes-on-ancient-times-in-malaya-parts-4-5.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 1–24)
 * [Takuapa and its Tamil inscription](./takuapa-and-its-tamil-inscription.md) — [K.A. Nilakanta Sastri](./ka-nilakanta-sastri.md) (pp. 25–30)
 * [Dusun customary law](./dusun-customary-law.md) — [I.H.N. Evans](./ivor-hugh-norman-evans.md) (pp. 31–37)
 * [Raffles and the massacre at Palembang](./raffles-and-the-massacre-at-palembang.md) — [C.E. Wurtzburg](./ce-wurtzburg.md) (pp. 38–52)
@@ -216,7 +216,7 @@ articles:
 * [J.A.E. Morley](./jae-morley.md)
 * [J.B. Scrivenor](./jb-scrivenor.md)
 * [K.A. Nilakanta Sastri](./ka-nilakanta-sastri.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 * [Tom Harrisson](./tom-harrisson.md)
 * [W. Linehan](./w-linehan.md)

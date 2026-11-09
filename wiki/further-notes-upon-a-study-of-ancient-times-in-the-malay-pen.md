@@ -25,7 +25,7 @@ publication_type: note
 
 # Further notes upon a study of ancient times in the Malay Peninsula
 
-[R.J. Wilkinson](./richard-james-wilkinson.md), C.M.G., contributed these notes in 1937 to supplement Robert Bagnall's essay on ancient Malayan history published in the same volume of the *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*. The piece functions as a set of scholarly corrections and additions, drawing on epigraphic, textual, and comparative-linguistic evidence to refine the identification of early polities in the Peninsula and to challenge prevailing assumptions about Malayan antiquity and its economic significance to the ancient world.
+[R.J. Wilkinson](./richard-james-wilkinson.md), C.M.G., contributed these notes in 1937 to supplement [Roland Braddell](./dato-sir-roland-st-john-braddell.md)'s essay on ancient Malayan history published in the same volume of the *[JMBRAS](./journal-of-the-malaysian-branch-of-the-royal-asiatic-society.md)*. The piece functions as a set of scholarly corrections and additions, drawing on epigraphic, textual, and comparative-linguistic evidence to refine the identification of early polities in the Peninsula and to challenge prevailing assumptions about Malayan antiquity and its economic significance to the ancient world.
 
 ## Summary
 

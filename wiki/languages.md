@@ -133,7 +133,7 @@ The interwar and post-war periods introduced new methodological concerns. Hamilt
 - [Ding Choo Ming](./ding-choo-ming.md). Indonesian [Peranakan](./peranakan.md) literature. MB 51(1)
 - [Jones, R](./r-jones.md). Chinese names. MB 32(3)
 - [Lee Siow Mong](./lee-siow-mong.md), [The Hakkas](./the-hakkas.md). MB 53(1)
-- [Mills, J.V](./jv-mills.md). The expression tho-kho. MB 16(1)
+- [Mills, J.V](./john-vivien-gottlieb-mills.md). The expression tho-kho. MB 16(1)
 - Shellabear, W.G. Baba Malay language. SB 65 and Reprint 4
 - [Tan Chee Beng](./tan-chee-beng.md). [Baba Malay dialect](./baba-malay-dialect.md). MB 53(1)
 - [Teoh Boon Seong](./boon-seong-teoh.md). Baba Hokkien dialect in Penang. MB 72(1) and Reprint 33

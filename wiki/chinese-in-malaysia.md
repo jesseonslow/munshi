@@ -111,7 +111,7 @@ Winzeler's 1981 ethnographic study of [the rural Chinese of the Kelantan plain](
 - [R.L. Winzeler](./rl-winzeler.md) (1981). [The rural Chinese of the Kelantan plain](./the-rural-chinese-of-the-kelantan-plain.md). *JMBRAS* 54(3): 1–23
 - [A. Azmi Khalid](./a-azmi-khalid.md) (1992). [The social organization of the mining community in Malaya during the depression 1929–1933](./the-social-organization-of-the-mining-community-in-malaya-du.md). *JMBRAS* 65(2): 85–99
 - [W.L. Blythe](./wl-blythe.md) (1947). [Historical sketch of Chinese labour in Malaya](./historical-sketch-of-chinese-labour-in-malaya.md). *JMBRAS* 20: 64–114
-- [R. Braddell](./r-braddell.md) (1921). [Chinese marriages, as regarded by the Supreme Court of the Straits Settlements](./chinese-marriages-as-regarded-by-the-supreme-court-of-the-st.md). *JSBRAS* 83: 153–165
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) (1921). [Chinese marriages, as regarded by the Supreme Court of the Straits Settlements](./chinese-marriages-as-regarded-by-the-supreme-court-of-the-st.md). *JSBRAS* 83: 153–165
 - [Chan King Nui](./chan-king-nui.md) (1997). [From Poor Migrant to Millionaire: Chan Wing 1873 - 1947](./from-poor-migrant-to-millionaire-chan-wing-1873-1947.md). ** : 96
 - [L. Comber](./l-comber.md) (1956). [Chinese secret societies in Malaya: an introduction](./chinese-secret-societies-in-malaya-an-introduction.md). *JMBRAS* 29: 146–162
 - [J.W. Cushman](./jw-cushman.md) et al. (1979). [Eighteenth and nineteenth century Chinese accounts of the Malay Peninsula](./eighteenth-and-nineteenth-century-chinese-accounts-of-the-ma.md). *JMBRAS* 52: 1–56

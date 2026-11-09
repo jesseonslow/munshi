@@ -120,7 +120,7 @@ The post-war period brought administrative
 
 ### Antiquities
 
-- [R. Braddell](./r-braddell.md) (1951). [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md). *JMBRAS* 24(3): 154–157
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) (1951). [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md). *JMBRAS* 24(3): 154–157
 - [A. Rentse](./a-rentse.md) (1936). [A note on Kelantan gold coins](./a-note-on-kelantan-gold-coins.md). *JMBRAS* 14(3): 305
 - [M.W.F. Tweedie](./michael-wilmer-forbes-tweedie.md) (1940). [Report on excavation in Kelantan](./report-on-excavation-in-kelantan.md). *JMBRAS* 18(2): 1–22
 

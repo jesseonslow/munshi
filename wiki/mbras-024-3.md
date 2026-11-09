@@ -20,7 +20,7 @@ contributors:
   name: Mat Som
 - id: pdr-williams-hunt
   name: P.D.R. Williams-Hunt
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: ro-winstedt
   name: R.O. Winstedt
@@ -185,11 +185,14 @@ articles:
 * [The “Pahang Kanun” of Sultan ‘Abdul Ghafur: another text](./the-pahang-kanun-of-sultan-abdul-ghafur-another-text.md) — [R.W. Jakeman](./rw-jakeman.md) (pp. 150–151)
 * [Keramat Seri Benian](./keramat-seri-benian.md) — [W. Linehan](./w-linehan.md) (pp. 151–153)
 * [A stave of 16th century Malay poetry](./a-stave-of-16th-century-malay-poetry.md) — [W. Linehan](./w-linehan.md) (pp. 153–154)
-* [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md) — [R. Braddell](./r-braddell.md) (pp. 154–157)
-* [Two notes: red gold and chiamassie](./two-notes-red-gold-and-chiamassie.md) — [R. Braddell](./r-braddell.md), [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (pp. 157)
+* [Arikamedu and Oc-eo](./arikamedu-and-oc-eo.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 154–157)
+* [Two notes: red gold and chiamassie](./two-notes-red-gold-and-chiamassie.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md), [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (pp. 157)
 * [Some Illanun and Bajau marriage customs in the Kota Belud district, North Borneo](./some-illanun-and-bajau-marriage-customs-in-the-kota-belud-di.md) — [D. Headly](./d-headly.md) (pp. 159–160)
 * [The affair at Bruas (1837](./the-affair-at-bruas-1837.md) — [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md) (pp. 163–167)
-* *The making of greater India. H.G.C. Wales* — [R. Braddell](./r-braddell.md) (pp. 168–177) [Review]
+
+### Reviews
+
+* *The making of greater India. H.G.C. Wales* — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 168–177) [Review]
 
 ## Contributors
 * [C.A. Gibson-Hill](./carl-alexander-gibson-hill.md)
@@ -197,7 +200,7 @@ articles:
 * [M. Topley](./m-topley.md)
 * [Mat Som](./mat-som.md)
 * [P.D.R. Williams-Hunt](./pdr-williams-hunt.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 * [R.W. Jakeman](./rw-jakeman.md)
 * [To' Muda Orang Kaya Besar](./to-muda-orang-kaya-besar.md)

@@ -18,7 +18,7 @@ contributors:
   name: H. Overbeck
 - id: j-brandes
   name: J. Brandes
-- id: jv-mills
+- id: john-vivien-gottlieb-mills
   name: J.V. Mills
 - id: rj-wilkinson
   name: R.J. Wilkinson
@@ -160,8 +160,8 @@ articles:
 * [The prehistory of Malaya](./the-prehistory-of-malaya.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 1–5)
 * [Muslim tombstones in Raffles Museum](./muslim-tombstones-in-raffles-museum.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 6–8)
 * [Mother-right among Khasis and Malays](./mother-right-among-khasis-and-malays.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 9–13)
-* [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md) — [J.V. Mills](./jv-mills.md) (pp. 14–15)
-* [Notes on some Malayan place-names](./notes-on-some-malayan-place-names.md) — [J.V. Mills](./jv-mills.md) (pp. 16–20)
+* [Three of Eredia’s illustrations](./three-of-eredias-illustrations.md) — [J.V. Mills](./john-vivien-gottlieb-mills.md) (pp. 14–15)
+* [Notes on some Malayan place-names](./notes-on-some-malayan-place-names.md) — [J.V. Mills](./john-vivien-gottlieb-mills.md) (pp. 16–20)
 * [A letter from Dr. J. Brandes on the Kerimun inscription](./a-letter-from-dr-j-brandes-on-the-kerimun-inscription.md) — [J. Brandes](./j-brandes.md) (pp. 21–22)
 * [Murut basketwork](./murut-basketwork.md) — [G.C. Woolley](./gc-woolley.md) (pp. 23–29)
 * [The Temenggongs of Muar](./the-temenggongs-of-muar.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 30–31)
@@ -180,7 +180,7 @@ articles:
 * [G.C. Woolley](./gc-woolley.md)
 * [H. Overbeck](./h-overbeck.md)
 * [J. Brandes](./j-brandes.md)
-* [J.V. Mills](./jv-mills.md)
+* [J.V. Mills](./john-vivien-gottlieb-mills.md)
 * [R.J. Wilkinson](./richard-james-wilkinson.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 * [Samusah](./samusah.md)

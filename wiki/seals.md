@@ -55,7 +55,7 @@ Raja Ali's 1811 seal (catalogue number 267) is a classic Minangkabau seal of pat
 
 ## Research and Documentation
 
-The study of Malay seals in the Society's [literature](./literature.md) has evolved from brief notices of individual specimens to systematic corpus-based analysis. The earliest contribution in the available records is [R. Braddell](./r-braddell.md)'s 1935 note on the Perak "Pallava seal" [[3]](#ref-3), and [K. A. Nilakanta Sastri](./k-a-nilakanta-sastri.md)'s 1936 note on an inscribed seal from Perak [[4]](#ref-4), both of which represent the older mode of sigillographic scholarship: the description and interpretation of a single artefact. The first published reproductions of Malay seals appeared in Newbold's 1835–36 publications, establishing a precedent for visual documentation that subsequent scholars would extend [2, Archival Notes].
+The study of Malay seals in the Society's [literature](./literature.md) has evolved from brief notices of individual specimens to systematic corpus-based analysis. The earliest contribution in the available records is [R. Braddell](./dato-sir-roland-st-john-braddell.md)'s 1935 note on the Perak "Pallava seal" [[3]](#ref-3), and [K. A. Nilakanta Sastri](./k-a-nilakanta-sastri.md)'s 1936 note on an inscribed seal from Perak [[4]](#ref-4), both of which represent the older mode of sigillographic scholarship: the description and interpretation of a single artefact. The first published reproductions of Malay seals appeared in Newbold's 1835–36 publications, establishing a precedent for visual documentation that subsequent scholars would extend [2, Archival Notes].
 
 The historiographical significance of the seals was first fully articulated in the context of Negeri Sembilan. Wilkinson's 1911 identification of the seal names with a specific Johor ruler set a chronological framework that persisted for decades, and Winstedt's subsequent dismissal of the 1826 credentials brought from [Sumatra](./sumatra.md) by Raja Labu as "ludicrous" was a direct consequence of the same error [[2, pp. 23–24]](#ref-2). It was not until Annabel Teh Gallop's 2013 article that the Minangkabau symbolic nature of these names was demonstrated with the full weight of comparative evidence, fundamentally challenging the chronological framework that Wilkinson and subsequent scholars had built [[2, pp. 1–32]](#ref-2).
 
@@ -63,7 +63,7 @@ The publication in 2019 of a comprehensive catalogue of 2,168 Malay seals by the
 
 ## MBRAS Sources
 
-- [R. Braddell](./r-braddell.md) (1935). [The Perak “Pallava seal”](./the-perak-pallava-seal.md). *JMBRAS* 13(2): 110
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) (1935). [The Perak “Pallava seal”](./the-perak-pallava-seal.md). *JMBRAS* 13(2): 110
 - [A.T. Gallop](./at-gallop.md) (2013). [Seals as sources for the history of Negri Sembilan](./seals-as-sources-for-the-history-of-negri-sembilan.md). *JMBRAS* 86(2): 1–32
 - [A.T. Gallop](./at-gallop.md) (2020). [Sovereign signs: titles of kingship on Malay seals](./sovereign-signs-titles-of-kingship-on-malay-seals.md). *JMBRAS* 93: 1–22
 - [Linehan, W](./w-linehan.md). A chap pekak. MB 4(2)

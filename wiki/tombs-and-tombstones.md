@@ -112,7 +112,7 @@ The most recent contribution, Shariffuddin and Ibrahim's 1974 re-examination of 
 - [W. Linehan](./w-linehan.md) (1926). [A XVIIIth century tomb at Pekan Lama](./a-xviiith-century-tomb-at-pekan-lama.md). *JMBRAS* 4(3): 333
 - [W. Linehan](./w-linehan.md) (1951). [Keramat Seri Benian](./keramat-seri-benian.md). *JMBRAS* 24(3): 151–153
 - [W.E. Maxwell](./sir-william-edward-maxwell.md) (1878). [A Malay kramat](./a-malay-kramat.md). *JSBRAS* 2: 236–238
-- [J.V. Mills](./jv-mills.md) (1936). [Notes on the Armenian tombstones at Malacca](./notes-on-the-armenian-tombstones-at-malacca.md). *JMBRAS* 14(3): 264–271
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1936). [Notes on the Armenian tombstones at Malacca](./notes-on-the-armenian-tombstones-at-malacca.md). *JMBRAS* 14(3): 264–271
 - [Mohamed Suffian](./mohamed-suffian-bin-hashim.md) (1983). [Tomb of “The King of Brunei” in Nanking](./tomb-of-the-king-of-brunei-in-nanking.md). *JMBRAS* 56(2): 1–6
 - [Hugh Low](./sir-hugh-low.md) et al. (1998). [Papers Relating to Brunei](./papers-relating-to-brunei.md). ** : 192
 - [J.P. Moquette](./jp-moquette.md) (1922). [The grave-stone of Sultan Mansur Shah of Malacca (1458–1477 A.D.](./the-grave-stone-of-sultan-mansur-shah-of-malacca-14581477-ad.md). *JSBRAS* 85: 1–3

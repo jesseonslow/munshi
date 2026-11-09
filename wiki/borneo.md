@@ -104,7 +104,7 @@ More recent scholarship has continued to interrogate foundational assumptions. S
 ### Antiquities
 
 - [E. Banks](./e-banks.md) (1947). [Ancient times in Borneo](./ancient-times-in-borneo.md). *JMBRAS* 20(2): 26–34
-- [R. Braddell](./r-braddell.md) and [Tom Harrisson](./tom-harrisson.md) (1949). [A note on Sambas and Borneo. {With notes T. Harrisson](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) and [Tom Harrisson](./tom-harrisson.md) (1949). [A note on Sambas and Borneo](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
 - [E.E. McKinnon](./ee-mckinnon.md) (1994). [The Sambas hoard: bronze drums and gold ornaments found in Kalimantan in 1991](./the-sambas-hoard-bronze-drums-and-gold-ornaments-found-in-ka.md). *JMBRAS* 67: 9–28
 - [K.A. Nilakanta Sastri](./k-a-nilakanta-sastri.md) (1949). [A note on the Sambas finds](./a-note-on-the-sambas-finds.md). *JMBRAS* 22(4): 16–19
 - [Tan Yeok-Seong](./tan-yeok-seong.md) (1949). [The incense burner from the Sambas treasures](./the-incense-burner-from-the-sambas-treasures.md). *JMBRAS* 22(4): 19–22

@@ -21,6 +21,12 @@ summarized: true
 source_doc: jmalayanras-142-braddell-notesancienttimes-1947-9f9fa01411eb
 source_path: ../sources/jmalayanras-142-braddell-notesancienttimes-1947-9f9fa01411eb.md
 publication_type: journal_article
+series:
+  name: "The Study of Ancient Times in the Malay Peninsula and Straits of Malacca"
+  slug: "the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca"
+  part: 7 & 8
+  next: "notes-on-ancient-times-in-malaya-parts-4-and-5"
+  previous: "notes-on-ancient-times-in-malaya-part-1"
 ---
 
 # Notes on ancient times in Malaya. Parts 2 and 3

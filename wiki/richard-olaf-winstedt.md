@@ -96,7 +96,7 @@ published: false
 - (1934) [John Desmond Gimlette. Obituary](./john-desmond-gimlette-obituary.md). *JMBRAS* 12(2): 184
 - (1935) [A history of Malaya](./a-history-of-malaya.md). *JMBRAS* 13(1): 1–270
 - (1936) [Notes on the history of Kedah](./notes-on-the-history-of-kedah.md). *JMBRAS* 14(3): 155–189
-- (1937) [Mr. R. Braddell’s ancient times](./mr-r-braddells-ancient-times.md). *JMBRAS* 15(3): 142–144
+- (1937) [Mr. R. Braddell’s ancient times](./mr-dato-sir-roland-st-john-braddells-ancient-times.md). *JMBRAS* 15(3): 142–144
 - (1938) [The date, authorship, contents and some new Mss. of the Malay romance of Alexander the Great](./the-date-authorship-contents-and-some-new-mss-of-the-malay-r.md). *JMBRAS* 16(2): 1–23
 - (1938) [The Malay annals; or, Sejarah Melayu. The earliest recension from MS. No. 18 of the Raffles Collection in the Library of the Royal Asiatic Society, London. .O. Winstedt](./the-malay-annals-or-sejarah-melayu-the-earliest-recension-fr.md). *JMBRAS* 16(3): 1–226
 - (1938) [The chronicles of Pasai](./the-chronicles-of-pasai.md). *JMBRAS* 16(2): 24–30

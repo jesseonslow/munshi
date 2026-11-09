@@ -22,7 +22,7 @@ contributors:
   name: I.H. Burkill
 - id: ishak-bin-ahmad
   name: Ishak bin Ahmad
-- id: r-braddell
+- id: dato-sir-roland-st-john-braddell
   name: R. Braddell
 - id: rj-wilkinson
   name: R.J. Wilkinson
@@ -42,7 +42,7 @@ articles:
   pages: 1–20
   is_review: false
 - id: jmbras-19-1-p21
-  slug: an-introduction-to-the-study-of-ancient-times-in-the-malay-p
+  slug: an-introduction-to-the-study-of-ancient-times-5
   title: An introduction to the study of ancient times in the Malay Peninsula and
     the Straits of Malacca
   authors:
@@ -123,8 +123,8 @@ articles:
 
 ## Table of Contents
 * [Recent Malay literature](./recent-malay-literature.md) — [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md) (pp. 1–20)
-* [An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca](./an-introduction-to-the-study-of-ancient-times-in-the-malay-p.md) — [R. Braddell](./r-braddell.md) (pp. 21–74)
-* [Kulanggi or Gulanggi](./kulanggi-or-gulanggi.md) — [R. Braddell](./r-braddell.md) (pp. 75)
+* [An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca](./an-introduction-to-the-study-of-ancient-times-5.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 21–74)
+* [Kulanggi or Gulanggi](./kulanggi-or-gulanggi.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 75)
 * [The journey of Fa-Hsien from Ceylon to Canton](./the-journey-of-fa-hsien-from-ceylon-to-canton.md) — [A. Grimes](./a-grimes.md) (pp. 76–92)
 * [Slab-graves and iron implements](./slab-graves-and-iron-implements.md) — [R.O. Winstedt](./richard-olaf-winstedt.md) (pp. 93–98)
 * [A note on the northern “drifts” in the Malay Peninsula. Records of the Raffles Museum, No. 14](./a-note-on-the-northern-drifts-in-the-malay-peninsula-records.md) — [F.N. Chasen](./fn-chasen.md) (pp. 99–100)
@@ -141,7 +141,7 @@ articles:
 * [F.N. Chasen](./fn-chasen.md)
 * [I.H. Burkill](./ih-burkill.md)
 * [Ishak bin Ahmad](./ishak-bin-ahmad.md)
-* [R. Braddell](./r-braddell.md)
+* [R. Braddell](./dato-sir-roland-st-john-braddell.md)
 * [R.J. Wilkinson](./richard-james-wilkinson.md)
 * [R.O. Winstedt](./richard-olaf-winstedt.md)
 * [Zainal Abidin bin Ahmad](./zainal-abidin-bin-ahmad.md)

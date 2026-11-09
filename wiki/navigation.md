@@ -26,7 +26,7 @@ Despite these limitations, the practical system was highly effective. Rivers dem
 
 ## Commercial Networks and Entrepôts
 
-[J.V. Mills](./jv-mills.md)'s 1974 study provides the most comprehensive account of the commercial and political context within which navigation operated in Malaysian waters around 1500. Drawing on Chinese official histories, Arab travel accounts, Portuguese chronicles, and Malay literary texts, Mills reconstructs the networks that connected the Indian Ocean world to [Southeast Asia](./southeast-asia.md) during the late fifteenth and early sixteenth centuries [[1, pp. 1–82]](#ref-1).
+[J.V. Mills](./john-vivien-gottlieb-mills.md)'s 1974 study provides the most comprehensive account of the commercial and political context within which navigation operated in Malaysian waters around 1500. Drawing on Chinese official histories, Arab travel accounts, Portuguese chronicles, and Malay literary texts, Mills reconstructs the networks that connected the Indian Ocean world to [Southeast Asia](./southeast-asia.md) during the late fifteenth and early sixteenth centuries [[1, pp. 1–82]](#ref-1).
 
 Arab merchants, particularly those from the Hadramaut, Oman, and the Persian Gulf, had maintained a continuous presence in the Strait of Malacca and the coasts of the Malay Peninsula for centuries, operating through a network of entrepôts that linked the spice [islands](./islands.md) to the markets of the Middle East and East Africa [[1, pp. 12–18]](#ref-1). These traders were not merely commercial agents; they were also vectors of Islamic culture, and their communities in places such as Malacca, [Patani](./patani.md), and [Terengganu](./terengganu.md) had become deeply embedded in local society by the fifteenth century [[1, pp. 12–18]](#ref-1). By 1500, Arab trading communities in the region included merchants from the Hadramaut, Oman, the Persian Gulf, and the Swahili Coast, with established residential quarters in the principal ports [[1, pp. 12–18]](#ref-1).
 
@@ -54,7 +54,7 @@ The relationship between these two bodies of work is instructive. Mills's recons
 
 ## MBRAS Sources
 
-- [J.V. Mills](./jv-mills.md) (1974). [Arab and Chinese navigators in Malaysian waters in about A.D. 1500](./arab-and-chinese-navigators-in-malaysian-waters-in-about-ad-.md). *JMBRAS* 47(2): 1–82
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1974). [Arab and Chinese navigators in Malaysian waters in about A.D. 1500](./arab-and-chinese-navigators-in-malaysian-waters-in-about-ad-.md). *JMBRAS* 47(2): 1–82
 - [P.J. Rivers](./pj-rivers.md) (2012). [New lamps for old: modern nautical terms for ancient marine practices and the navigation of the Zheng He voyages](./new-lamps-for-old-modern-nautical-terms-for-ancient-marine-p.md). *JMBRAS* 85: 85–98
 
 ## References

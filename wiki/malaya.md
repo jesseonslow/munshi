@@ -103,7 +103,7 @@ Malaya, as a term encompassing the Malay Peninsula and the Malay-speaking region
 
 ## Scope and Historical Definition
 
-The term "Malaya" has been applied to the peninsula in varying degrees of precision. [J.V. Mills](./jv-mills.md), in his 1937 catalogue of the [Raffles](./stamford-raffles.md) Library map collection, noted that the subject of Malayan cartography had, as of that date, been addressed in only two prior works: Sir [Hugh Clifford](./sir-hugh-charles-clifford.md)'s *Further [India](./india.md)* (1904) and Rudolf Martin's *Die Inlandstämme der Malayischen Halbinsel* (1905) [[1, p. 50]](#ref-1). The collection he assembled—208 maps and charts divided into four chronological periods (before 1600, 1600–1699, 1700–1799, and 1800–1879)—terminates at 1879, the year the Royal Asiatic Society published what Mills considered the first adequate modern map of Malaya [[1, p. 50]](#ref-1). Mills was strikingly self-critical, enumerating six specific defects in his own work, including insufficient searching of Portuguese, Spanish, Dutch, Italian, and Danish [archives](./archives.md), and imprecise dating, and framed the collection explicitly as a "first word" rather than a definitive statement [[1, pp. 49–52]](#ref-1).
+The term "Malaya" has been applied to the peninsula in varying degrees of precision. [J.V. Mills](./john-vivien-gottlieb-mills.md), in his 1937 catalogue of the [Raffles](./stamford-raffles.md) Library map collection, noted that the subject of Malayan cartography had, as of that date, been addressed in only two prior works: Sir [Hugh Clifford](./sir-hugh-charles-clifford.md)'s *Further [India](./india.md)* (1904) and Rudolf Martin's *Die Inlandstämme der Malayischen Halbinsel* (1905) [[1, p. 50]](#ref-1). The collection he assembled—208 maps and charts divided into four chronological periods (before 1600, 1600–1699, 1700–1799, and 1800–1879)—terminates at 1879, the year the Royal Asiatic Society published what Mills considered the first adequate modern map of Malaya [[1, p. 50]](#ref-1). Mills was strikingly self-critical, enumerating six specific defects in his own work, including insufficient searching of Portuguese, Spanish, Dutch, Italian, and Danish [archives](./archives.md), and imprecise dating, and framed the collection explicitly as a "first word" rather than a definitive statement [[1, pp. 49–52]](#ref-1).
 
 The historiographical tradition of Malaya itself is equally layered. J.M. Gullick, in his 1998 survey of Malayan historical writing from 1800 to 1939, organised the field typologically rather than chronologically, identifying distinct genres that emerged in response to different imperatives [[2, pp. 91–92]](#ref-2). The earliest Malay-language [traditions](./traditions.md) include [Raja Ali Haji](./raja-ali-haji.md)'s *[Tuhfat al-Nafis](./tuhfat-al-nafis.md)*, which Winstedt ranked second only to the *[Sejarah Melayu](./sejarah-melayu.md)* in importance, and [Munshi Abdullah](./munshi-abdullah.md)'s work, which served as a basis for a reform programme grounded in the idea of progress [[2, pp. 91–92]](#ref-2). The European contribution is traced from the "voyage of discovery" mode—Crawfurd, Begbie, Newbold, Earl, and the contributors to *Logan's Journal*—through the diplomatic and justificatory writing of Anderson, Low, and [Swettenham](./swettenham.md), to what [Gullick](./john-michael-gullick.md) terms "colonial records history," exemplified by Braddell's 1874 memoranda justifying British intervention in [Perak](./perak.md), [Selangor](./selangor.md), and [Sungei Ujong](./sungei-ujong.md) [[2, pp. 92–96]](#ref-2). The final phase is the professionalisation of Malayan history through [education](./education.md) and academic discipline, with Wilkinson's *Papers on Malay Subjects* series (begun 1907) serving the practical need to equip new European recruits with knowledge of Malay culture for government examinations [[2, pp. 99–100]](#ref-2).
 
@@ -250,7 +250,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 
 - [W. Linehan](./w-linehan.md) (1951). [Traces of a Bronze Age culture associated with Iron Age implements in the region of Klang and the Tembeling, Malaya](./traces-of-a-bronze-age-culture-associated-with-iron-age-impl.md). *JMBRAS* 24(3): 1–59
 - [J. Loewenstein](./j-loewenstein.md) and [G. de G. Sieveking](./g-de-g-sieveking.md) (1956). [Papers on the Malayan metal age](./papers-on-the-malayan-metal-age.md). *JMBRAS* 29(2): 1–138
-- [R. Braddell](./r-braddell.md) and [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (1951). [Two notes: red gold and chiamassie](./two-notes-red-gold-and-chiamassie.md). *JMBRAS* 24(3): 157
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) and [P.D.R. Williams-Hunt](./pdr-williams-hunt.md) (1951). [Two notes: red gold and chiamassie](./two-notes-red-gold-and-chiamassie.md). *JMBRAS* 24(3): 157
 - [W.L.H. Duckworth](./wlh-duckworth.md) (1934). [Human remains from rock-shelters and caves in Perak, Pahang and Perlis and from Selinsing](./human-remains-from-rock-shelters-and-caves-in-perak-pahang-a.md). *JMBRAS* 12(2): 149–167
 - [W.N. Edwards](./wn-edwards.md) (1933). [Triassic wood from the Malay states](./triassic-wood-from-the-malay-states.md). *JMBRAS* 11(2): 236–241
 - [I.H.N. Evans](./ivor-hugh-norman-evans.md) (1933). [An ancient cornelian bead from Pahang](./an-ancient-cornelian-bead-from-pahang.md). *JMBRAS* 11(2): 146–147
@@ -268,24 +268,24 @@ The cumulative effect of these contributions is a body of literature that has pr
 ### Historical geography
 
 - [C.O. Blagden](./co-blagden.md) (1899). [The name “Malaya”](./the-name-malaya.md). *JSBRAS* 32: 211–213
-- [R. Braddell](./r-braddell.md) (1950). [Notes on ancient times in Malaya. {Part 7](./notes-on-ancient-times-in-malaya-part-1.md). *JMBRAS* 23(3): 1–35
-- [Dato Sir Ronald Braddell](./r-braddell.md) (1989). [The Study of Ancient Times in the Malay Peninsula and Straits of Malacca](./an-introduction-to-the-study-of-ancient-times-in-the-malay-p.md). ** : 522
+- [R. Braddell](./dato-sir-roland-st-john-braddell.md) (1950). [Notes on ancient times in Malaya. {Part 7](./notes-on-ancient-times-in-malaya-part-1.md). *JMBRAS* 23(3): 1–35
+- [Dato Sir Ronald Braddell](./dato-sir-roland-st-john-braddell.md) (1989). [The Study of Ancient Times in the Malay Peninsula and Straits of Malacca](./an-introduction-to-the-study-of-ancient-times-in-the-malay-p.md). ** : 522
 - [F.W. Douglas](./fw-douglas.md) (1953). [Sabara and sabana](./sabara-and-sabana.md). *JMBRAS* 26: 212
 - [Haile N.S](./haile-ns.md) (1979). [Postulated late Cainozoic high sea levels in the Malay Peninsula](./postulated-late-cainozoic-high-sea-levels-in-the-malay-penin.md). *JMBRAS* 48: 78–88
 - [Teckwyn Lim](./teckwyn-lim.md) and [Peter Leong Yue Sek](./peter-leong-yue-sek.md) (2025). [Muddy Waters: The Lost Sungai Lumpur](./muddy-waters-the-lost-sungai-lumpur.md). *JMBRAS* 98(2): 57–91
 - Mills, J.V. Malaya in Wu-Pei-Chih charts. Reprints 4 and 25
-- [J.V. Mills](./jv-mills.md) (1934). [Polepon](./polepon.md). *JMBRAS* 12(2): 175–181
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1934). [Polepon](./polepon.md). *JMBRAS* 12(2): 175–181
 - [J.L. Moens](./jl-moens.md) (1939). [Srivijaya, Yava en Kataha. Tijdschrift voor Indische Taal-, Land– en Volkenkunde (Deel LXXVII Aflevering 3, 1937) uitgeven door het Koninklijk Bataviaasch Genootschap van Kunsten en Wetenschap-pen. An abridged translation R.J. de Touche](./srivijaya-yava-en-kataha-tijdschrift-voor-indische-taal-land.md). *JMBRAS* 17(2): 1–108
 - [Rivers, P.J](./pj-rivers.md). Whither Berhala?: search for an idol. MB 84(1)
 - [F.H. Fitch](./fh-fitch.md) and [J.B. Scrivenor](./jb-scrivenor.md) (1949). [Geological and geographical evidence of changes in sea-level during ancient Malayan history and late prehistory. J.B. Scrivenor. {With an appendix F.H. Fitch](./geological-and-geographical-evidence-of-changes-in-sea-level.md). *JMBRAS* 22: 107–122
 - [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1950). [A note on Takola, Langkasuka and Kataha](./a-note-on-takola-langkasuka-and-kataha.md). *JMBRAS* 23: 153–155
 - [P. Wheatley](./paul-wheatley.md) (1955). [Belated comments on Sir Roland Braddell’s Studies of ancient times in the Malay Peninsula](./belated-comments-on-sir-roland-braddells-studies-of-ancient-.md). *JMBRAS* 28: 78–98
 - Wheatley, P. Chinese knowledge of Malay Peninsula in 3rd century AD. MB 28(1)
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - [P. Wheatley](./paul-wheatley.md) (1957). [Ch’ih-t’u](./chih-tu.md). *JMBRAS* 30: 122–133
 - [P. Wheatley](./paul-wheatley.md) (1957). [Possible references to the Malay Peninsula in the Annals of the Former Han](./possible-references-to-the-malay-peninsula-in-the-annals-of-.md). *JMBRAS* 30: 115–121
 - [R.J. Wilkinson](./richard-james-wilkinson.md) (1937). [Further notes upon a study of ancient times in the Malay Peninsula](./further-notes-upon-a-study-of-ancient-times-in-the-malay-pen.md). *JMBRAS* 15(2): 167–170
-- [R.O. Winstedt](./richard-olaf-winstedt.md) (1937). [Mr. R. Braddell’s ancient times](./mr-r-braddells-ancient-times.md). *JMBRAS* 15(3): 142–144
+- [R.O. Winstedt](./richard-olaf-winstedt.md) (1937). [Mr. R. Braddell’s ancient times](./mr-dato-sir-roland-st-john-braddells-ancient-times.md). *JMBRAS* 15(3): 142–144
 - [R.O. Winstedt](./richard-olaf-winstedt.md) (1940). [Kulanggi or Gulanggi](./kulanggi-or-gulanggi.md). *JMBRAS* 18(2): 152
 - [Zaharah binti Hj. Mahmud](./zaharah-binti-hj-mahmud.md) (1970). [The period and the nature of “traditional” settlement in the Malay Peninsula](./the-period-and-the-nature-of-traditional-settlement-in-the-m.md). *JMBRAS* 43(2): 81–112
 
@@ -293,14 +293,14 @@ The cumulative effect of these contributions is a body of literature that has pr
 
 - [P. Borschberg](./peter-borschberg.md) (2019). [Three early 17th-century maps by Godinho de Erédia](./three-early-17th-century-maps-by-godinho-de-erédia.md). *JMBRAS* 92(2): 1–28
 - [C. Jack-Hinton](./c-jack-hinton.md) (1964). [The political and cosmographical background to the Spanish incursion into the Pacific in the sixteenth century](./the-political-and-cosmographical-background-to-the-spanish-i.md). *JMBRAS* 37(2): 125–161
-- [J.V. Mills](./jv-mills.md) (1937). [Malaya in the Wu-pei-chih charts](./malaya-in-the-wu-pei-chih-charts.md). *JMBRAS* 15(3): 1–48
-- [J.V. Mills](./jv-mills.md) (1937). [On a collection of Malayan maps in the Raffles Library](./on-a-collection-of-malayan-maps-in-the-raffles-library.md). *JMBRAS* 15(3): 49–63
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1937). [Malaya in the Wu-pei-chih charts](./malaya-in-the-wu-pei-chih-charts.md). *JMBRAS* 15(3): 1–48
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1937). [On a collection of Malayan maps in the Raffles Library](./on-a-collection-of-malayan-maps-in-the-raffles-library.md). *JMBRAS* 15(3): 49–63
 ### Description and travel
 
 - [Andaya, B.W.](./barbara-watson-andaya.md) Gathering ‘knowledge’ in the Bay of Bengal. MB 87(2)
 - [C.F. Bozzolo](./cf-bozzolo.md) (2018). [Visit to Kelantan and southern Siam in 1888](./visit-to-kelantan-and-southern-siam-in-1888.md). *JMBRAS* 91: 93–150
 - [J.W. Cushman](./jw-cushman.md) et al. (1979). [Eighteenth and nineteenth century Chinese accounts of the Malay Peninsula](./eighteenth-and-nineteenth-century-chinese-accounts-of-the-ma.md). *JMBRAS* 52: 1–56
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - [D.D. Daly](./dd-daly.md) (2025). [Surveys and Explorations in the Native States of the Malayan Peninsula, 1875–82. Facsimile reprint. With a note P. Kratoska](./surveys-and-explorations-in-the-native-states-of-the-malayan.md). *JMBRAS* 98: 99–126
 - [De Saint-Pol Lias, X.B.](./x-brau-de-saint-pol-lias.md). Interior of the Malay Peninsula. MB 94(1)
 - [J.G. Koenig](./jg-koenig.md) (1894). [Journal of a voyage from India to Siam and Malacca in 1779](./journal-of-a-voyage-from-india-to-siam-and-malacca-in-1779.md). *JSBRAS* 27: 57–133
@@ -316,8 +316,8 @@ The cumulative effect of these contributions is a body of literature that has pr
 
 - Basset, D.K. Anglo-Malay relations, 1786–95. MB 38(2)
 - [N. Dening](./nie-dening.md) (1999). [Changes in the trading ties between China and Malaya, prewar to postwar,](./changes-in-the-trading-ties-between-china-and-malaya-prewar-.md). *JMBRAS* 72: 95–112
-- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions: Reprint of articles from the Journal of the Malaysian Branch, Royal Asiatic Society](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
-- [J.V. Mills](./jv-mills.md) (1974). [Arab and Chinese navigators in Malaysian waters in about A.D. 1500](./arab-and-chinese-navigators-in-malaysian-waters-in-about-ad-.md). *JMBRAS* 47(2): 1–82
+- [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
+- [J.V. Mills](./john-vivien-gottlieb-mills.md) (1974). [Arab and Chinese navigators in Malaysian waters in about A.D. 1500](./arab-and-chinese-navigators-in-malaysian-waters-in-about-ad-.md). *JMBRAS* 47(2): 1–82
 - [W.G. Miller](./wg-miller.md) (2011). [English country traders and their relations with Malay rulers in the late eighteenth century](./english-country-traders-and-their-relations-with-malay-ruler.md). *JMBRAS* 84: 23–45
 - [P.C. Hoynck van Papendrecht](./pc-hoynck-van-papendrecht.md) and [H.P.N. Muller](./hpn-muller.md) (1914). [The Malay Peninsula and Europe in the past. H.P.N. Muller Abstracted from the Dutch](./the-malay-peninsula-and-europe-in-the-past-hpn-muller-abstra.md). *JSBRAS* 67: 58–84
 - O’ Connor. Malay Peninsula in Hindu times. MB 51(2)

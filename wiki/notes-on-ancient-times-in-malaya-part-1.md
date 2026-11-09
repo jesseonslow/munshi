@@ -17,27 +17,16 @@ PublishedByMBRAS: true
 amendments: []
 status: stub
 published: false
-aliases:
-- Notes on ancient times in Malaya. {Part 6
-- Notes on ancient times in Malaya. {Part 7
-- Notes on ancient times in Malaya. {Part 8
-reprints:
-- series: JMBRAS
-  volume: 23
-  year: 1950
-  absorbed_slug: notes-on-ancient-times-in-malaya-part-6
-- series: JMBRAS
-  volume: 23
-  year: 1950
-  absorbed_slug: notes-on-ancient-times-in-malaya-part-7
-- series: JMBRAS
-  volume: 24
-  year: 1951
-  absorbed_slug: notes-on-ancient-times-in-malaya-part-8
 source_doc: jmalayanras-142-braddell-notesancienttimes-1947-9f9fa01411eb
 source_path: ../sources/jmalayanras-142-braddell-notesancienttimes-1947-9f9fa01411eb.md
 summarized: true
 publication_type: journal_article
+series:
+  name: "The Study of Ancient Times in the Malay Peninsula and Straits of Malacca"
+  slug: "the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca"
+  part: 6
+  next: "notes-on-ancient-times-in-malaya-parts-2-and-3"
+  previous: "an-introduction-to-the-study-of-ancient-times-6"
 ---
 
 # Notes on ancient times in Malaya. Part 1

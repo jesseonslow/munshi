@@ -12,14 +12,14 @@ articles_count: 1
 contributors:
 - id: eg-de-eredia
   name: E.G. de Eredia
-- id: jv-mills
+- id: john-vivien-gottlieb-mills
   name: J.V. Mills
 parent_hub: journal-of-the-malaysian-branch-of-the-royal-asiatic-society
 status: stub
 published: false
 articles:
 - id: jmbras-8-1-p1
-  slug: eredias-description-of-malaca-meridional-india-and-cathay-v-
+  slug: eredias-description-of-malaca-meridional-india-and-cathay
   title: Eredia’s description of Malaca, Meridional India, and Cathay; .V. Mills
   authors:
   - E.G. de Eredia
@@ -34,11 +34,11 @@ articles:
 **Date:** April 1930
 
 ## Table of Contents
-* [Eredia’s description of Malaca, Meridional India, and Cathay; .V. Mills](./eredias-description-of-malaca-meridional-india-and-cathay-v-.md) — [E.G. de Eredia](./eg-de-eredia.md), [J.V. Mills](./jv-mills.md) (pp. 1–288)
+* [Eredia’s description of Malaca, Meridional India, and Cathay](./eredias-description-of-malaca-meridional-india-and-cathay.md) — [E.G. de Eredia](./eg-de-eredia.md), [J.V. Mills](./john-vivien-gottlieb-mills.md) (pp. 1–288)
 
 ## Contributors
 * [E.G. de Eredia](./eg-de-eredia.md)
-* [J.V. Mills](./jv-mills.md)
+* [J.V. Mills](./john-vivien-gottlieb-mills.md)
 
 ## References
 <!-- Grounded occurrences and citations -->
