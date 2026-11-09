@@ -21,6 +21,37 @@ related:
     slug: "malayan-civil-service"
   - title: "Malayan Union"
     slug: "malayan-union"
+series_manifest:
+  total_parts: 3
+  has_appendix: false
+  parts:
+    - part_number: "Part 1"
+      phase: "BMA & Transition"
+      slug: "recollections-of-my-time-in-malaya-19451956-part-1"
+      title: "Recollections of my time in Malaya (1945–1948) Part 1"
+      journal: "JMBRAS"
+      volume: 86
+      issue: "2"
+      year: 2013
+      original_pages: "59–76"
+    - part_number: "Part 2"
+      phase: "Malayan Union"
+      slug: "recollections-of-my-time-in-malaya-19451956-part-2"
+      title: "Recollections of my time in Malaya (1945–1956) Part 2"
+      journal: "JMBRAS"
+      volume: 87
+      issue: "1"
+      year: 2014
+      original_pages: "53–81"
+    - part_number: "Part 3"
+      phase: "Federation & Emergency"
+      slug: "recollections-of-my-time-in-malaya-19451956-part-3"
+      title: "Recollections of my time in Malaya (1945–1956) Part 3"
+      journal: "JMBRAS"
+      volume: 87
+      issue: "3"
+      year: 2014
+      original_pages: "47–89"
 ---
 
 # Recollections of My Time in Malaya
@@ -29,7 +60,7 @@ related:
 
 ## Archival Scope and Origin
 
-The text originated in 1969–1970 as an extended typescript prepared by Gullick for Professor Robert Heussler's historical study of the [Malayan Civil Service](./malayan-civil-service.md) (MCS), with the original copy deposited in the archives of Rhodes House Library at Oxford University. Gullick—who served as the Society's United Kingdom representative until his death and remains its most prolific 20th-century contributor—subsequently revised the text for publication in *JMBRAS*.
+The text originated in 1969–1970 as an extended typescript prepared by Gullick for Professor Robert Heussler's historical study of the Malayan Civil Service (MCS), with the original copy deposited in the archives of Rhodes House Library at Oxford University. Gullick—who served as the Society's United Kingdom representative until his death and remains its most prolific 20th-century contributor—subsequently revised the text for publication in *JMBRAS*.
 
 Unlike official colonial blue books, the narrative is an inside examination of district and secretariat governance, offering an administrative analysis of:
 * The institutional doctrine, logistical limitations, and communal conflicts of the British Military Administration (BMA).
@@ -45,14 +76,14 @@ Unlike official colonial blue books, the narrative is an inside examination of d
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Part 1** | 1945–1946 | BMA planning, Morib landing, MPAJA authority vacuum, and the Batu Kikir violence | JMBRAS 86(2) (Dec 2013) | 59–76 | [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451956-part-1.md) |
 | **Part 2** | 1946–1948 | Malayan Union residency, succession disputes, and the 1947 Negri Sembilan constitution | JMBRAS 87(1) (June 2014) | 53–81 | [Recollections of my time in Malaya (1945–1956) Part 2](./recollections-of-my-time-in-malaya-19451956-part-2.md) |
-| **Part 3** | 1948–1956 | Malay affairs, treaty negotiations with Linehan, civil service sociology, and the Emergency | JMBRAS 87(2) (Dec 2014) | 47–89 | [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-3.md) |
+| **Part 3** | 1948–1956 | Malay affairs, treaty negotiations with Linehan, civil service sociology, and the Emergency | JMBRAS 87(3) (Dec 2014) | 47–89 | [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-3.md) |
 
 ---
 
 ## Key Historical Insights
 
 * **The Military Administration Vacuum (1945):** Gullick rejects retrospective criticism of the BMA for failing to function as a civil government, noting it was staffed by field officers to extract labor and prevent disease, while operating alongside an armed and assertive Malayan Peoples' Anti-Japanese Army (MPAJA). He highlights the formative impact of inter-communal friction during this interregnum, especially the November 1945 Batu Kikir massacre in Kuala Pilah.
-* **The Epistemic Collapse in Negri Sembilan:** The systematic destruction of Japanese and British administrative records—burned in Seremban and removed from Jelebu—forced reliance on living memory and Malay civil servants who had served through the occupation[cite: 12].
+* **The Epistemic Collapse in Negri Sembilan:** The systematic destruction of Japanese and British administrative records—burned in Seremban and removed from Jelebu—forced reliance on living memory and Malay civil servants who had served through the occupation.
 * **Customary Law & Succession:** Drawing on his work with the *Undang* of Jelebu, Sungei Ujong, and Johol, Gullick chronicles the drafting of the 1947 State Constitution, resolving disputes over Yam Tuan inheritance and the interpretation of *muafakat* (consultation vs. consensus) with constitutional adviser William Linehan.
 * **Colonial Administrative Sociology:** Gullick provides candid testimony on the gulf between pre-war MCS veterans and the "not quite pukka" post-1942 intake, the friction between civil administrators and military command, and the institutional miscalculations that led to Sir Edward Gent's recall.
 
@@ -62,7 +93,7 @@ Unlike official colonial blue books, the narrative is an inside examination of d
 
 * Gullick, J.M. (2013). [Recollections of my time in Malaya (1945–1948) Part 1](./recollections-of-my-time-in-malaya-19451956-part-1.md). *JMBRAS* 86(2): 59–76.
 * Gullick, J.M. (2014). [Recollections of my time in Malaya (1945–1956) Part 2](./recollections-of-my-time-in-malaya-19451956-part-2.md). *JMBRAS* 87(1): 53–81.
-* Gullick, J.M. (2014). [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-3.md). *JMBRAS* 87(2): 47–89.
+* Gullick, J.M. (2014). [Recollections of my time in Malaya (1945–1956) Part 3](./recollections-of-my-time-in-malaya-19451956-part-3.md). *JMBRAS* 87(3): 47–89.
 
 ## References
 <!-- Grounded occurrences and citations -->

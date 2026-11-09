@@ -37,7 +37,7 @@ status: stub
 published: false
 articles:
 - id: jmbras-20-2-p1
-  slug: notes-on-ancient-times-in-malaya-parts-2-and-3
+  slug: notes-on-ancient-times-in-malaya-parts-2-3
   title: Notes on ancient times in Malaya. Parts 2 and 3
   authors:
   - R. Braddell
@@ -157,7 +157,7 @@ articles:
 **Date:** December 1947
 
 ## Table of Contents
-* [Notes on ancient times in Malaya. Parts 2 and 3](./notes-on-ancient-times-in-malaya-parts-2-and-3.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 1–19)
+* [Notes on ancient times in Malaya. Parts 2 and 3](./notes-on-ancient-times-in-malaya-parts-2-3.md) — [R. Braddell](./dato-sir-roland-st-john-braddell.md) (pp. 1–19)
 * [The first Dutch–Malay vocabulary](./the-first-dutchmalay-vocabulary.md) — [Hamilton A.W](./hamilton-aw.md) (pp. 20–25)
 * [Ancient times in Borneo](./ancient-times-in-borneo.md) — [E. Banks](./e-banks.md) (pp. 26–34)
 * [Malay cannon](./malay-cannon.md) — [G.C. Woolley](./gc-woolley.md) (pp. 35–38)

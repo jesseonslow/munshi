@@ -83,6 +83,9 @@ articles:
 * [United States consuls in Singapore, 1859–1880](./united-states-consuls-in-singapore-18591880.md) — [P. Sodhy](./p-sodhy.md) (pp. 12–32)
 * [The “literary” study of Malay-Indonesian literature: some observations](./the-literary-study-of-malay-indonesian-literature-some-obser.md) — [A. Sweeney](./amin-sweeney.md) (pp. 33–46)
 * [Obituary: J.M. Echols](./obituary-jm-echols.md) — [Wolff. J](./wolff-j.md) (pp. 66–68)
+
+### Reviews
+
 * *Two Achehnese poems: Hikajat Ranto and Hikajat Teungku di Meuke. G.W. Drewes* — [A. Sweeney](./amin-sweeney.md) (pp. 69–72) [Review]
 
 ## Contributors

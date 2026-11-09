@@ -279,7 +279,7 @@ The cumulative effect of these contributions is a body of literature that has pr
 - [Rivers, P.J](./pj-rivers.md). Whither Berhala?: search for an idol. MB 84(1)
 - [F.H. Fitch](./fh-fitch.md) and [J.B. Scrivenor](./jb-scrivenor.md) (1949). [Geological and geographical evidence of changes in sea-level during ancient Malayan history and late prehistory. J.B. Scrivenor. {With an appendix F.H. Fitch](./geological-and-geographical-evidence-of-changes-in-sea-level.md). *JMBRAS* 22: 107–122
 - [H.G.Q. Wales](./horace-geoffrey-quaritch-wales.md) (1950). [A note on Takola, Langkasuka and Kataha](./a-note-on-takola-langkasuka-and-kataha.md). *JMBRAS* 23: 153–155
-- [P. Wheatley](./paul-wheatley.md) (1955). [Belated comments on Sir Roland Braddell’s Studies of ancient times in the Malay Peninsula](./belated-comments-on-sir-roland-braddells-studies-of-ancient-.md). *JMBRAS* 28: 78–98
+- [P. Wheatley](./paul-wheatley.md) (1955). [Belated comments on Sir Roland Braddell’s Studies of ancient times in the Malay Peninsula](./belated-comments-on-sir-roland-braddells-studies-of-ancient.md). *JMBRAS* 28: 78–98
 - Wheatley, P. Chinese knowledge of Malay Peninsula in 3rd century AD. MB 28(1)
 - [Paul Wheatley](./paul-wheatley.md) et al. (2007). [Southeast Asia - China Interactions](./southeast-asia-china-interactions-reprint-of-articles-from-the-journal-of-the-malaysian-branch-royal-asiatic-society.md). ** : 620
 - [P. Wheatley](./paul-wheatley.md) (1957). [Ch’ih-t’u](./chih-tu.md). *JMBRAS* 30: 122–133

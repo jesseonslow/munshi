@@ -29,7 +29,7 @@ published: false
 - (1941) [An introduction to the study of ancient times in the Malay Peninsula and the Straits of Malacca. Part 5](./an-introduction-to-the-study-of-ancient-times-5.md). *JMBRAS* 19(1): 21–74
 - (1941) [Kulanggi or Gulanggi](./kulanggi-or-gulanggi.md). *JMBRAS* 19(1): 75
 - (1947) [Notes on ancient times in Malaya. Part 1](./notes-on-ancient-times-in-malaya-part-1.md). *JMBRAS* 20(1): 161–186
-- (1947) [Notes on ancient times in Malaya. Parts 2 and 3](./notes-on-ancient-times-in-malaya-parts-2-and-3.md). *JMBRAS* 20(2): 1–19
+- (1947) [Notes on ancient times in Malaya. Parts 2 and 3](./notes-on-ancient-times-in-malaya-parts-2-3.md). *JMBRAS* 20(2): 1–19
 - (1949) [A note on Sambas and Borneo](./a-note-on-sambas-and-borneo-with-notes-t-harrisson.md). *JMBRAS* 22(4): 1–15
 - (1949) [Notes on ancient times in Malaya. Parts 4 & 5](./notes-on-ancient-times-in-malaya-parts-4-5.md). *JMBRAS* 22(1): 1–24
 - (1950) [Notes on ancient times in Malaya. Part 6](./notes-on-ancient-times-in-malaya-part-6.md). *JMBRAS* 23(1): 1-14

@@ -25,4 +25,5 @@ series:
   slug: "the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca"
   part: 13
   previous: "notes-on-ancient-times-in-malaya-part-7"
+  next: "belated-comments-on-sir-roland-braddells-studies-of-ancient"
 ---

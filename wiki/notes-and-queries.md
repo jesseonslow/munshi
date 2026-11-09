@@ -8,7 +8,6 @@ type: publication
 publication_type: reprint
 editors:
 - W.E. Maxwell
-editors: []
 year: 1997
 pages: 146
 price: 0

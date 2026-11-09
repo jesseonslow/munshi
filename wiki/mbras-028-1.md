@@ -205,7 +205,7 @@ articles:
 * [The settlement of Penang. J. Scott. .J. Fielding](./the-settlement-of-penang-j-scott-j-fielding.md) — [K.J. Fielding](./kj-fielding.md), [J. Scott](./j-scott.md) (pp. 37–51)
 * [Persian influences in Malay life](./persian-influences-in-malay-life.md) — [G.E. Marrison](./ge-marrison.md) (pp. 52–69)
 * [Aspects of Sufi thought in India and Indonesia in the first half of the 17th century](./aspects-of-sufi-thought-in-india-and-indonesia-in-the-first-.md) — [A.H. Johns](./ah-johns.md) (pp. 70–77)
-* [Belated comments on Sir Roland Braddell’s Studies of ancient times in the Malay Peninsula](./belated-comments-on-sir-roland-braddells-studies-of-ancient-.md) — [Paul Wheatley](./paul-wheatley.md) (pp. 78–98)
+* [Belated comments on Sir Roland Braddell’s Studies of ancient times in the Malay Peninsula](./belated-comments-on-sir-roland-braddells-studies-of-ancient.md) — [Paul Wheatley](./paul-wheatley.md) (pp. 78–98)
 * [The effect of the opening of the Suez Canal on the trade and development of Singapore](./the-effect-of-the-opening-of-the-suez-canal-on-the-trade-and.md) — [G. Bogaars](./g-bogaars.md) (pp. 99–143)
 * [Raja Manggeng](./raja-manggeng.md) — [P. Howes](./p-howes.md) (pp. 144–147)
 * [Manggeng and Datu Merpati](./manggeng-and-datu-merpati.md) — [A.H. Hill](./anthony-haydock-hill.md) (pp. 148–158)

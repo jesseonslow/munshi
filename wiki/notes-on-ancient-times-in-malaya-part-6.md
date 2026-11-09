@@ -25,5 +25,5 @@ series:
   slug: "the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca"
   part: 11
   next: "notes-on-ancient-times-in-malaya-part-7"
-  previous: "notes-on-ancient-times-in-malaya-parts-4-and-5"
+  previous: "notes-on-ancient-times-in-malaya-parts-4-5"
 ---

@@ -1,5 +1,5 @@
 ---
-id: belated-comments-on-sir-roland-braddells-studies-of-ancient-
+id: belated-comments-on-sir-roland-braddells-studies-of-ancient
 work_id: jmbras-28-1-p78
 title: Belated comments on Sir Roland Braddell’s Studies of ancient times in the Malay
   Peninsula
@@ -24,6 +24,11 @@ source_path: ../sources/jmalayanras-169-wheatley-belatedcommentssir-1955-ae13532
 summarized: true
 publication_type: journal_article
 jstor: https://www.jstor.org/stable/41503170
+series:
+  name: "The Study of Ancient Times in the Malay Peninsula and Straits of Malacca"
+  slug: "the-study-of-ancient-times-in-the-malay-peninsula-and-straits-of-malacca"
+  part: 14
+  previous: "notes-on-ancient-times-in-malaya-part-8"
 ---
 
 # Belated comments on Sir Roland Braddell’s Studies of ancient times in the Malay Peninsula

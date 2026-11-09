@@ -14,7 +14,6 @@ pages: 10-71
 has_bibliography: true
 has_footnotes: true
 PublishedByMBRAS: true
-amendments: []
 status: stub
 published: false
 source_doc: braddell-ancient-times-f0464f3ff0bd
