@@ -2,7 +2,7 @@
 """
 utils/wikify.py
 High-throughput deterministic inline wikification using an in-memory Keyword Trie.
-Leaves MBRAS Sources, References, and Bibliography blocks unlinked.
+Excludes ## Contents, ## MBRAS Sources, ## References, and ## Bibliography blocks.
 """
 from __future__ import annotations
 
@@ -18,13 +18,34 @@ from flashtext import KeywordProcessor
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
+# High-frequency generic words that exist as articles/topics
+# but should NOT be automatically linked when used as plain prose.
+GENERIC_CONCEPT_BLACKLIST = {
+    "roads", "trade", "rice", "currency", "malay", "family",
+    "notes", "letters", "reports", "indexes", "treaties", "customs",
+    "maps", "boats", "birds", "insects", "mines", "forests", "laws",
+    "article", "journal", "review", "summary", "context", "history",
+    "contents", "bibliography", "index", "preface", "appendix"
+}
+
+IGNORED_SECTIONS = (
+    "## Contents",
+    "## MBRAS Sources",
+    "## References",
+    "## Bibliography",
+)
+
+
 def read_frontmatter(path: Path) -> tuple[dict[str, Any], str]:
     content = path.read_text(encoding="utf-8")
     if content.startswith("---"):
         parts = content.split("---", 2)
         if len(parts) >= 3:
-            fm = yaml.safe_load(parts[1]) or {}
-            return fm, parts[2]
+            try:
+                fm = yaml.safe_load(parts[1]) or {}
+                return fm, parts[2]
+            except Exception:
+                pass
     return {}, content
 
 
@@ -55,10 +76,12 @@ def build_keyword_processor(wiki_dir: Path) -> KeywordProcessor:
             fm, _ = read_frontmatter(md_path)
             slug = md_path.stem
             
+            # Map Title
             title = str(fm.get("title") or slug.replace("-", " ")).strip()
             if len(title) >= 4 and title.lower() not in GENERIC_CONCEPT_BLACKLIST:
                 kp.add_keyword(title, (title, slug))
 
+            # Map Aliases
             aliases = fm.get("aliases") or []
             if isinstance(aliases, str):
                 aliases = [aliases]
@@ -78,26 +101,32 @@ def wikify_body(body: str, kp: KeywordProcessor, current_slug: str) -> tuple[str
     new_blocks = []
     already_linked: set[str] = {current_slug}
     injected: list[tuple[str, str]] = []
+    in_ignored_section = False
 
     for block in blocks:
         stripped = block.strip()
-        
-        # Stop processing upon reaching bibliography, sources, or reference sections
-        if stripped.startswith(("## MBRAS Sources", "## References", "## Bibliography")):
-            new_blocks.append(block)
-            new_blocks.extend(blocks[len(new_blocks):])
-            break
 
-        # Guard headers, image tags, citation anchors
+        # Track top-level section boundaries
+        if stripped.startswith("## ") and not stripped.startswith("###"):
+            in_ignored_section = any(stripped.startswith(sec) for sec in IGNORED_SECTIONS)
+
+        # Skip link injection inside ignored sections (Contents, MBRAS Sources, References, Bibliography)
+        if in_ignored_section:
+            new_blocks.append(block)
+            continue
+
+        # Guard headers, image tags, citation anchors, blockquotes, HTML comments
         if stripped.startswith(("#", "!", "<span", "<!--", ">")):
             new_blocks.append(block)
             continue
 
+        # Extract matches in this block in a single pass (O(text length))
         matches = kp.extract_keywords(block, span_info=True)
         if not matches:
             new_blocks.append(block)
             continue
 
+        # Sort matches by span start in reverse order so character offsets don't drift
         matches_sorted = sorted(matches, key=lambda m: m[1], reverse=True)
 
         for payload, start, end in matches_sorted:
@@ -106,26 +135,29 @@ def wikify_body(body: str, kp: KeywordProcessor, current_slug: str) -> tuple[str
             if target_slug in already_linked:
                 continue
 
+            # Verify the match is NOT already inside Markdown link brackets [...] or (...)
             preceding_text = block[:start]
             following_text = block[end:]
-            
+
             last_open_bracket = preceding_text.rfind("[")
             last_close_bracket = preceding_text.rfind("]")
             if last_open_bracket > last_close_bracket:
-                continue
+                continue  # Inside [anchor text]
 
             last_open_paren = preceding_text.rfind("(")
             last_close_paren = preceding_text.rfind(")")
             if last_open_paren > last_close_paren:
-                continue
+                continue  # Inside (url path)
 
+            # Do not link if followed immediately by an existing link target
             if following_text.startswith("](") or following_text.startswith("]"):
                 continue
 
+            # Splice replacement
             actual_text = block[start:end]
             replacement = f"[{actual_text}](./{target_slug}.md)"
             block = block[:start] + replacement + block[end:]
-            
+
             already_linked.add(target_slug)
             injected.append((actual_text, target_slug))
 
@@ -140,7 +172,7 @@ def main() -> None:
         "--wiki-dir",
         type=Path,
         default=REPO_ROOT / "wiki",
-        help="Path to the flat wiki directory",
+        help="Path to the flat wiki directory (defaults to ./wiki at repo root)",
     )
     parser.add_argument(
         "--execute",
@@ -150,6 +182,7 @@ def main() -> None:
     args = parser.parse_args()
 
     wiki_dir: Path = args.wiki_dir.resolve()
+    print(f"Target wiki directory: {wiki_dir}")
     if not wiki_dir.exists():
         print(f"Error: Wiki directory '{wiki_dir}' does not exist.")
         return
