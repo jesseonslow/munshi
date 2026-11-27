@@ -20,9 +20,6 @@ def _is_publication_or_stub(text: str) -> bool:
         marker in header
         for marker in (
             "type: publication",
-            "type: article",
-            "type: monograph",
-            "type: reprint",
             "publication_type:",
         )
     )
